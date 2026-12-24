@@ -1,0 +1,59 @@
+{
+  "ids": {
+    "_skivanguard": [
+      "fire_warrior"
+    ],
+    "_skiranger": [
+      "pathfinder"
+    ],
+    "_sicarian": [
+      "kroot_warrior"
+    ],
+    "_electropriest": [
+      "vespid"
+    ],
+    "_datasmith": [
+      "earth_caste_builder"
+    ],
+    "_kastelan": [
+      "crisis_suit"
+    ],
+    "_katabreach": [
+      "krootox"
+    ],
+    "_katadestroy": [
+      "broadside_battlesuit"
+    ],
+    "_ironstrider": [
+      "generic_vehicle"
+    ],
+    "_dunecrawler": [
+      "skyray"
+    ],
+    "_skorpius": [
+      "hammer_head_gunship"
+    ],
+    "_knightcastellan": [
+      "riptide"
+    ],
+    "_servoskull": [
+      "attack_drone"
+    ],
+    "_skimarshaluniq": [
+      "commander"
+    ],
+    "_tchnoarchuniq": [
+      "ethereal"
+    ],
+    "_tchpriestuniq": [
+      "earth_caste_builder"
+    ]
+  },
+  "default": [
+    "fire_warrior"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}

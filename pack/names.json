@@ -35,7 +35,20 @@
     "bdg_tau_listeningpost": "Listening Post",
     "bdg_tau_powergenerator": "Plasma Generator",
     "bdg_tau_powernode": "Power Node",
-    "bdg_tau_turretsmall": "Drone Turret"
+    "bdg_tau_turretsmall": "Drone Turret",
+    "strat_tau_attack_radbombard": "Orbital Ion Strike",
+    "strat_tau_buff_electricity": "Markerlight Network",
+    "strat_tau_buff_shroud": "Stealth Field",
+    "strat_tau_reinforce_fortification": "Drone Turret Drop",
+    "abi_tau_skimarshaluniq_aurabuff": "Bonding Ritual",
+    "abi_tau_skimarshaluniq_statboost": "Command and Control",
+    "abi_tau_tchnoarchuniq_electricity": "Storm of Fire",
+    "abi_tau_tchnoarchuniq_overload": "Calm of Tides",
+    "abi_tau_tchnoarchuniq_infoslaveskull": "Marker Drone",
+    "abi_tau_kastelan_protocol_aegis": "Shield Generator",
+    "abi_tau_kastelan_protocol_protector": "Target Lock",
+    "strat_tau_reinforce_dunecrawler": "Sky Ray Reinforcements",
+    "strat_tau_knight_castellan": "Riptide Deployment"
   },
   "words": [
     [

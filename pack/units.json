@@ -1,0 +1,12 @@
+{
+  "units": [
+    {
+      "id": "unit_tau_commander",
+      "donor": "unit_adm_skimarshaluniq_default"
+    },
+    {
+      "id": "unit_tau_ethereal",
+      "donor": "unit_adm_tchnoarchuniq_default"
+    }
+  ]
+}

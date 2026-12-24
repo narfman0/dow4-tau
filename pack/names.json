@@ -38,7 +38,13 @@
     "bdg_tau_turretsmall": "Drone Turret"
   },
   "words": [
-    ["Adeptus Mechanicus", "Tau Empire"],
-    ["Skitarii", "Fire Caste"]
+    [
+      "Adeptus Mechanicus",
+      "Tau Empire"
+    ],
+    [
+      "Skitarii",
+      "Fire Caste"
+    ]
   ]
 }

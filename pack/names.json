@@ -3,5 +3,42 @@
     "unit_tau_commander_name": "Tau Commander",
     "unit_tau_ethereal_name": "Ethereal"
   },
-  "words": []
+  "prefixes": {
+    "unit_tau_skivanguard": "Fire Warrior Strike Team",
+    "unit_tau_skiranger": "Pathfinders",
+    "unit_tau_sicarian": "Kroot Carnivores",
+    "unit_tau_electropriest": "Vespid Stingwings",
+    "unit_tau_datasmith": "Earth Caste Engineer",
+    "unit_tau_kastelan": "Crisis Battlesuits",
+    "unit_tau_katabreach": "Krootox Riders",
+    "unit_tau_katadestroy": "Broadside Battlesuits",
+    "unit_tau_ironstrider": "Piranha",
+    "unit_tau_dunecrawler": "Sky Ray",
+    "unit_tau_skorpius": "Hammerhead",
+    "unit_tau_knightcastellan": "Riptide",
+    "unit_tau_servoskull": "Gun Drone",
+    "unit_tau_infoslaveskull": "Marker Drone",
+    "unit_tau_skimarshaluniq": "Tau Commander",
+    "unit_tau_tchnoarchuniq": "Ethereal",
+    "unit_tau_tchpriestuniq": "Earth Caste Overseer",
+    "bdg_tau_hq": "Cadre Headquarters",
+    "bdg_tau_headquarter": "Cadre Headquarters",
+    "bdg_tau_production1": "Fire Caste Barracks",
+    "bdg_tau_production2": "Kroot Shaping Centre",
+    "bdg_tau_production3": "Vehicle Beacon",
+    "bdg_tau_production4": "Battlesuit Bay",
+    "bdg_tau_pylon": "Drone Beacon",
+    "bdg_tau_shieldsmall": "Shield Generator",
+    "bdg_tau_shieldlarge": "Large Shield Generator",
+    "bdg_tau_dropkeep": "Orca Drop Zone",
+    "bdg_tau_katadelivery": "Manta Delivery",
+    "bdg_tau_listeningpost": "Listening Post",
+    "bdg_tau_powergenerator": "Plasma Generator",
+    "bdg_tau_powernode": "Power Node",
+    "bdg_tau_turretsmall": "Drone Turret"
+  },
+  "words": [
+    ["Adeptus Mechanicus", "Tau Empire"],
+    ["Skitarii", "Fire Caste"]
+  ]
 }

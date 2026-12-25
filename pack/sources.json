@@ -147,7 +147,6 @@
       "donor": [
         "sicarian"
       ],
-      "args": "--show vis_body_legs,fleshy_bit,vis_head_01,vis_l_arm_01,vis_r_arm_01,vis_l_hand,vis_r_hand,vis_kroot_belt,kroot_rifle --clips idle_1a,idle_1b,idle_1c,move_run_1,move_run_2,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_normal_01,die_normal_02",
       "mapping": {
         "height": 2.4,
         "idle": [
@@ -172,7 +171,17 @@
           "die_normal_02"
         ]
       },
-      "note": "needs a look: head/arm/hand variant 01 chosen by name; shoulder pads and spare blade left off"
+      "note": "built once: right, but fleshy_bit (a prop lying on the ground by the feet, shown by no vis animation) was exported; taken off. Head/arm/hand variant 01; shoulder pads and spare blade left off. Clips come from the mapping entry",
+      "show": [
+        "vis_body_legs",
+        "vis_head_01",
+        "vis_l_arm_01",
+        "vis_r_arm_01",
+        "vis_l_hand",
+        "vis_r_hand",
+        "vis_kroot_belt",
+        "kroot_rifle"
+      ]
     },
     "kroot_shaper": {
       "source": "kroot_shaper",
@@ -203,7 +212,7 @@
           "die_normal_2"
         ]
       },
-      "note": "needs a look: blades in hands, no rifle (the donor leader is melee); idle pose may expect the rifle"
+      "note": "built once: looks right (blades in both hands, cloak and bone trophies, no rifle)"
     },
     "vespid": {
       "source": "vespid",
@@ -286,7 +295,7 @@
           "die_normal_2"
         ]
       },
-      "note": "needs a look: burst cannon + fusion blaster kept; no melee clip in the source, a firing clip stands in"
+      "note": "built once: looks right (burst cannon + fusion blaster); no melee clip in the source, a firing clip stands in"
     },
     "crisis_suit_flamer": {
       "source": "crisis_suit",
@@ -315,14 +324,13 @@
           "die_normal_2"
         ]
       },
-      "note": "needs a look: flamer + fusion blaster kept; no melee clip in the source, the flamer clip stands in"
+      "note": "built once: looks right (flamer + fusion blaster); no melee clip in the source, the flamer clip stands in"
     },
     "krootox": {
       "source": "krootox",
       "donor": [
         "katabreach"
       ],
-      "args": "--hide vis_krootox_body_2,vis_krootox_head_2,vis_kroot_mask,vis_glove_l,vis_glove_r,vis_krootox_grenade_l,vis_krootox_grenade_r,vis_kroot_grenade --clips idle_1,idle_3,idle_4,move_run,melee_1,melee_2,melee_3,idle_firing,die_normal_1,die_normal_2",
       "mapping": {
         "height": 3.0,
         "idle": [
@@ -346,7 +354,19 @@
           "die_normal_2"
         ]
       },
-      "note": "needs a look: three harness meshes have a space in the name and mesh bip02 is unexplained, so the loadout is a hide list"
+      "note": "built once: looks right; the four meshes named like bones (bip01 spine_kx01, bip01 spine1_kx01, bip01 spine2_kx01, bip02) sit inside the body, have no texture (they baked black) and are shown by no vis animation, so the loadout is now a show list without them",
+      "show": [
+        "vis_krootox_body_1",
+        "vis_krootox_head_1",
+        "kroot_body_legs",
+        "vis_head_01",
+        "vis_l_arm_01",
+        "vis_r_arm_01",
+        "vis_l_hand",
+        "vis_r_hand",
+        "krootox_rifle",
+        "gun_base"
+      ]
     },
     "broadside": {
       "source": "broadside_battlesuit",
@@ -355,7 +375,7 @@
       ],
       "args": "--show mesh_torso,mesh_arm_r,mesh_missiles_r,mesh_arm_l,mesh_missiles_l,mesh_railgun_r,mesh_railgun_l,mesh_shoulderpad_r,mesh_shoulderpad_l,mesh_helmet,mesh_pelvis,mesh_leg_r,mesh_shine_r,mesh_foot_r,mesh_claw03_r,mesh_claw02_r,mesh_claw01_r,mesh_claw04_r,mesh_leg_l,mesh_shine_l,mesh_foot_l,mesh_claw03_l,mesh_claw02_l,mesh_claw01_l,mesh_claw04_l --clips idle_01,idle_02,idle_03,move_run_01,idle_firing,die_normal_1,die_normal_2",
       "mapping": {
-        "height": 4.2,
+        "height": 4.9,
         "idle": [
           "idle_01",
           "idle_02",
@@ -375,7 +395,7 @@
           "die_normal_2"
         ]
       },
-      "note": "height includes the shoulder railguns; no melee clip in the source, the firing clip stands in"
+      "note": "built once: parts right, but material tau_broadside_up (arms, railguns, missile pods, shoulder pads) baked black with no converter warning: converter fault, not a table fault. Height 4.9 = the model's own size with the raised railguns (the 4.2 before drew it a fifth smaller than the Crisis suit); no melee clip in the source, the firing clip stands in"
     },
     "piranha": {
       "source": "piranha_skimmer",
@@ -418,7 +438,7 @@
           "die_1"
         ]
       },
-      "note": "needs a look: burst_cannon_base may be the shared mount"
+      "note": "built once: looks right; vis_mid_weapon_fusionblaster shows fusion_cannon on the shared mid_weapon_base, both burst cannon meshes off"
     },
     "sky_ray": {
       "source": "skyray_gunship_codex",
@@ -441,7 +461,8 @@
           "die_1b",
           "die_2"
         ]
-      }
+      },
+      "note": "built once: parts right, but material hammerhead_a1 (most of the hull) baked black: converter fault"
     },
     "hammerhead": {
       "source": "hammer_head_gunship_cosmocrat",
@@ -450,7 +471,7 @@
       ],
       "args": "--show hammer_head,main_turret,main_rail_gun,sensors,engine_l,engine_r,drone_l,drone_r,burstcannon_l,burstcannon_r,burstbarrels_l,burstbarrels_r --clips idle_hull_1,fire_railgun,die_1",
       "mapping": {
-        "height": 4.3,
+        "height": 3.3,
         "idle": [
           "idle_hull_1"
         ],
@@ -463,7 +484,43 @@
           "die_1"
         ]
       },
-      "note": "needs a look: railgun loadout; every clip is borrowed from the stock hammerhead model"
+      "note": "built once: railgun loadout right; patches of the hull (material hammerhead_a1) baked black with no converter warning: converter fault. Height 3.3 = the scale of the Sky Ray, which is the same hull (4.3 drew it a third larger); every clip is borrowed from the stock hammerhead model"
+    },
+    "hammerhead_ion": {
+      "source": "hammer_head_gunship_cosmocrat",
+      "donor": [
+        "skorpius_ferrumitecannon"
+      ],
+      "show": [
+        "hammer_head",
+        "main_turret",
+        "main_ion_cannon",
+        "ion_cannon_fire_mech",
+        "sensors",
+        "engine_l",
+        "engine_r",
+        "drone_l",
+        "drone_r",
+        "burstcannon_l",
+        "burstcannon_r",
+        "burstbarrels_l",
+        "burstbarrels_r"
+      ],
+      "mapping": {
+        "height": 3.3,
+        "idle": [
+          "idle_hull_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_railgun"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "new, not built yet: the ion cannon loadout (vis_main_ion_cannon) for the donor variant whose upgrade is named Ion Cannon, which was drawn with the railgun; the source has no ion firing clip, the railgun one stands in"
     },
     "riptide": {
       "source": "xv-101_riptide",
@@ -491,13 +548,12 @@
           "die"
         ]
       },
-      "note": "needs a look: mesh names say nothing about wargear, all meshes kept; no melee clip, the firing clip stands in"
+      "note": "built once: looks right (all 17 meshes are one loadout); no melee clip, the firing clip stands in"
     },
     "marker_drone": {
       "source": "marker_drone",
       "donor": [
-        "servoskull",
-        "infoslaveskull"
+        "servoskull"
       ],
       "args": "--show tau_shield_drone --clips idle,idle_2,idle_3,move,die_1,die_2",
       "mapping": {
@@ -547,7 +603,7 @@
           "die_4"
         ]
       },
-      "note": "needs a look: level 1 armour with plasma rifle; both hands kept, the right one may sit inside the rifle"
+      "note": "built once: parts right (level 1 armour, plasma rifle, both hands), but material tau_commander_a1 (the whole body) baked black with no converter warning: converter fault"
     },
     "ethereal": {
       "source": "ethereal",
@@ -578,14 +634,13 @@
           "die_normal_2"
         ]
       },
-      "note": "needs a look: no firing clip in the source, special_ability_1 stands in for ranged attacks"
+      "note": "built once: looks right; no firing clip in the source, special_ability_1 stands in for ranged attacks"
     },
     "overseer": {
       "source": "tau_heavy_builder",
       "donor": [
         "tchpriestuniq"
       ],
-      "args": "--hide weapon_combi_plasma,weapon_combi_melta,weapon_combi_flamer,weapon_storm_bolter,weapon_thunder_hammer,weapon_admech_axe,data_pad --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,idle_firing,die_1,die_2",
       "mapping": {
         "height": 3.0,
         "idle": [
@@ -608,21 +663,54 @@
           "die_2"
         ]
       },
-      "note": "needs a look: rig and mesh names are a borrowed engineer model; one hand gun kept, servo harness parts all kept"
+      "note": "built once: wrong, an untextured grey armoured figure with a bolter: the source keeps the leftover parts of the engineer model it was made from (calves, leg plates, shoulder pads, skirt, seal, hand weapons, and second copies of the body and helmet), none of which carry a texture. The loadout is now what vis_master_servo_harness shows: the textured body and helmet plus the servo harness with its two arm weapons (backpack_exhaust left off, it has no texture either). The four hide names are the converter's names for the untextured second copies",
+      "show": [
+        "techmarine",
+        "helmet",
+        "harness",
+        "backpack_harness",
+        "servo_weapon_right_arm",
+        "servo_weapon_left_plasma",
+        "servo_weapon_left_arm",
+        "servo_weapon_right_flamer",
+        "servo_right_1",
+        "servo_right_2",
+        "servo_right_3",
+        "servo_right_claw",
+        "servo_left_1",
+        "servo_left_2",
+        "servo_left_3",
+        "servo_left_4",
+        "servo_left_claw"
+      ],
+      "hide": [
+        "techmarine.001",
+        "helmet.001",
+        "helmet.002",
+        "helmet.003"
+      ]
     },
     "bld_hq": {
       "source": "tau_hq",
       "donor": [
-        "hq",
-        "headquarter"
+        "hq"
       ],
       "building": true,
-      "args": "--show tau_hq,dome,tau_mast,tau_tower01,tau_tower02,tau_tower03,tau_tower04 --clips none",
       "mapping": {
-        "height": 13,
+        "height": 18,
         "idle": []
       },
-      "note": "needs a look: no idle clip in the source, exported without clips (rest pose); both add-ons shown"
+      "note": "built once: parts right (vis_hq look with both add-ons), but materials tau_hq_alpha and tau_hq_bravo baked black, so all but the mast and dome is black: converter fault. No idle clip in the source: exported without animation. Height 18 gives a footprint of about 28 x 23 m, the donor headquarters measured 28 x 22 m (13 left it at 20 x 16 m)",
+      "show": [
+        "tau_hq",
+        "dome",
+        "tau_mast",
+        "tau_tower01",
+        "tau_tower02",
+        "tau_tower03",
+        "tau_tower04"
+      ],
+      "clips": []
     },
     "bld_barracks": {
       "source": "tau_barracks",
@@ -650,7 +738,8 @@
         "idle": [
           "idle"
         ]
-      }
+      },
+      "note": "built once: looks right; the ropes use two materials without a texture, which bake black (2 converter warnings) and read as dark rope"
     },
     "bld_vehicle": {
       "source": "tau_vehicle_building",
@@ -658,14 +747,34 @@
         "production3"
       ],
       "building": true,
-      "args": "--show tau_vehicle_building,tau_vehicle_building_roof,tau_vehicle_building_antenna,tau_vehicle_building_arm,pillar_1,pillar_2,pillar_3,pillar_4,pillar_5,pillar_6,pillar_7,pillar_8 --clips idle_1",
       "mapping": {
         "height": 11,
-        "idle": [
-          "idle_1"
-        ]
+        "idle": []
       },
-      "note": "the landing transport is left out"
+      "note": "built once: true to the source but hardly a building, a thin tower and eight knee-high marker pillars (the landing pad is not a mesh). Now with the transport that the source model parks on the pad (vis_orca), exported in the rest pose without animation, because where idle_1 holds the transport is unknown. Not built yet in this form: needs a look",
+      "show": [
+        "tau_vehicle_building",
+        "tau_vehicle_building_roof",
+        "tau_vehicle_building_antenna",
+        "tau_vehicle_building_arm",
+        "pillar_1",
+        "pillar_2",
+        "pillar_3",
+        "pillar_4",
+        "pillar_5",
+        "pillar_6",
+        "pillar_7",
+        "pillar_8",
+        "orca_hull",
+        "orca_body",
+        "orca_engine01",
+        "orca_engine02",
+        "orca_engine03",
+        "orca_engine04",
+        "left_front_foot",
+        "right_front_foot"
+      ],
+      "clips": []
     },
     "bld_battlesuit": {
       "source": "tau_shrine_of_mont_ka",
@@ -680,7 +789,7 @@
           "shrine_default_idle"
         ]
       },
-      "note": "needs a look: the idle clip is 3001 frames long (large model file)"
+      "note": "built once: parts right, but material tau_montka_a1 (the tall upper part) baked black: converter fault. The idle clip is 3001 frames long"
     },
     "bld_beacon": {
       "source": "tau_comm_array",
@@ -695,7 +804,7 @@
           "idle_not_activated"
         ]
       },
-      "note": "needs a look: mast height in the folded idle is unknown"
+      "note": "built once: parts right, but material commtower1 (the base) baked black: converter fault. idle_not_activated holds the antennas folded against the mast; the size box is the rest pose with them raised (26.5 units), so at height 12 the folded tower stands about 10 m; base about 6 x 5.5 m, the donor pylon measured 5.5 x 5.5 m"
     },
     "bld_shield": {
       "source": "tau_shield_generator",
@@ -710,7 +819,7 @@
           "idle_1"
         ]
       },
-      "note": "needs a look: meshes object01-06 are unexplained and kept"
+      "note": "built once: looks right; object01-06 are the housings the active look (idle_1, vis_active) shows"
     },
     "bld_shield_large": {
       "source": "tau_shield_generator",
@@ -725,7 +834,7 @@
           "idle_1"
         ]
       },
-      "note": "needs a look: same model as bld_shield, drawn larger; meshes object01-06 are unexplained and kept"
+      "note": "built once: looks right; object01-06 are the housings the active look (idle_1, vis_active) shows, same model as bld_shield drawn larger"
     },
     "bld_delivery": {
       "source": "orca_dropship",
@@ -740,7 +849,7 @@
           "idle"
         ]
       },
-      "note": "needs a look: a landed transport stands for the delivery structure; footprint unknown"
+      "note": "built once: looks right, a landed transport standing for the delivery structure; footprint against the donor not checked"
     },
     "bld_listening_post": {
       "source": "tau_listening_post",
@@ -748,12 +857,16 @@
         "listeningpost"
       ],
       "building": true,
-      "args": "--show tau_listenting_post --clips none",
       "mapping": {
-        "height": 7,
+        "height": 6.5,
         "idle": []
       },
-      "note": "needs a look: exported without clips (rest pose)"
+      "note": "built once: the level 1 mesh alone leaves its four foot pads standing loose around the tower; upgrade_01_02 (the struts that join them to the tower at level 2) is now shown too. No animation (rest pose). Heights of the three levels are one scale (1.56): 6.5, 7.5, 9.3",
+      "show": [
+        "tau_listenting_post",
+        "upgrade_01_02"
+      ],
+      "clips": []
     },
     "bld_listening_post_2": {
       "source": "tau_listening_post",
@@ -768,7 +881,7 @@
           "turret_idle_1"
         ]
       },
-      "note": "needs a look: which upgrade meshes belong to level 2 is read from their names"
+      "note": "built once: looks right (tower, struts, twin guns)"
     },
     "bld_listening_post_3": {
       "source": "tau_listening_post",
@@ -778,12 +891,12 @@
       "building": true,
       "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel,upgrade_02,upgrade_02_gun --clips turret_idle_1",
       "mapping": {
-        "height": 8,
+        "height": 9.3,
         "idle": [
           "turret_idle_1"
         ]
       },
-      "note": "needs a look: level 3 shows both upgrade sets together"
+      "note": "built once: tower with both upgrade sets, as the vis_level animations stack them; the big upper housing overlaps the twin guns a little. Height 9.3 = the scale of the other two levels (8 shrank the tower on the last upgrade)"
     },
     "bld_generator": {
       "source": "tau_plasma_generator",
@@ -791,12 +904,23 @@
         "powergenerator"
       ],
       "building": true,
-      "args": "--show plasma_generator,arm01,arm02,arm03,arm04,arm05,arm06,arm07,arm08 --clips none",
       "mapping": {
         "height": 6,
         "idle": []
       },
-      "note": "needs a look: no idle clip in the source, exported without clips (rest pose)"
+      "note": "built once: looks right; no idle clip in the source, exported without animation. The dark core is material tau_plasma_glow_rgb, a glow texture",
+      "show": [
+        "plasma_generator",
+        "arm01",
+        "arm02",
+        "arm03",
+        "arm04",
+        "arm05",
+        "arm06",
+        "arm07",
+        "arm08"
+      ],
+      "clips": []
     },
     "bld_power_node": {
       "source": "tau_thermoplasma_generator",
@@ -810,7 +934,8 @@
         "idle": [
           "idle_1"
         ]
-      }
+      },
+      "note": "built once: looks right; the dark panels between the pillars are material tau_plasma_glow_rgb, a glow texture"
     },
     "bld_turret": {
       "source": "tau_turret",
@@ -820,11 +945,12 @@
       "building": true,
       "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,burstcannons_l,burstbarrels_l,burstcannons_r,burstbarrels_r --clips idle_01",
       "mapping": {
-        "height": 4,
+        "height": 3.2,
         "idle": [
           "idle_01"
         ]
-      }
+      },
+      "note": "built once: looks right (vis_burst_cannons). Height 3.2 gives a footprint of 4.6 m, the donor turret measured 4.6 x 4.4 m (4 made it 5.8 m). Also stands in for the flamer turret: the source has no flamer"
     },
     "bld_turret_missile": {
       "source": "tau_turret",
@@ -834,11 +960,39 @@
       "building": true,
       "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,missile_pod_pivot,missile_pod_l,missile_pod_r,missile_pod_l_missile,missile_pod_r_missile --clips idle_01",
       "mapping": {
-        "height": 4,
+        "height": 3.2,
         "idle": [
           "idle_01"
         ]
-      }
+      },
+      "note": "built once: looks right (vis_missile_pods)"
+    },
+    "bld_turret_plasma": {
+      "source": "tau_turret",
+      "donor": [
+        "turretsmall_plasmaculverin"
+      ],
+      "building": true,
+      "show": [
+        "turret_body",
+        "turret_leg_left",
+        "turret_leg_front",
+        "turret_leg_right",
+        "turret_leg_rear",
+        "turret_sensory_box",
+        "turret_head",
+        "plasma_rifle_l",
+        "plasma_barrel_l",
+        "plasma_rifle_r",
+        "plasma_barrel_r"
+      ],
+      "mapping": {
+        "height": 3.2,
+        "idle": [
+          "idle_01"
+        ]
+      },
+      "note": "new, not built yet: the plasma rifle loadout (vis_plasma_rifles) for the turret named Plasma Drone Turret, which was drawn with burst cannons. The loader reports vertex count mismatches on the two plasma_rifle meshes of this file (it loads them in its lenient mode): needs a look"
     }
   }
 }

@@ -10,15 +10,16 @@
     }
   ],
   "stats": {
-    "unit_adm_skivanguard": { "hp": 0.85, "damage": 1.15 },
-    "unit_adm_skiranger": { "hp": 0.8, "speed": 1.1, "damage": 1.1 },
-    "unit_adm_sicarian": { "squad": 1.3, "hp": 0.75, "cost": 0.85 },
-    "unit_adm_electropriest": { "hp": 0.8, "speed": 1.2 },
-    "unit_adm_kastelan": { "hp": 0.85, "speed": 1.25, "damage": 1.1 },
-    "unit_adm_katadestroy": { "speed": 0.85, "damage": 1.2 },
-    "unit_adm_ironstrider": { "hp": 0.8, "speed": 1.2 },
-    "unit_adm_dunecrawler": { "hp": 0.85, "speed": 1.15 },
-    "unit_adm_skorpius": { "hp": 0.9, "damage": 1.15 },
-    "unit_adm_knightcastellan": { "hp": 0.85, "speed": 1.15 }
+    "unit_adm_skivanguard": {"hp": 0.85, "damage": 1.15},
+    "unit_adm_skiranger": {"hp": 1.0, "speed": 1.15, "cost": 0.9},
+    "unit_adm_sicarian": {"squad": 1.3, "hp": 0.75, "cost": 0.85},
+    "unit_adm_electropriest": {"hp": 1.1, "speed": 1.25, "cost": 1.15},
+    "unit_adm_kastelan": {"hp": 0.85, "speed": 1.1, "damage": 1.1},
+    "unit_adm_katabreach": {"hp": 1.2, "speed": 1.2, "cost": 1.1},
+    "unit_adm_katadestroy": {"hp": 0.85, "speed": 0.85, "damage": 1.2},
+    "unit_adm_ironstrider": {"hp": 0.8, "speed": 1.25, "cost": 0.9},
+    "unit_adm_dunecrawler": {"hp": 0.85, "speed": 1.15},
+    "unit_adm_skorpius": {"hp": 1.0, "speed": 1.1, "damage": 1.15},
+    "unit_adm_knightcastellan": {"hp": 0.85, "speed": 1.15}
   }
 }

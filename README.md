@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Tau Empire** as its own entry in the
 skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Stage 1 tables drafted, art not built: 38 model jobs (22 unit, 16 building) with loadouts and clip lists pass the dry run; names, numbers and the voice table are filled in. Nothing here has been seen in the game yet: model heights are estimates, 21 models are marked for a look after the build, the HUD colour is not set, and units and buildings look like the donor's until the models are built.
 
 ## Commanders
 
@@ -52,6 +52,9 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 | Plasma Generator | `bdg_adm_powergenerator*` |
 | Power Node | `bdg_adm_powernode*` |
 | Drone Turret | `bdg_adm_turretsmall*` |
+| Flamer Drone Turret | `bdg_adm_turretsmall_cognisflamer*` |
+| Missile Drone Turret | `bdg_adm_turretsmall_cognislascannon*` |
+| Plasma Drone Turret | `bdg_adm_turretsmall_plasmaculverin*` |
 
 ## Install
 

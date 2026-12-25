@@ -2,33 +2,843 @@
   "race": "tau",
   "teamcolour": "tau_race/tau.teamcolour",
   "models": {
-    "fire_warrior": { "source": "fire_warrior_codex", "donor": ["skivanguard"] },
-    "pathfinder": { "source": "pathfinder_codex", "donor": ["skiranger"] },
-    "kroot": { "source": "kroot_warrior", "donor": ["sicarian"] },
-    "vespid": { "source": "vespid", "donor": ["electropriest"] },
-    "builder": { "source": "earth_caste_builder", "donor": ["datasmith"] },
-    "crisis_suit": { "source": "crisis_suit", "donor": ["kastelan"] },
-    "krootox": { "source": "krootox", "donor": ["katabreach"] },
-    "broadside": { "source": "broadside_battlesuit", "donor": ["katadestroy"] },
-    "piranha": { "source": "piranha_skimmer", "donor": ["ironstrider"] },
-    "sky_ray": { "source": "skyray_gunship_codex", "donor": ["dunecrawler"] },
-    "hammerhead": { "source": "hammer_head_gunship_cosmocrat", "donor": ["skorpius"] },
-    "riptide": { "source": "xv-101_riptide", "donor": ["knightcastellan"] },
-    "gun_drone": { "source": "attack_drone", "donor": ["servoskull"] },
-    "marker_drone": { "source": "sniper_drone", "donor": ["infoslaveskull"] },
-    "commander": { "source": "commander_tgd", "donor": ["skimarshaluniq"] },
-    "ethereal": { "source": "ethereal", "donor": ["tchnoarchuniq"] },
-    "overseer": { "source": "tau_heavy_builder", "donor": ["tchpriestuniq"] },
-    "bld_hq": { "source": "tau_hq", "donor": ["hq", "headquarter"], "building": true },
-    "bld_barracks": { "source": "tau_barracks", "donor": ["production1"], "building": true },
-    "bld_kroot_nest": { "source": "tau_kroot_nest", "donor": ["production2"], "building": true },
-    "bld_vehicle": { "source": "tau_vehicle_building", "donor": ["production3"], "building": true },
-    "bld_battlesuit": { "source": "tau_shrine_of_mont_ka", "donor": ["production4"], "building": true },
-    "bld_beacon": { "source": "tau_comm_array", "donor": ["pylon"], "building": true },
-    "bld_shield": { "source": "tau_shield_generator", "donor": ["shieldsmall", "shieldlarge"], "building": true },
-    "bld_drop_zone": { "source": "tau_titan_beacon", "donor": ["dropkeep"], "building": true },
-    "bld_listening_post": { "source": "tau_listening_post", "donor": ["listeningpost"], "building": true },
-    "bld_generator": { "source": "tau_plasma_generator", "donor": ["powergenerator"], "building": true },
-    "bld_turret": { "source": "tau_turret", "donor": ["turretsmall"], "building": true }
+    "fire_warrior": {
+      "source": "fire_warrior_codex",
+      "donor": [
+        "skivanguard"
+      ],
+      "args": "--hide tau_banner,tau_banner_rod,pulse_carbine --clips idle_1,idle_2,idle_3,move,melee_hit_1,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move"
+        ],
+        "melee": [
+          "melee_hit_1"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "fire_warrior_carbine": {
+      "source": "fire_warrior_codex",
+      "donor": [
+        "skivanguard_plasmacaliv"
+      ],
+      "args": "--hide tau_banner,tau_banner_rod,pulserifle --clips idle_1_carbine,idle_2_carbine,idle_3_carbine,move_carbine,melee_hit_1_carbine,idle_firing_carbine,die_normal_1_carbine,die_normal_2_carbine",
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "idle_1_carbine",
+          "idle_2_carbine",
+          "idle_3_carbine"
+        ],
+        "move": [
+          "move_carbine"
+        ],
+        "melee": [
+          "melee_hit_1_carbine"
+        ],
+        "fire": [
+          "idle_firing_carbine"
+        ],
+        "die": [
+          "die_normal_1_carbine",
+          "die_normal_2_carbine"
+        ]
+      }
+    },
+    "shasui": {
+      "source": "shasui_fire_warrior",
+      "donor": [
+        "skivanguardalpha"
+      ],
+      "args": "--hide tau_banner,tau_banner_rod --clips idle_1,idle_2,idle_3,move,melee_hit_1,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.05,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move"
+        ],
+        "melee": [
+          "melee_hit_1"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "pathfinder": {
+      "source": "pathfinder_codex",
+      "donor": [
+        "skiranger"
+      ],
+      "args": "--hide tau_banner,tau_banner_rod,rail_rifle --clips idle,idle_2,idle_3,move,melee_attack_1,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "idle",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move"
+        ],
+        "melee": [
+          "melee_attack_1"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "pathfinder_rail": {
+      "source": "pathfinder_codex",
+      "donor": [
+        "skiranger_arquebus"
+      ],
+      "args": "--hide tau_banner,tau_banner_rod,gunmesh --clips idle_rail_rifle,idle_2_rail_rifle,idle_3_rail_rifle,move_rail_rifle,melee_attack_1,idle_firing_rail_rifle,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.0,
+        "idle": [
+          "idle_rail_rifle",
+          "idle_2_rail_rifle",
+          "idle_3_rail_rifle"
+        ],
+        "move": [
+          "move_rail_rifle"
+        ],
+        "melee": [
+          "melee_attack_1"
+        ],
+        "fire": [
+          "idle_firing_rail_rifle"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "kroot": {
+      "source": "kroot_warrior",
+      "donor": [
+        "sicarian"
+      ],
+      "args": "--show vis_body_legs,fleshy_bit,vis_head_01,vis_l_arm_01,vis_r_arm_01,vis_l_hand,vis_r_hand,vis_kroot_belt,kroot_rifle --clips idle_1a,idle_1b,idle_1c,move_run_1,move_run_2,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_normal_01,die_normal_02",
+      "mapping": {
+        "height": 2.4,
+        "idle": [
+          "idle_1a",
+          "idle_1b",
+          "idle_1c"
+        ],
+        "move": [
+          "move_run_1",
+          "move_run_2"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_01",
+          "die_normal_02"
+        ]
+      },
+      "note": "needs a look: head/arm/hand variant 01 chosen by name; shoulder pads and spare blade left off"
+    },
+    "kroot_shaper": {
+      "source": "kroot_shaper",
+      "donor": [
+        "sicarianalpha"
+      ],
+      "args": "--hide pulserifle,vis_kroot_blade_waist,vis_glove_l,vis_glove_r,vis_l_arm_02,vis_r_arm_02 --clips idle_1a,idle_1b,idle_1c,move_run,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.4,
+        "idle": [
+          "idle_1a",
+          "idle_1b",
+          "idle_1c"
+        ],
+        "move": [
+          "move_run"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "needs a look: blades in hands, no rifle (the donor leader is melee); idle pose may expect the rifle"
+    },
+    "vespid": {
+      "source": "vespid",
+      "donor": [
+        "electropriest"
+      ],
+      "args": "--show vespid_neutron_blaster,vespid_shoulder_l,vespid_shoulder_r,vespid_wing_l,vespid_wing_r,vespid --clips idle_1,idle_2,idle_3,move_1a_run,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing_1,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.5,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_1a_run"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "idle_firing_1"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      }
+    },
+    "builder": {
+      "source": "earth_caste_builder",
+      "donor": [
+        "datasmith"
+      ],
+      "args": "--show tau_earth_caste_builder --clips idle,idle_2,idle_3,run,death_1,death_2",
+      "mapping": {
+        "height": 1.35,
+        "idle": [
+          "idle",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "run"
+        ],
+        "melee": [],
+        "fire": [],
+        "die": [
+          "death_1",
+          "death_2"
+        ]
+      }
+    },
+    "crisis_suit": {
+      "source": "crisis_suit",
+      "donor": [
+        "kastelan"
+      ],
+      "args": "--hide upgrade_flamer_geo,upgrade_missles_geo --clips idle_1,idle_2,idle_3,move_run_1,burstcanon_idle_firing_b,burstcanon_idle_firing_a,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 3.7,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "burstcanon_idle_firing_b"
+        ],
+        "fire": [
+          "burstcanon_idle_firing_a"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "needs a look: burst cannon + fusion blaster kept; no melee clip in the source, a firing clip stands in"
+    },
+    "crisis_suit_flamer": {
+      "source": "crisis_suit",
+      "donor": [
+        "kastelan_incencomb"
+      ],
+      "args": "--hide burst_cannon_base_geo,burst_canon_rotor_geo,upgrade_missles_geo --clips idle_1,idle_2,idle_3,move_run_1,flamer_idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 3.7,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "flamer_idle_firing"
+        ],
+        "fire": [
+          "flamer_idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "needs a look: flamer + fusion blaster kept; no melee clip in the source, the flamer clip stands in"
+    },
+    "krootox": {
+      "source": "krootox",
+      "donor": [
+        "katabreach"
+      ],
+      "args": "--hide vis_krootox_body_2,vis_krootox_head_2,vis_kroot_mask,vis_glove_l,vis_glove_r,vis_krootox_grenade_l,vis_krootox_grenade_r,vis_kroot_grenade --clips idle_1,idle_3,idle_4,move_run,melee_1,melee_2,melee_3,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_1",
+          "idle_3",
+          "idle_4"
+        ],
+        "move": [
+          "move_run"
+        ],
+        "melee": [
+          "melee_1",
+          "melee_2",
+          "melee_3"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "needs a look: three harness meshes have a space in the name and mesh bip02 is unexplained, so the loadout is a hide list"
+    },
+    "broadside": {
+      "source": "broadside_battlesuit",
+      "donor": [
+        "katadestroy"
+      ],
+      "args": "--show mesh_torso,mesh_arm_r,mesh_missiles_r,mesh_arm_l,mesh_missiles_l,mesh_railgun_r,mesh_railgun_l,mesh_shoulderpad_r,mesh_shoulderpad_l,mesh_helmet,mesh_pelvis,mesh_leg_r,mesh_shine_r,mesh_foot_r,mesh_claw03_r,mesh_claw02_r,mesh_claw01_r,mesh_claw04_r,mesh_leg_l,mesh_shine_l,mesh_foot_l,mesh_claw03_l,mesh_claw02_l,mesh_claw01_l,mesh_claw04_l --clips idle_01,idle_02,idle_03,move_run_01,idle_firing,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 4.2,
+        "idle": [
+          "idle_01",
+          "idle_02",
+          "idle_03"
+        ],
+        "move": [
+          "move_run_01"
+        ],
+        "melee": [
+          "idle_firing"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "height includes the shoulder railguns; no melee clip in the source, the firing clip stands in"
+    },
+    "piranha": {
+      "source": "piranha_skimmer",
+      "donor": [
+        "ironstrider"
+      ],
+      "args": "--hide fusion_cannon --clips idle_hull_1,fire_burstcannon,die_1",
+      "mapping": {
+        "height": 1.9,
+        "idle": [
+          "idle_hull_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_burstcannon"
+        ],
+        "die": [
+          "die_1"
+        ]
+      }
+    },
+    "piranha_fusion": {
+      "source": "piranha_skimmer",
+      "donor": [
+        "ironstrider_cognislas"
+      ],
+      "args": "--hide burst_cannon_barrel,burst_cannon_base --clips idle_hull_1,fire_fusionblaster,die_1",
+      "mapping": {
+        "height": 1.9,
+        "idle": [
+          "idle_hull_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_fusionblaster"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "needs a look: burst_cannon_base may be the shared mount"
+    },
+    "sky_ray": {
+      "source": "skyray_gunship_codex",
+      "donor": [
+        "dunecrawler"
+      ],
+      "args": "--show sensors,engine_l,engine_r,markerlight_r,markerlight_l,seeker_r03,seeker_r02,seeker_r01,seeker_l03,seeker_l02,seeker_l01,skyray_turret,smartmissile_l,drone_l,smartmissile_r,drone_r,hammer_head --clips idle_hull,fire_left_smartmissile,fire_right_smartmissile,die_1b,die_2",
+      "mapping": {
+        "height": 3.3,
+        "idle": [
+          "idle_hull"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_left_smartmissile",
+          "fire_right_smartmissile"
+        ],
+        "die": [
+          "die_1b",
+          "die_2"
+        ]
+      }
+    },
+    "hammerhead": {
+      "source": "hammer_head_gunship_cosmocrat",
+      "donor": [
+        "skorpius"
+      ],
+      "args": "--show hammer_head,main_turret,main_rail_gun,sensors,engine_l,engine_r,drone_l,drone_r,burstcannon_l,burstcannon_r,burstbarrels_l,burstbarrels_r --clips idle_hull_1,fire_railgun,die_1",
+      "mapping": {
+        "height": 4.3,
+        "idle": [
+          "idle_hull_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_railgun"
+        ],
+        "die": [
+          "die_1"
+        ]
+      },
+      "note": "railgun loadout; every clip is borrowed from the stock hammerhead"
+    },
+    "riptide": {
+      "source": "xv-101_riptide",
+      "donor": [
+        "knightcastellan"
+      ],
+      "args": "--show box049,box061,left_gun_a,nova_shiel,box078,object001,box073,right_gun_,box045,torso,cylinder01,box084,box085,box006,box005,cylinder00,cylinder03 --clips idle_body01,idle_body02,idle_body03,move,fire_main,die",
+      "mapping": {
+        "height": 10.0,
+        "idle": [
+          "idle_body01",
+          "idle_body02",
+          "idle_body03"
+        ],
+        "move": [
+          "move"
+        ],
+        "melee": [
+          "fire_main"
+        ],
+        "fire": [
+          "fire_main"
+        ],
+        "die": [
+          "die"
+        ]
+      },
+      "note": "needs a look: mesh names say nothing about wargear, all meshes kept; no melee clip, the firing clip stands in"
+    },
+    "marker_drone": {
+      "source": "marker_drone",
+      "donor": [
+        "servoskull",
+        "infoslaveskull"
+      ],
+      "args": "--show tau_shield_drone --clips idle,idle_2,idle_3,move,die_1,die_2",
+      "mapping": {
+        "height": 0.7,
+        "idle": [
+          "idle",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move"
+        ],
+        "melee": [],
+        "fire": [],
+        "die": [
+          "die_1",
+          "die_2"
+        ]
+      }
+    },
+    "commander": {
+      "source": "commander_tgd",
+      "donor": [
+        "skimarshaluniq"
+      ],
+      "args": "--show tc_pelvis,tc_chest,tc_jetpack,tc_calfbooster_left,tc_calfbooster_right,tc_shoulderpad_left,tc_shoulderpad_right,tc_head_lv1,tc_arm_lv1_left,tc_arm_lv1_right,tc_leg_lv1_left,tc_leg_lv1_right,tc_hand_left,tc_hand_right,tc_plasma --clips idle_1,idle_3,idle_4,move_1,melee_attack_1,melee_attack_2,melee_attack_3,plasma_rifle_idle_firing,die_2,die_4",
+      "mapping": {
+        "height": 2.9,
+        "idle": [
+          "idle_1",
+          "idle_3",
+          "idle_4"
+        ],
+        "move": [
+          "move_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "plasma_rifle_idle_firing"
+        ],
+        "die": [
+          "die_2",
+          "die_4"
+        ]
+      },
+      "note": "needs a look: level 1 armour with plasma rifle; both hands kept, the right one may sit inside the rifle"
+    },
+    "ethereal": {
+      "source": "ethereal",
+      "donor": [
+        "tchnoarchuniq"
+      ],
+      "args": "--show ethereal,ethereal_cloak,ethereal_staff --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,special_ability_1,die_normal_1,die_normal_2",
+      "mapping": {
+        "height": 2.2,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2",
+          "melee_attack_3"
+        ],
+        "fire": [
+          "special_ability_1"
+        ],
+        "die": [
+          "die_normal_1",
+          "die_normal_2"
+        ]
+      },
+      "note": "needs a look: no firing clip in the source, special_ability_1 stands in for ranged attacks"
+    },
+    "overseer": {
+      "source": "tau_heavy_builder",
+      "donor": [
+        "tchpriestuniq"
+      ],
+      "args": "--hide weapon_combi_plasma,weapon_combi_melta,weapon_combi_flamer,weapon_storm_bolter,weapon_thunder_hammer,weapon_admech_axe,data_pad --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,idle_firing,die_1,die_2",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_1",
+          "idle_2",
+          "idle_3"
+        ],
+        "move": [
+          "move_run_1"
+        ],
+        "melee": [
+          "melee_attack_1",
+          "melee_attack_2"
+        ],
+        "fire": [
+          "idle_firing"
+        ],
+        "die": [
+          "die_1",
+          "die_2"
+        ]
+      },
+      "note": "needs a look: rig and mesh names are a borrowed engineer model; one hand gun kept, servo harness parts all kept"
+    },
+    "bld_hq": {
+      "source": "tau_hq",
+      "donor": [
+        "hq",
+        "headquarter"
+      ],
+      "building": true,
+      "args": "--show tau_hq,dome,tau_mast,tau_tower01,tau_tower02,tau_tower03,tau_tower04 --clips none",
+      "mapping": {
+        "height": 13,
+        "idle": []
+      },
+      "note": "needs a look: no idle clip in the source, exported without clips (rest pose); both add-ons shown"
+    },
+    "bld_barracks": {
+      "source": "tau_barracks",
+      "donor": [
+        "production1"
+      ],
+      "building": true,
+      "args": "--show tau_barracks --clips idle_1",
+      "mapping": {
+        "height": 9,
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_kroot_nest": {
+      "source": "tau_kroot_nest",
+      "donor": [
+        "production2"
+      ],
+      "building": true,
+      "args": "--show tau_krootnest_mesh,upper_tower_mesh,meatables,rope_01,rope_02,rope_04,banner,flag --clips idle",
+      "mapping": {
+        "height": 11,
+        "idle": [
+          "idle"
+        ]
+      }
+    },
+    "bld_vehicle": {
+      "source": "tau_vehicle_building",
+      "donor": [
+        "production3"
+      ],
+      "building": true,
+      "args": "--show tau_vehicle_building,tau_vehicle_building_roof,tau_vehicle_building_antenna,tau_vehicle_building_arm,pillar_1,pillar_2,pillar_3,pillar_4,pillar_5,pillar_6,pillar_7,pillar_8 --clips idle_1",
+      "mapping": {
+        "height": 11,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "note": "the landing transport is left out"
+    },
+    "bld_battlesuit": {
+      "source": "tau_shrine_of_mont_ka",
+      "donor": [
+        "production4"
+      ],
+      "building": true,
+      "args": "--show geo_shrinemontka_base,geo_shrinemontka_top,geochairl_long,geochairl_short,geochairr_long,geochairr_short --clips shrine_default_idle",
+      "mapping": {
+        "height": 10,
+        "idle": [
+          "shrine_default_idle"
+        ]
+      },
+      "note": "needs a look: the idle clip is 3001 frames long (large model file)"
+    },
+    "bld_beacon": {
+      "source": "tau_comm_array",
+      "donor": [
+        "pylon"
+      ],
+      "building": true,
+      "args": "--show bottom,com_tower_mast,antenna_1,antenna_2,antenna_3,antenna_4,antenna_5 --clips idle_not_activated",
+      "mapping": {
+        "height": 12,
+        "idle": [
+          "idle_not_activated"
+        ]
+      },
+      "note": "needs a look: mast height in the folded idle is unknown"
+    },
+    "bld_shield": {
+      "source": "tau_shield_generator",
+      "donor": [
+        "shieldsmall"
+      ],
+      "building": true,
+      "args": "--hide post_01,post_02,post_03,post_04,base,base_column,arm,crane_arm_middle,crane_arm_end,crane_foot_1,crane_foot_2,crane_foot_3,crane_foot_4,center_column,crane_column_top --clips idle_1",
+      "mapping": {
+        "height": 6,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "note": "needs a look: meshes object01-06 are unexplained and kept"
+    },
+    "bld_shield_large": {
+      "source": "tau_shield_generator",
+      "donor": [
+        "shieldlarge"
+      ],
+      "building": true,
+      "args": "--hide post_01,post_02,post_03,post_04,base,base_column,arm,crane_arm_middle,crane_arm_end,crane_foot_1,crane_foot_2,crane_foot_3,crane_foot_4,center_column,crane_column_top --clips idle_1",
+      "mapping": {
+        "height": 9,
+        "idle": [
+          "idle_1"
+        ]
+      },
+      "note": "same model as bld_shield, drawn larger"
+    },
+    "bld_delivery": {
+      "source": "orca_dropship",
+      "donor": [
+        "katadelivery"
+      ],
+      "building": true,
+      "args": "--show orca_engine01,orca_engine02,orca_engine04,orca_engine03,right_front_foot,left_front_foot,orca_body,orca_hull --clips idle",
+      "mapping": {
+        "height": 4.5,
+        "idle": [
+          "idle"
+        ]
+      },
+      "note": "needs a look: a landed transport stands for the delivery structure; footprint unknown"
+    },
+    "bld_listening_post": {
+      "source": "tau_listening_post",
+      "donor": [
+        "listeningpost"
+      ],
+      "building": true,
+      "args": "--show tau_listenting_post --clips none",
+      "mapping": {
+        "height": 7,
+        "idle": []
+      },
+      "note": "exported without clips (rest pose)"
+    },
+    "bld_listening_post_2": {
+      "source": "tau_listening_post",
+      "donor": [
+        "listeningpost_s2"
+      ],
+      "building": true,
+      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel --clips turret_idle_1",
+      "mapping": {
+        "height": 7.5,
+        "idle": [
+          "turret_idle_1"
+        ]
+      },
+      "note": "needs a look: which upgrade meshes belong to level 2 is read from their names"
+    },
+    "bld_listening_post_3": {
+      "source": "tau_listening_post",
+      "donor": [
+        "listeningpost_s3"
+      ],
+      "building": true,
+      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel,upgrade_02,upgrade_02_gun --clips turret_idle_1",
+      "mapping": {
+        "height": 8,
+        "idle": [
+          "turret_idle_1"
+        ]
+      },
+      "note": "needs a look: level 3 shows both upgrade sets together"
+    },
+    "bld_generator": {
+      "source": "tau_plasma_generator",
+      "donor": [
+        "powergenerator"
+      ],
+      "building": true,
+      "args": "--show plasma_generator,arm01,arm02,arm03,arm04,arm05,arm06,arm07,arm08 --clips none",
+      "mapping": {
+        "height": 6,
+        "idle": []
+      },
+      "note": "needs a look: no idle clip in the source, exported without clips (rest pose)"
+    },
+    "bld_power_node": {
+      "source": "tau_thermoplasma_generator",
+      "donor": [
+        "powernode"
+      ],
+      "building": true,
+      "args": "--show thermoplasma_generator --clips idle_1",
+      "mapping": {
+        "height": 5,
+        "idle": [
+          "idle_1"
+        ]
+      }
+    },
+    "bld_turret": {
+      "source": "tau_turret",
+      "donor": [
+        "turretsmall"
+      ],
+      "building": true,
+      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,burstcannons_l,burstbarrels_l,burstcannons_r,burstbarrels_r --clips idle_01",
+      "mapping": {
+        "height": 4,
+        "idle": [
+          "idle_01"
+        ]
+      }
+    },
+    "bld_turret_missile": {
+      "source": "tau_turret",
+      "donor": [
+        "turretsmall_cognislascannon"
+      ],
+      "building": true,
+      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,missile_pod_pivot,missile_pod_l,missile_pod_r,missile_pod_l_missile,missile_pod_r_missile --clips idle_01",
+      "mapping": {
+        "height": 4,
+        "idle": [
+          "idle_01"
+        ]
+      }
+    }
   }
 }

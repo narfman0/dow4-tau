@@ -36,13 +36,22 @@
     "_knightcastellan": [
       "riptide"
     ],
+    "_infoslaveskull": [
+      "shield_drone"
+    ],
     "_servoskull": [
-      "attack_drone"
+      "shield_drone"
     ],
     "_skimarshaluniq": [
       "commander"
     ],
+    "_commander": [
+      "commander"
+    ],
     "_tchnoarchuniq": [
+      "ethereal"
+    ],
+    "_ethereal": [
       "ethereal"
     ],
     "_tchpriestuniq": [

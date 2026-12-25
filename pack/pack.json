@@ -3,6 +3,8 @@
   "name": "Tau Empire",
   "value": 10,
   "donor": "AdeptusMechanicus",
+  "hideEffects": ["NoosphereBuff"],
+  "hud": { "sprites": ["ADM_", "SM_HUD_", "SPM_"], "from": [0, 0], "to": 0, "wash": { "to": 40, "sat": 0.38, "val": 1.25 } },
   "heroes": [
     {
       "id": "unit_tau_commander",

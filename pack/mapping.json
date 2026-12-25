@@ -681,6 +681,7 @@
     "bdg_tau_powernode*": "bld_power_node",
     "bdg_tau_turretsmall*": "bld_turret",
     "bdg_tau_turretsmall_cognislascannon*": "bld_turret_missile",
-    "bdg_tau_turretsmall_plasmaculverin*": "bld_turret_plasma"
+    "bdg_tau_turretsmall_plasmaculverin*": "bld_turret_plasma",
+    "tau_commander_escort*": "none"
   }
 }

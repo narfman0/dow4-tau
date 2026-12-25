@@ -463,7 +463,7 @@
           "die_1"
         ]
       },
-      "note": "railgun loadout; every clip is borrowed from the stock hammerhead"
+      "note": "needs a look: railgun loadout; every clip is borrowed from the stock hammerhead model"
     },
     "riptide": {
       "source": "xv-101_riptide",
@@ -725,7 +725,7 @@
           "idle_1"
         ]
       },
-      "note": "same model as bld_shield, drawn larger"
+      "note": "needs a look: same model as bld_shield, drawn larger; meshes object01-06 are unexplained and kept"
     },
     "bld_delivery": {
       "source": "orca_dropship",
@@ -753,7 +753,7 @@
         "height": 7,
         "idle": []
       },
-      "note": "exported without clips (rest pose)"
+      "note": "needs a look: exported without clips (rest pose)"
     },
     "bld_listening_post_2": {
       "source": "tau_listening_post",

@@ -19,7 +19,7 @@
     ["riptide", "Riptide"],
     ["piranha", "Piranha"],
     ["hammerhead", "Hammerhead"],
-    ["sky_ray", "Sky Ray"],
+    ["sky_ray", "Sky Ray", "bs4-tau"],
     ["kroot_shaper", "Kroot Shaper"]
   ],
   "buildings": [

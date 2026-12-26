@@ -91,7 +91,7 @@ No usable picture yet: Orca Transport.
 
 ## State on 2026-12-25
 
-- **Models:** 36 of 40 shown in the last showcase run (never drawn: `bld_delivery`, `kroot_shaper`, `overseer`, `shasui`).
+- **Models:** 38 of 40 shown in the last showcase run (never drawn: `bld_delivery`, `overseer`).
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 39 structures, 3 production buildings, 8 upgrade stages, 7 units of 4 kinds.
 - **Resource:** **Unity** (in the command point slot; pays for stratagems). Earned from time and the network's buildings: 0.1 a minute; per minute 0.05 for each headquarters, 0.06 for each relay, 0.03 for each production building. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 7.9 command points. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.

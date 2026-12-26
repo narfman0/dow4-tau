@@ -20,5 +20,20 @@
       "card": "ethereal",
       "blurb": "Caste leader who steadies the line (Technoarcheologist rules)."
     }
-  ]
+  ],
+  "resource": {
+    "name": "Unity",
+    "blurb": "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.",
+    "donorIncome": false,
+    "income": {
+      "time": {
+        "perMinute": 0.1,
+        "perStructure": {
+          "hq": 0.05,
+          "pylon": 0.06,
+          "production": 0.03
+        }
+      }
+    }
+  }
 }

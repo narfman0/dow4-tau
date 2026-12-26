@@ -461,7 +461,8 @@
         "die": [
           "die_1b",
           "die_2"
-        ]
+        ],
+        "aim": [{"yaw": "bone_left_missile_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert"]}, {"yaw": "bone_main_turret_horizontal_aim"}, {"yaw": "bone_right_missile_horizontal_aim", "arc": 50, "pitch": ["bone_right_missile_vert_aim"]}]
       },
       "note": "built once: parts right, but material hammerhead_a1 (most of the hull) baked black: converter fault"
     },
@@ -483,7 +484,8 @@
         ],
         "die": [
           "die_1"
-        ]
+        ],
+        "aim": [{"yaw": "bone_left_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert_aim"]}, {"yaw": "bone_main_turret_horizontal_aim", "pitch": ["bone_main_turret_vert_aim"]}, {"yaw": "bone_right_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_right_chaingun_vert_aim"]}]
       },
       "note": "built once: railgun loadout right; patches of the hull (material hammerhead_a1) baked black with no converter warning: converter fault. Height 3.3 = the scale of the Sky Ray, which is the same hull (4.3 drew it a third larger); every clip is borrowed from the stock hammerhead model"
     },
@@ -519,7 +521,8 @@
         ],
         "die": [
           "die_1"
-        ]
+        ],
+        "aim": [{"yaw": "bone_left_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert_aim"]}, {"yaw": "bone_main_turret_horizontal_aim", "pitch": ["bone_main_turret_vert_aim"]}, {"yaw": "bone_right_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_right_chaingun_vert_aim"]}]
       },
       "note": "new, not built yet: the ion cannon loadout (vis_main_ion_cannon) for the donor variant whose upgrade is named Ion Cannon, which was drawn with the railgun; the source has no ion firing clip, the railgun one stands in"
     },
@@ -547,7 +550,8 @@
         ],
         "die": [
           "die"
-        ]
+        ],
+        "aim": [{"yaw": "aim_horizontal_left", "arc": 50, "pitch": ["aim_vertical_left"]}, {"yaw": "aim_horizontal_left01", "arc": 50, "pitch": ["aim_vertical_left01"]}]
       },
       "note": "built once: looks right (all 17 meshes are one loadout); no melee clip, the firing clip stands in"
     },
@@ -875,12 +879,14 @@
         "listeningpost_s2"
       ],
       "building": true,
-      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel --clips turret_idle_1",
+      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel --clips turret_idle_1,fire_nomovement",
       "mapping": {
         "height": 7.5,
         "idle": [
           "turret_idle_1"
-        ]
+        ],
+        "fire": ["fire_nomovement"],
+        "aim": [{"yaw": "bone_horizontal_aim", "pitch": ["bone_upgrade_01_vertical"]}]
       },
       "note": "built once: looks right (tower, struts, twin guns)"
     },
@@ -890,12 +896,14 @@
         "listeningpost_s3"
       ],
       "building": true,
-      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel,upgrade_02,upgrade_02_gun --clips turret_idle_1",
+      "args": "--show tau_listenting_post,upgrade_01,upgrade_01_02,upgrade_01_optics,upgrade_01_lgun,upgrade_01_lgun_barrel,upgrade_01_rgun,upgrade_01_rgun_barrel,upgrade_02,upgrade_02_gun --clips turret_idle_1,fire_nomovement",
       "mapping": {
         "height": 9.3,
         "idle": [
           "turret_idle_1"
-        ]
+        ],
+        "fire": ["fire_nomovement"],
+        "aim": [{"yaw": "bone_horizontal_aim", "pitch": ["bone_upgrade_01_vertical", "bone_upgrade_02_vertical"]}]
       },
       "note": "built once: tower with both upgrade sets, as the vis_level animations stack them; the big upper housing overlaps the twin guns a little. Height 9.3 = the scale of the other two levels (8 shrank the tower on the last upgrade)"
     },
@@ -944,12 +952,14 @@
         "turretsmall"
       ],
       "building": true,
-      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,burstcannons_l,burstbarrels_l,burstcannons_r,burstbarrels_r --clips idle_01",
+      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,burstcannons_l,burstbarrels_l,burstcannons_r,burstbarrels_r --clips idle_01,fire_burst_cannons",
       "mapping": {
         "height": 3.2,
         "idle": [
           "idle_01"
-        ]
+        ],
+        "fire": ["fire_burst_cannons"],
+        "aim": [{"yaw": "aim_horizontal_main", "pitch": ["aim_vertical_main"]}]
       },
       "note": "built once: looks right (vis_burst_cannons). Height 3.2 gives a footprint of 4.6 m, the donor turret measured 4.6 x 4.4 m (4 made it 5.8 m). Also stands in for the flamer turret: the source has no flamer"
     },
@@ -959,12 +969,14 @@
         "turretsmall_cognislascannon"
       ],
       "building": true,
-      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,missile_pod_pivot,missile_pod_l,missile_pod_r,missile_pod_l_missile,missile_pod_r_missile --clips idle_01",
+      "args": "--show turret_body,turret_leg_left,turret_leg_front,turret_leg_right,turret_leg_rear,turret_sensory_box,turret_head,missile_pod_pivot,missile_pod_l,missile_pod_r,missile_pod_l_missile,missile_pod_r_missile --clips idle_01,fire_missile_plasma",
       "mapping": {
         "height": 3.2,
         "idle": [
           "idle_01"
-        ]
+        ],
+        "fire": ["fire_missile_plasma"],
+        "aim": [{"yaw": "aim_horizontal_main", "pitch": ["aim_vertical_main"]}]
       },
       "note": "built once: looks right (vis_missile_pods)"
     },
@@ -991,7 +1003,9 @@
         "height": 3.2,
         "idle": [
           "idle_01"
-        ]
+        ],
+        "fire": ["fire_missile_plasma"],
+        "aim": [{"yaw": "aim_horizontal_main", "pitch": ["aim_vertical_main"]}]
       },
       "note": "new, not built yet: the plasma rifle loadout (vis_plasma_rifles) for the turret named Plasma Drone Turret, which was drawn with burst cannons. The loader reports vertex count mismatches on the two plasma_rifle meshes of this file (it loads them in its lenient mode): needs a look"
     }

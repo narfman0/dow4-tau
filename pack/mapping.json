@@ -339,6 +339,25 @@
       "height": 3.3,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "bone_left_missile_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_left_chaingun_vert"
+          ]
+        },
+        {
+          "yaw": "bone_main_turret_horizontal_aim"
+        },
+        {
+          "yaw": "bone_right_missile_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_right_missile_vert_aim"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "hammerhead": {
@@ -355,6 +374,28 @@
       "height": 3.3,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "bone_left_chaingun_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_left_chaingun_vert_aim"
+          ]
+        },
+        {
+          "yaw": "bone_main_turret_horizontal_aim",
+          "pitch": [
+            "bone_main_turret_vert_aim"
+          ]
+        },
+        {
+          "yaw": "bone_right_chaingun_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_right_chaingun_vert_aim"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "hammerhead_ion": {
@@ -371,6 +412,28 @@
       "height": 3.3,
       "move": [],
       "melee": [],
+      "aim": [
+        {
+          "yaw": "bone_left_chaingun_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_left_chaingun_vert_aim"
+          ]
+        },
+        {
+          "yaw": "bone_main_turret_horizontal_aim",
+          "pitch": [
+            "bone_main_turret_vert_aim"
+          ]
+        },
+        {
+          "yaw": "bone_right_chaingun_horizontal_aim",
+          "arc": 50,
+          "pitch": [
+            "bone_right_chaingun_vert_aim"
+          ]
+        }
+      ],
       "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "riptide": {
@@ -392,6 +455,22 @@
       "height": 10.0,
       "melee": [
         "fire_main"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_left",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_left01",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left01"
+          ]
+        }
       ]
     },
     "marker_drone": {
@@ -552,14 +631,37 @@
       "idle": [
         "turret_idle_1"
       ],
-      "height": 7.5
+      "height": 7.5,
+      "fire": [
+        "fire_nomovement"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_horizontal_aim",
+          "pitch": [
+            "bone_upgrade_01_vertical"
+          ]
+        }
+      ]
     },
     "bld_listening_post_3": {
       "source": "bld_listening_post_3",
       "idle": [
         "turret_idle_1"
       ],
-      "height": 9.3
+      "height": 9.3,
+      "fire": [
+        "fire_nomovement"
+      ],
+      "aim": [
+        {
+          "yaw": "bone_horizontal_aim",
+          "pitch": [
+            "bone_upgrade_01_vertical",
+            "bone_upgrade_02_vertical"
+          ]
+        }
+      ]
     },
     "bld_generator": {
       "source": "bld_generator",
@@ -578,21 +680,54 @@
       "idle": [
         "idle_01"
       ],
-      "height": 3.2
+      "height": 3.2,
+      "fire": [
+        "fire_burst_cannons"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        }
+      ]
     },
     "bld_turret_missile": {
       "source": "bld_turret_missile",
       "idle": [
         "idle_01"
       ],
-      "height": 3.2
+      "height": 3.2,
+      "fire": [
+        "fire_missile_plasma"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        }
+      ]
     },
     "bld_turret_plasma": {
       "source": "bld_turret_plasma",
       "idle": [
         "idle_01"
       ],
-      "height": 3.2
+      "height": 3.2,
+      "fire": [
+        "fire_missile_plasma"
+      ],
+      "aim": [
+        {
+          "yaw": "aim_horizontal_main",
+          "pitch": [
+            "aim_vertical_main"
+          ]
+        }
+      ]
     }
   },
   "units": {

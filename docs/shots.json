@@ -1,0 +1,40 @@
+{
+  "pack": "tau",
+  "run": "t03-tau",
+  "base": {"run": "t03-tau", "shot": 7},
+  "match": {"run": "m03-tau", "shot": 9, "crop": [1200, 440, 1800, 810]},
+  "units": [
+    ["commander", "Tau Commander"],
+    ["ethereal", "Ethereal"],
+    ["fire_warrior", "Fire Warrior Strike Team"],
+    ["pathfinder", "Pathfinders"],
+    ["pathfinder_rail", "Pathfinders (rail rifles)"],
+    ["kroot", "Kroot Carnivores"],
+    ["krootox", "Krootox Riders"],
+    ["vespid", "Vespid Stingwings"],
+    ["builder", "Builder Drone"],
+    ["marker_drone", "Marker Drone", "t02-tau"],
+    ["crisis_suit", "Crisis Battlesuits"],
+    ["broadside", "Broadside Battlesuits"],
+    ["riptide", "Riptide"],
+    ["piranha", "Piranha"],
+    ["hammerhead", "Hammerhead"],
+    ["sky_ray", "Sky Ray"]
+  ],
+  "buildings": [
+    ["bld_hq", "Cadre Headquarters"],
+    ["bld_barracks", "Fire Caste Barracks"],
+    ["bld_vehicle", "Vehicle Beacon"],
+    ["bld_battlesuit", "Mont'ka Shrine"],
+    ["bld_beacon", "Drone Beacon"],
+    ["bld_shield", "Shield Generator"],
+    ["bld_shield_large", "Large Shield Generator"],
+    ["bld_listening_post", "Listening Post"],
+    ["bld_listening_post_2", "Listening Post (upgraded)"],
+    ["bld_generator", "Plasma Generator"],
+    ["bld_power_node", "Power Node"],
+    ["bld_turret", "Drone Turret"],
+    ["bld_turret_plasma", "Plasma Drone Turret"]
+  ],
+  "missing": ["Kroot Shaper", "Kroot Shaping Centre", "Orca Transport"]
+}

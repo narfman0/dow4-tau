@@ -1,11 +1,11 @@
 {
   "pack": "tau",
-  "run": "t03-tau",
-  "base": {"run": "t03-tau", "shot": 7},
-  "match": {"run": "m03-tau", "shot": 9, "crop": [1200, 440, 1800, 810]},
+  "run": "sf4-tau",
+  "base": {"run": "bs4-tau", "shot": "base_02", "crop": [330, 60, 1365, 780]},
+  "match": {"run": "bs4-tau", "shot": "base_19", "crop": [330, 60, 1365, 780], "staged": true},
   "units": [
     ["commander", "Tau Commander"],
-    ["ethereal", "Ethereal"],
+    ["ethereal", "Ethereal", "rt4-tau"],
     ["fire_warrior", "Fire Warrior Strike Team"],
     ["pathfinder", "Pathfinders"],
     ["pathfinder_rail", "Pathfinders (rail rifles)"],
@@ -13,28 +13,30 @@
     ["krootox", "Krootox Riders"],
     ["vespid", "Vespid Stingwings"],
     ["builder", "Builder Drone"],
-    ["marker_drone", "Marker Drone", "t02-tau"],
+    ["marker_drone", "Marker Drone", "rt4-tau"],
     ["crisis_suit", "Crisis Battlesuits"],
-    ["broadside", "Broadside Battlesuits"],
+    ["broadside", "Broadside Battlesuits", "rt4-tau"],
     ["riptide", "Riptide"],
     ["piranha", "Piranha"],
     ["hammerhead", "Hammerhead"],
-    ["sky_ray", "Sky Ray"]
+    ["sky_ray", "Sky Ray"],
+    ["kroot_shaper", "Kroot Shaper"]
   ],
   "buildings": [
     ["bld_hq", "Cadre Headquarters"],
-    ["bld_barracks", "Fire Caste Barracks"],
+    ["bld_barracks", "Fire Caste Barracks", "rt4-tau"],
     ["bld_vehicle", "Vehicle Beacon"],
     ["bld_battlesuit", "Mont'ka Shrine"],
-    ["bld_beacon", "Drone Beacon"],
-    ["bld_shield", "Shield Generator"],
-    ["bld_shield_large", "Large Shield Generator"],
-    ["bld_listening_post", "Listening Post"],
+    ["bld_beacon", "Drone Beacon", "rt4-tau"],
+    ["bld_shield", "Shield Generator", "bs4-tau"],
+    ["bld_shield_large", "Large Shield Generator", "bs4-tau"],
+    ["bld_listening_post", "Listening Post", "rt4-tau"],
     ["bld_listening_post_2", "Listening Post (upgraded)"],
     ["bld_generator", "Plasma Generator"],
     ["bld_power_node", "Power Node"],
     ["bld_turret", "Drone Turret"],
-    ["bld_turret_plasma", "Plasma Drone Turret"]
+    ["bld_turret_plasma", "Plasma Drone Turret"],
+    ["bld_kroot_nest", "Kroot Shaping Centre"]
   ],
-  "missing": ["Kroot Shaper", "Kroot Shaping Centre", "Orca Transport"]
+  "missing": ["Orca Transport"]
 }

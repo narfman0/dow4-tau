@@ -144,7 +144,7 @@
       }
     },
     "kroot": {
-      "source": "kroot_warrior",
+      "source": "kroot_warrior", "surface": {"organic": true},
       "donor": [
         "sicarian"
       ],
@@ -185,7 +185,7 @@
       ]
     },
     "kroot_shaper": {
-      "source": "kroot_shaper",
+      "source": "kroot_shaper", "surface": {"organic": true},
       "donor": [
         "sicarianalpha"
       ],
@@ -216,7 +216,7 @@
       "note": "built once: looks right (blades in both hands, cloak and bone trophies, no rifle)"
     },
     "vespid": {
-      "source": "vespid",
+      "source": "vespid", "surface": {"organic": true},
       "donor": [
         "electropriest"
       ],
@@ -328,7 +328,7 @@
       "note": "built once: looks right (flamer + fusion blaster); no melee clip in the source, the flamer clip stands in"
     },
     "krootox": {
-      "source": "krootox",
+      "source": "krootox", "surface": {"organic": true},
       "donor": [
         "katabreach"
       ],

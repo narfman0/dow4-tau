@@ -1,0 +1,10 @@
+[
+  {"id": "tau", "name": "T'au", "primary": [255, 183, 94], "secondary": [75, 29, 28], "trim": [233, 226, 214]},
+  {"id": "borkan", "name": "Bork'an", "primary": [190, 208, 231], "secondary": [78, 90, 100], "trim": [1, 138, 167]},
+  {"id": "dalyth", "name": "Dal'yth", "primary": [21, 64, 1], "secondary": [210, 220, 213], "trim": [85, 15, 160]},
+  {"id": "dyanoi", "name": "D'yanoi", "primary": [119, 97, 61], "secondary": [255, 255, 255], "trim": [99, 180, 235]},
+  {"id": "falshia", "name": "Fal'shia", "primary": [200, 0, 0], "secondary": [253, 205, 141], "trim": [115, 0, 5]},
+  {"id": "sacea", "name": "Sa'cea", "primary": [95, 114, 147], "secondary": [40, 46, 52], "trim": [243, 120, 30]},
+  {"id": "taun", "name": "Tau'n", "primary": [255, 255, 255], "secondary": [40, 40, 40], "trim": [226, 170, 0]},
+  {"id": "viorla", "name": "Vior'la", "primary": [184, 195, 157], "secondary": [75, 87, 69], "trim": [131, 3, 20]}
+]

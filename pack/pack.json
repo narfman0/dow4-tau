@@ -11,14 +11,14 @@
       "donor": "unit_adm_skimarshaluniq_default",
       "name": "Tau Commander",
       "card": "commander",
-      "blurb": "Battlesuit commander of the cadre (Skitarii Marshal rules)."
+      "blurb": "Battlesuit commander of the cadre."
     },
     {
       "id": "unit_tau_ethereal",
       "donor": "unit_adm_tchnoarchuniq_default",
       "name": "Ethereal",
       "card": "ethereal",
-      "blurb": "Caste leader who steadies the line (Technoarcheologist rules)."
+      "blurb": "Caste leader who steadies the line."
     }
   ],
   "resource": {

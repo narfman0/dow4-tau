@@ -1,7 +1,26 @@
 {
   "names": {
     "unit_tau_commander_name": "Tau Commander",
-    "unit_tau_ethereal_name": "Ethereal"
+    "unit_tau_ethereal_name": "Ethereal",
+    "context_menu_tooltip_buff_tau_shieldlarge_damage_reduction_area_title": "Shield Generator",
+    "context_menu_tooltip_buff_adm_shieldlarge_damage_reduction_area_title": "Shield Generator",
+    "context_menu_tooltip_buff_tau_skimarshaluniq_statboost_buff_title": "Command and Control",
+    "context_menu_tooltip_buff_adm_skimarshaluniq_statboost_buff_title": "Command and Control",
+    "res_tau_moremodels_electropriest_upgrade2_description": "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.",
+    "res_tau_moremodels_kastelan_upgrade1_description": "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.",
+    "res_tau_moremodels_kastelan_upgrade2_description": "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.",
+    "res_tau_moremodels_sicarian_upgrade1_description": "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.",
+    "res_tau_moremodels_sicarian_upgrade2_description": "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.",
+    "res_tau_production2_electropriest_buff_description": "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.",
+    "res_tau_production1_moremodels_upgrade1_description": "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>",
+    "res_tau_production1_moremodels_upgrade2_description": "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>",
+    "res_tau_production2_moremodels_upgrade1_description": "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>",
+    "res_tau_production2_moremodels_upgrade2_description": "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>",
+    "bdg_tau_pylon_s1_networked_role": "Utility Structure",
+    "unit_tau_tchpriestuniq_default_role": "Commander",
+    "tooltip_overview_noosphere_network_buff_level_2_content": "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>",
+    "tooltip_overview_noosphere_network_buff_level_4_content": "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Neutron Blasters</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>",
+    "tooltip_overview_noosphere_network_buff_level_6_content": "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>"
   },
   "prefixes": {
     "unit_tau_skivanguard": "Fire Warrior Strike Team",
@@ -191,24 +210,73 @@
     "abi_tau_sicarian_reduce_incoming_meleedmg": "Hunter's Reflexes",
     "abi_tau_skorpius_disruptormissile_attack": "Seeker Missile",
     "abi_tau_tchnoarchuniq_repairarm": "Repair Drone",
-    "abi_tau_tchnoarchuniq_selfrepair": "Sense of Stone"
+    "abi_tau_tchnoarchuniq_selfrepair": "Sense of Stone",
+    "res_tau_hq_damage_cult": "Song of the Fire Caste",
+    "abi_tau_skimarshaluniq_attach_buff": "Drone Escort",
+    "abi_tau_skimarshaluniq_attach_character": "Drone Escort",
+    "abi_tau_tchnoarchuniq_attach_buff": "Shared Sight",
+    "abi_tau_tchnoarchuniq_attach_character": "Shared Sight",
+    "abi_tau_skimarshaluniq_attach_buff_ap": "Markerlit Targets",
+    "abi_tau_skimarshaluniq_attach_buff_xp": "Battle Records",
+    "abi_tau_skimarshaluniq_modelincrease": "Added Bodyguards",
+    "upg_tau_skimarshaluniq_attach_buff": "Drone Escort",
+    "upg_tau_tchnoarchuniq_attach_buff": "Shared Sight",
+    "abi_tau_tchnoarchuniq_servoclaw": "Blade Mastery",
+    "upg_tau_skimarshaluniq_attach_buff_ap": "Markerlit Targets",
+    "upg_tau_skimarshaluniq_attach_buff_xp": "Battle Records",
+    "upg_tau_skimarshaluniq_modelincrease": "Added Bodyguards",
+    "upg_tau_tchnoarchuniq_cognisflamer": "Flamer Drone",
+    "upg_tau_tchnoarchuniq_servoclaw": "Blade Mastery"
+  },
+  "weapons": {
+    "listeningpost2": "Twin Ion Cannon",
+    "listeningpost3": "Railgun"
   },
   "words": [
-    [
-      "Adeptus Mechanicus",
-      "Tau Empire"
-    ],
-    [
-      "Skitarii",
-      "Fire Caste"
-    ],
-    [
-      "Noosphere Network",
-      "Drone Network"
-    ],
-    [
-      "Noosphere",
-      "Drone Network"
-    ]
+    ["Radium Serpenta/Control Stave", "Plasma Rifle"],
+    ["an Emanatus Field Generator", "a Shield Generator"],
+    ["Corpuscarii Electro-priest", "Vespid Stingwings"],
+    ["Corpuscarii Electro-Priest", "Vespid Stingwings"],
+    ["Kastelan Robot Maniple's", "Crisis Battlesuits'"],
+    ["Ironstrider Ballistarius", "Piranha"],
+    ["Emanatus Field Generator", "Shield Generator"],
+    ["Thermic Plasma Regulator", "Plasma Generator"],
+    ["Ironstrider Ballistarii", "Piranhas"],
+    ["Accompanied by Skitarii", "Accompanied by Fire Warriors"],
+    ["Kastelan Robot Maniple", "Crisis Battlesuits"],
+    ["Skorpius Disintegrator", "Hammerhead"],
+    ["Cognis Weapon Platform", "Drone Turret"],
+    ["Heavy Phosphor Blaster", "Railgun"],
+    ["Cult Mechanicus units", "auxiliary units"],
+    ["Cybernetica Datasmith", "Builder Drone"],
+    ["Void Shield Generator", "Large Shield Generator"],
+    ["Sicarian Ruststalker", "Kroot Carnivores"],
+    ["War Cohort Armouries", "Vehicle Beacons"],
+    ["Kataphron Destroyer", "Broadside Battlesuits"],
+    ["Dominus Forgeshrine", "Cadre Headquarters"],
+    ["Adeptus Mechanicus", "Tau Empire"],
+    ["Protector Protocol", "Target Lock"],
+    ["Kataphron Breacher", "Krootox Riders"],
+    ["Onager Dunecrawler", "Sky Ray"],
+    ["Technoarcheologist", "Ethereal"],
+    ["War Cohort Armoury", "Vehicle Beacon"],
+    ["Noosphere Network", "Drone Network"],
+    ["Skitarii Vanguard", "Fire Warrior Strike Team"],
+    ["an Omnissian Cult", "a Kroot Shaping Centre"],
+    ["Knight Castellan", "Riptide"],
+    ["Skitarii Marshal", "Tau Commander"],
+    ["War Cohort Altar", "Fire Caste Barracks"],
+    ["Kastelan Robots", "Crisis Battlesuits"],
+    ["Skitarii Ranger", "Pathfinders"],
+    ["Cogitator Relay", "Drone Beacon"],
+    ["Omnissian Cult", "Kroot Shaping Centre"],
+    ["Control Edict", "Command and Control"],
+    ["a servo-skull", "a marker drone"],
+    ["Heavy Stubber", "Twin Ion Cannon"],
+    ["Nulpherus-1", "Earth Caste Overseer"],
+    ["Noosphere", "Drone Network"],
+    ["Drop Keep", "Mont'ka Shrine"],
+    ["Sensorium", "Listening Post"],
+    ["Skitarii", "Fire Caste"]
   ]
 }

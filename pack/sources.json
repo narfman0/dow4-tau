@@ -481,7 +481,7 @@
     "hammerhead": {
       "source": "hammer_head_gunship_cosmocrat",
       "donor": [
-        "skorpius"
+        "skorpius_ferrumitecannon"
       ],
       "args": "--show hammer_head,main_turret,main_rail_gun,sensors,engine_l,engine_r,drone_l,drone_r,burstcannon_l,burstcannon_r,burstbarrels_l,burstbarrels_r --clips idle_hull_1,fire_railgun,die_1",
       "mapping": {
@@ -504,7 +504,7 @@
     "hammerhead_ion": {
       "source": "hammer_head_gunship_cosmocrat",
       "donor": [
-        "skorpius_ferrumitecannon"
+        "skorpius"
       ],
       "show": [
         "hammer_head",
@@ -536,7 +536,7 @@
         ],
         "aim": [{"yaw": "bone_left_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert_aim"]}, {"yaw": "bone_main_turret_horizontal_aim", "pitch": ["bone_main_turret_vert_aim"]}, {"yaw": "bone_right_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_right_chaingun_vert_aim"]}]
       },
-      "note": "new, not built yet: the ion cannon loadout (vis_main_ion_cannon) for the donor variant whose upgrade is named Ion Cannon, which was drawn with the railgun; the source has no ion firing clip, the railgun one stands in"
+      "note": "the ion cannon loadout (vis_main_ion_cannon), for the donor's default gun (area damage against infantry); the source has no ion firing clip, the railgun one stands in"
     },
     "riptide": {
       "source": "xv-101_riptide",

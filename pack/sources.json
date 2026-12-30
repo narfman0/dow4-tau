@@ -1,7 +1,6 @@
 {
   "race": "tau",
   "teamcolour": "tau_race/tau.teamcolour",
-  "units": {"tau_commander_escort*": "none"},
   "models": {
     "fire_warrior": {
       "source": "fire_warrior_codex",

@@ -2,7 +2,8 @@
   "units": [
     {
       "id": "unit_tau_commander",
-      "donor": "unit_adm_skimarshaluniq_default"
+      "donor": "unit_adm_skimarshaluniq_default",
+      "spacing": 2.2
     },
     {
       "id": "unit_tau_ethereal",

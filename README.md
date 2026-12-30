@@ -39,8 +39,8 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 
 ## Abilities
 
-*Built 2026-12-30, not tested in a match and not in a release yet; it needs a shared plugin newer than 0.4.7.* They are built from abilities of the
-stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+*Not in a release yet; it needs a shared plugin newer than 0.4.7.* The bold ones were all tested in matches on 2026-12-30, and the computer
+player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 
 | Who | Ability |
 |---|---|
@@ -61,6 +61,8 @@ stock game (all factions) with own numbers, names and texts; their effects and s
 
 Bold = new or changed. The Hammerhead starts with the ion cannon against infantry; the railgun is its upgrade against vehicles. Upgrades, research,
 stratagems and abilities have pictures of the pack's own; none of the Mechanicus' is left.
+
+![Wargear of the Commander, the Ethereal and the Crisis Battlesuits; research; turret upgrades](docs/panels.jpg)
 
 ## Buildings
 

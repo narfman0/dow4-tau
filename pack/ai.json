@@ -1,0 +1,39 @@
+{
+  "_comment": "Tau: keep their distance. Kroot in front, Fire Warriors behind, many turrets.",
+  "phases": [
+    {"warriors": 0.4, "pathfinders": 1.5, "scouts": 0.9},
+    {"hunt": 0.6, "warriors": 0.4, "pathfinders": 1.2, "scouts": 0.5},
+    {"hunt": 0.3, "warriors": 1, "broadsides": 0.6, "krootox": 0.8, "pathfinders": 0.5, "scouts": 0.2},
+    {"hunt": 0.5, "warriors": 0.4, "broadsides": 0.9, "krootox": 1.1, "crisis": 0.9, "piranha": 0.9, "vespid": 0.9, "pathfinders": 1.8},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15}
+  ],
+  "lateFrom": 4,
+  "late": {
+    "armour": {"hammerhead": 1.2, "skyray": 0.3, "pathfinders": 0.6, "broadsides": 1, "krootox": 1},
+    "suits": {"crisis": 2, "broadsides": 2, "krootox": 1.4},
+    "kauyon": {"pathfinders": 0.9, "krootox": 2, "broadsides": 0.8, "hunt": 1, "skyray": 0.2, "vespid": 0.9, "piranha": 0.9}
+  },
+  "army": [[6, 8], [7, 9], [8, 10], [9, 11], [10, 12], [11, 13], [12, 14]],
+  "strength": [[10, 18], [14, 26], [22, 42], [34, 62], [57, 92], [87, 130], [128, 200]],
+  "income": [[0, 0], [500, 20], [600, 35], [720, 45], [800, 55], [900, 65], [1000, 75]],
+  "forts": {
+    "bdg_adm_turretsmall_cognishvystubber_s1": [2, 3, 5, 8, 10, 11, 13]
+  },
+  "defend": [0.8, 1, 0.5],
+  "lists": {
+    "warriors": {"tier": 0, "units": {"unit_adm_skivanguard_radium_default": 2}},
+    "pathfinders": {"tier": 0, "units": {"unit_adm_skiranger_galvrifle_default": 1, "unit_adm_skivanguard_radium_default": 1}},
+    "hunt": {"tier": 0, "units": {"unit_adm_sicarian_blades_default": 1, "unit_adm_skivanguard_radium_default": [2, 2]}},
+    "kroot": {"tier": 0, "units": {"unit_adm_sicarian_blades_default": 1}},
+    "krootox": {"tier": 1, "units": {"unit_adm_katabreach_hvyarcrifle_default": 1, "unit_adm_sicarian_blades_default": [1, 2]}},
+    "broadsides": {"tier": 1, "units": {"unit_adm_katadestroy_gravcannon_default": 2}},
+    "vespid": {"tier": 1, "units": {"unit_adm_electropriest_gauntlets_default": 1}},
+    "crisis": {"tier": 1, "units": {"unit_adm_kastelan_incencomb_default": 1}},
+    "piranha": {"tier": 1, "units": {"unit_adm_ironstrider_cognisauto_default": 1}},
+    "skyray": {"tier": 2, "units": {"unit_adm_dunecrawler_eradicbeamer_default": 1}},
+    "hammerhead": {"tier": 2, "units": {"unit_adm_skorpius_ferrumitecannon": 1}},
+    "scouts": {"tier": 0, "units": {"unit_adm_skiranger_galvrifle_default": 2}}
+  }
+}

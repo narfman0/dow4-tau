@@ -3,13 +3,23 @@
     {
       "id": "unit_tau_commander",
       "donor": "unit_adm_skimarshaluniq_default",
-      "spacing": 2.2
+      "spacing": 2.2,
+      "boards": false
     },
     {
       "id": "unit_tau_ethereal",
       "donor": "unit_adm_tchnoarchuniq_default"
     }
   ],
+  "offers": [
+    { "at": "bdg_adm_production1", "like": "unit_adm_sicarian_blades_default", "unit": "unit_tau_devilfish", "price": [200, 15], "time": 20, "rating": 8 }
+  ],
+  "extra": {
+    "unit_tau_devilfish": {"donor": "unit_adm_skorpius_ferrumitecannon", "card": "devilfish", "hp": 0.75, "armor": -2, "speed": 1.75, "damage": 1.5, "ap": -3, "silent": ["wpn_adm_skorpius_ferrumitecannon"], "population": 6, "upkeep": 16.0, "equipment": "upg_tau_devilfish", "transport": {"squads": 2}}
+  },
+  "drop": {
+    "unit_tau_devilfish": ["*"]
+  },
   "abilities": {
     "abi_tau_photon_grenades": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_adm_skivanguard"], "radius": 30, "duration": 6, "cooldown": 45, "buff": {"AllDamage": -0.2}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.2]], "auto": "aoe_damage_owner_center" },
     "abi_tau_markerlights": { "like": "abi_spm_termcptuniq_offense_debuff", "give": ["unit_adm_skiranger"], "radius": 50, "duration": 10, "cooldown": 45, "stack": false, "buff": {"AllDamage": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", 0.15]], "auto": "gorkanaut_selfDmgBuff" },
@@ -28,9 +38,9 @@
     "unit_adm_skiranger": {"hp": 1.0, "speed": 1.15, "cost": 0.9},
     "unit_adm_sicarian": {"squad": 1.3, "hp": 0.75, "cost": 0.85},
     "unit_adm_electropriest": {"hp": 1.1, "speed": 1.25, "cost": 1.15},
-    "unit_adm_kastelan": {"hp": 0.85, "speed": 1.1, "damage": 1.1},
-    "unit_adm_katabreach": {"hp": 1.2, "speed": 1.2, "cost": 1.1},
-    "unit_adm_katadestroy": {"hp": 0.85, "speed": 0.85, "damage": 1.2},
+    "unit_adm_kastelan": {"hp": 0.85, "speed": 1.1, "damage": 1.1, "boards": false},
+    "unit_adm_katabreach": {"hp": 1.2, "speed": 1.2, "cost": 1.1, "boards": false},
+    "unit_adm_katadestroy": {"hp": 0.85, "speed": 0.85, "damage": 1.2, "boards": false},
     "unit_adm_ironstrider": {"hp": 0.8, "speed": 1.25, "cost": 0.9},
     "unit_adm_dunecrawler": {"hp": 0.85, "speed": 1.15},
     "unit_adm_skorpius": {"hp": 1.0, "speed": 1.1, "damage": 1.15},

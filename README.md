@@ -31,11 +31,20 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 | Piranha | `unit_adm_ironstrider*` |
 | Sky Ray | `unit_adm_dunecrawler*` |
 | Hammerhead | `unit_adm_skorpius*` |
+| Devilfish (carries two squads) | extra unit, on sale in the Fire Caste Barracks |
 | Riptide | `unit_adm_knightcastellan*` |
 | Marker Drone | `unit_adm_infoslaveskull*` |
 | Tau Commander | `unit_adm_skimarshaluniq*` |
 | Ethereal | `unit_adm_tchnoarchuniq*` |
 | Earth Caste Overseer | `unit_adm_tchpriestuniq*` |
+
+## Transports
+
+Not in 0.6.0. The **Devilfish** is a new unit from the Fire Caste Barracks: 200 requisition, 15 power, 20 seconds. It is fast, lightly armoured, shoots at infantry
+with burst cannons, and carries two squads on foot, the Ethereal included. Select infantry and right-click on it to board; its button "Unload" lets everybody out.
+A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When it is destroyed, its passengers are thrown out with 40 % less health.
+Battlesuits (Crisis, Broadside, the Commander), Krootox Riders and vehicles stay outside. The computer player neither buys nor loads it.
+It needs a shared plugin newer than 0.6.0.
 
 ## Abilities
 

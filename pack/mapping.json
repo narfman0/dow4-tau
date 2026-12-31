@@ -354,6 +354,27 @@
         "eff_lascannon_L": ["bone_middle_horiz", -0.002051, 1.875, 2.768]
       }
     },
+    "devilfish": {
+      "source": "devilfish",
+      "idle": ["idle_hull_1"],
+      "fire": ["fire_burstcannon"],
+      "die": ["die_1"],
+      "height": 3.0,
+      "move": [],
+      "melee": [],
+      "aim": [{"yaw": "bone_middle_horiz_aim", "arc": 60}, {"yaw": "bone_left_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert_aim"]}, {"yaw": "bone_right_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_right_chaingun_vert_aim"]}],
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_ferrumitecannon": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003],
+        "eff_weapon_cognisheavystubber": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003],
+        "eff_weapon_cognisheavystubber_L": ["bone_leftt_chaingun_move", -1.783, 1.64, 2.023],
+        "eff_weapon_cognisheavystubber_R": ["bone_right_chaingun_move", 1.783, 1.639, 2.028],
+        "eff_weapon_disruptormissile_L_U": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003],
+        "eff_weapon_disruptormissile_R_U": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003],
+        "eff_weapon_disruptormissile_L_M": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003],
+        "eff_weapon_disruptormissile_R_M": ["bone_mid_chaingun_turret", 1.527e-06, 1.782, 4.003]
+      }
+    },
     "sky_ray": {
       "source": "sky_ray",
       "idle": [
@@ -863,6 +884,8 @@
     "adm_ironstrider_cognislas*": "piranha_fusion",
     "mod_adm_ironstrider_cognislas*": "piranha_fusion",
     "tau_ironstrider_cognislas*": "piranha_fusion",
+    "tau_devilfish": "devilfish",
+    "tau_devilfish*": "devilfish",
     "adm_dunecrawler*": "sky_ray",
     "mod_adm_dunecrawler*": "sky_ray",
     "tau_dunecrawler*": "sky_ray",

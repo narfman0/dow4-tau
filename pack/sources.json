@@ -453,6 +453,49 @@
       },
       "note": "built once: looks right; vis_mid_weapon_fusionblaster shows fusion_cannon on the shared mid_weapon_base, both burst cannon meshes off"
     },
+    "devilfish": {
+      "source": "devil_fish_codex",
+      "donor": [],
+      "keys": [
+        "tau_devilfish",
+        "tau_devilfish*"
+      ],
+      "args": "--show geohammer_head,geoengine_l,geoengine_r,geosensors,geoburstcannon_m,geoburstbarrels_m,gun_drone_l,gundrone_rifles_l,gundrone_r,gundrone_rifles_r --clips idle_hull_1,fire_burstcannon,die_1",
+      "mapping": {
+        "height": 3.0,
+        "idle": [
+          "idle_hull_1"
+        ],
+        "move": [],
+        "melee": [],
+        "fire": [
+          "fire_burstcannon"
+        ],
+        "die": [
+          "die_1"
+        ],
+        "aim": [
+          {
+            "yaw": "bone_middle_horiz_aim",
+            "arc": 60
+          },
+          {
+            "yaw": "bone_left_chaingun_horizontal_aim",
+            "arc": 50,
+            "pitch": [
+              "bone_left_chaingun_vert_aim"
+            ]
+          },
+          {
+            "yaw": "bone_right_chaingun_horizontal_aim",
+            "arc": 50,
+            "pitch": [
+              "bone_right_chaingun_vert_aim"
+            ]
+          }
+        ]
+      }
+    },
     "sky_ray": {
       "source": "skyray_gunship_codex",
       "donor": [

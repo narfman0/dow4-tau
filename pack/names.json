@@ -1,5 +1,10 @@
 {
   "names": {
+    "unit_tau_devilfish_name": "Devilfish",
+    "unit_tau_devilfish_role": "Transport",
+    "unit_tau_devilfish_description": "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>",
+    "upg_tau_devilfish_name": "Burst Cannons",
+    "upg_tau_devilfish_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>",
     "unit_tau_commander_name": "Tau Commander",
     "unit_tau_ethereal_name": "Ethereal",
     "tooltip_abi_tau_photon_grenades_title": "Photon Grenades",

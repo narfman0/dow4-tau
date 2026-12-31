@@ -4,20 +4,21 @@
     {"warriors": 0.4, "pathfinders": 1.5, "scouts": 0.9},
     {"hunt": 0.6, "warriors": 0.4, "pathfinders": 1.2, "scouts": 0.5},
     {"hunt": 0.3, "warriors": 1, "broadsides": 0.6, "krootox": 0.8, "pathfinders": 0.5, "scouts": 0.2},
-    {"hunt": 0.5, "warriors": 0.4, "broadsides": 0.9, "krootox": 1.1, "crisis": 0.9, "piranha": 0.9, "vespid": 0.9, "pathfinders": 1.8},
+    {"hunt": 0.4, "warriors": 0.4, "broadsides": 0.69, "krootox": 0.7, "crisis": 0.2, "piranha": 1.75, "vespid": 1.4, "pathfinders": 1.8},
     {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
     {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
     {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "armour": {"hammerhead": 1.2, "skyray": 0.3, "pathfinders": 0.6, "broadsides": 1, "krootox": 1},
-    "suits": {"crisis": 2, "broadsides": 2, "krootox": 1.4},
-    "kauyon": {"pathfinders": 0.9, "krootox": 2, "broadsides": 0.8, "hunt": 1, "skyray": 0.2, "vespid": 0.9, "piranha": 0.9}
+    "armour": {"hammerhead": 2, "skyray": 0.48, "pathfinders": 0.96, "broadsides": 1.6, "krootox": 1},
+    "suits": {"crisis": 2, "broadsides": 2, "krootox": 0.9},
+    "kauyon": {"pathfinders": 1.15, "krootox": 1.25, "broadsides": 0.38, "hunt": 1.25, "skyray": 0.2, "vespid": 0.68, "piranha": 1.09}
   },
   "army": [[6, 8], [7, 9], [8, 10], [9, 11], [10, 12], [11, 13], [12, 14]],
   "strength": [[10, 18], [14, 26], [22, 42], [34, 62], [57, 92], [87, 130], [128, 200]],
   "income": [[0, 0], [500, 20], [600, 35], [720, 45], [800, 55], [900, 65], [1000, 75]],
+  "noosphere": [0, 1, 3, 4, 6, 7, 8],
   "forts": {
     "bdg_adm_turretsmall_cognishvystubber_s1": [2, 3, 5, 8, 10, 11, 13]
   },
@@ -35,5 +36,20 @@
     "skyray": {"tier": 2, "units": {"unit_adm_dunecrawler_eradicbeamer_default": 1}},
     "hammerhead": {"tier": 2, "units": {"unit_adm_skorpius_ferrumitecannon": 1}},
     "scouts": {"tier": 0, "units": {"unit_adm_skiranger_galvrifle_default": 2}}
+  },
+  "wargear": {
+    "armour": ["upg_adm_katadestroy_cognisflamer", "upg_adm_katadestroy_moremodels", "upg_adm_katadestroy_moremodels2", "upg_adm_katadestroy_plasculv", "upg_adm_sicarian_moremodels", "upg_adm_sicarian_moremodels2", "upg_adm_katabreach_moremodels", "upg_adm_katabreach_moremodels2", "upg_adm_katabreach_torsioncannon"],
+    "suits": ["upg_adm_kastelan_moremodels", "upg_adm_kastelan_moremodels2", "upg_adm_katadestroy_cognisflamer", "upg_adm_katadestroy_moremodels", "upg_adm_katadestroy_moremodels2", "upg_adm_katadestroy_plasculv", "upg_adm_sicarian_moremodels", "upg_adm_sicarian_moremodels2", "upg_adm_katabreach_moremodels", "upg_adm_katabreach_moremodels2", "upg_adm_katabreach_torsioncannon"],
+    "kauyon": ["upg_adm_sicarian_moremodels", "upg_adm_sicarian_moremodels2", "upg_adm_skivanguard_moremodels", "upg_adm_skivanguard_moremodels2", "upg_adm_skivanguard_plasmacaliv", "upg_adm_katabreach_moremodels", "upg_adm_katabreach_moremodels2", "upg_adm_katabreach_torsioncannon", "upg_adm_katadestroy_cognisflamer", "upg_adm_katadestroy_moremodels", "upg_adm_katadestroy_moremodels2", "upg_adm_katadestroy_plasculv", "upg_adm_electropriest_moremodels", "upg_adm_electropriest_moremodels2", "upg_adm_skiranger_arquebus", "upg_adm_skiranger_moremodels", "upg_adm_skiranger_moremodels2"]
+  },
+  "research": {
+    "armour": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_hq_damage_skitarii", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_tank_damage", "res_adm_selfrepair_vehicle", "res_adm_fortification_price_reduction", "res_adm_veterancy_production2", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2", "res_adm_production1_ironstrider_buff", "res_adm_datasmith_free_2", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_moremodels_kastelan_upgrade1", "res_adm_moremodels_kastelan_upgrade2", "res_adm_production2_electropriest_buff", "res_adm_noovision_range", "res_adm_hq_damage_cult", "res_adm_garrisoned_buff", "res_adm_moremodels_electropriest_upgrade2"],
+    "suits": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_moremodels_kastelan_upgrade1", "res_adm_moremodels_kastelan_upgrade2", "res_adm_veterancy_production2", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_hq_damage_skitarii", "res_adm_fortification_price_reduction", "res_adm_hq_damage_cult", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2", "res_adm_production1_ironstrider_buff", "res_adm_datasmith_free_2", "res_adm_tank_damage", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_selfrepair_vehicle", "res_adm_production2_electropriest_buff", "res_adm_noovision_range", "res_adm_moremodels_electropriest_upgrade2", "res_adm_garrisoned_buff"],
+    "kauyon": ["res_adm_datasmith_free_1", "res_adm_upkeep_decrease", "res_adm_production1_moremodels_upgrade1", "res_adm_production1_moremodels_upgrade2", "res_adm_hq_damage_skitarii", "res_adm_production2_moremodels_upgrade1", "res_adm_production2_moremodels_upgrade2", "res_adm_production1_ironstrider_buff", "res_adm_moremodels_sicarian_upgrade1", "res_adm_moremodels_sicarian_upgrade2", "res_adm_fortification_price_reduction", "res_adm_tank_damage", "res_adm_veterancy_production2", "res_adm_selfrepair_vehicle", "res_adm_datasmith_free_2", "res_adm_production2_electropriest_buff", "res_adm_datasmith_free_3", "res_adm_selfrepair_basebuilding", "res_adm_moremodels_kastelan_upgrade1", "res_adm_hq_damage_cult", "res_adm_moremodels_electropriest_upgrade2", "res_adm_moremodels_kastelan_upgrade2", "res_adm_garrisoned_buff", "res_adm_noovision_range"]
+  },
+  "stratagems": {
+    "armour": ["strat_adm_attack_radbombard", "strat_adm_buff_shroud"],
+    "suits": ["strat_adm_buff_shroud", "strat_adm_attack_radbombard"],
+    "kauyon": ["strat_adm_buff_shroud", "strat_adm_attack_radbombard"]
   }
 }

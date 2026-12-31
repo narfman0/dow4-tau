@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Tau Empire** as its own entry in the
 skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Tau Empire: units and buildings in the game](docs/base.jpg)
@@ -134,7 +134,6 @@ No usable picture yet: Orca Transport.
 
 Open:
 
-- Nobody has played this faction by hand yet: everything here is from AI matches and showcase runs.
 - 6 to 9 of the AI's building sites per match are not confirmed by the game's build scheduler; not looked into.
 - Two commanders only.
 - The AI upgrades its production buildings only in some matches, which thins its unit variety.

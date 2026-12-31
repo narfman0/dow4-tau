@@ -39,7 +39,7 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 
 ## Abilities
 
-*Not in a release yet; it needs a shared plugin newer than 0.4.7.* The bold ones were all tested in matches on 2026-12-30, and the computer
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The bold ones were all tested in matches on 2026-12-30, and the computer
 player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
 
 | Who | Ability |

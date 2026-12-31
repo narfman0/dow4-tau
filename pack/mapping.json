@@ -231,7 +231,12 @@
       "height": 3.7,
       "melee": [
         "burstcanon_idle_firing_b"
-      ]
+      ],
+      "muzzle": {
+        "eff_heavyphosphorblaster": ["r4arm", 1.18, 1.612, 1.825],
+        "eff_phosphorblaster_L": ["lburstcanonrotbone", -1.236, 1.639, 1.646],
+        "eff_phosphorblaster_R": ["r4arm", 1.18, 1.612, 1.825]
+      }
     },
     "crisis_suit_flamer": {
       "source": "crisis_suit_flamer",
@@ -254,7 +259,12 @@
       "height": 3.7,
       "melee": [
         "flamer_idle_firing"
-      ]
+      ],
+      "muzzle": {
+        "eff_heavyphosphorblaster": ["r4arm", 1.18, 1.612, 1.825],
+        "eff_phosphorblaster_L": ["l4armbone", -1.113, 1.66, 1.156],
+        "eff_phosphorblaster_R": ["r4arm", 1.18, 1.612, 1.825]
+      }
     },
     "krootox": {
       "source": "krootox",
@@ -318,7 +328,11 @@
       "height": 1.9,
       "move": [],
       "melee": [],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_autocannon_R": ["bone_mid_chaingun_turret", 0.00334, 1.899, 2.671],
+        "eff_weapon_autocannon_L": ["bone_mid_chaingun_turret", 0.00334, 1.899, 2.671]
+      }
     },
     "piranha_fusion": {
       "source": "piranha_fusion",
@@ -334,7 +348,11 @@
       "height": 1.9,
       "move": [],
       "melee": [],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_lascannon_R": ["bone_middle_horiz", -0.002051, 1.875, 2.768],
+        "eff_lascannon_L": ["bone_middle_horiz", -0.002051, 1.875, 2.768]
+      }
     },
     "sky_ray": {
       "source": "sky_ray",
@@ -371,7 +389,22 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_twinIcarusAutoCannon_lower": ["bone_leftt_missile_move", -1.782, 1.612, 1.934],
+        "eff_weapon_twinIcarusAutoCannon_upper": ["bone_right_missile_move", 1.782, 1.604, 1.94],
+        "eff_weapon_rocket_01": ["bone_left_missile_03", -0.6668, 4.091, -1.497],
+        "eff_weapon_rocket_02": ["bone_right_missile_03", 0.6668, 4.091, -1.497],
+        "eff_weapon_rocket_03": ["bone_left_missile_02", -1.141, 4.082, -1.596],
+        "eff_weapon_rocket_04": ["bone_left_missile_03", -0.6668, 4.091, -1.497],
+        "eff_weapon_rocket_05": ["bone_right_missile_03", 0.6668, 4.091, -1.497],
+        "eff_weapon_missileA": ["bone_right_missile_02", 1.141, 4.082, -1.596],
+        "eff_weapon_missileB": ["bone_left_missile_01", -1.609, 4.078, -1.734],
+        "eff_weapon_missileC": ["bone_right_missile_01", 1.609, 4.076, -1.734],
+        "eff_weapon_neutronlaser": ["bone_middle_turret", 0.0003301, 1.782, 2.942],
+        "eff_weapon_heavystubber": ["bone_middle_turret", 0.0003301, 1.782, 2.942],
+        "eff_weapon_eradicationBeamer": ["bone_middle_turret", 0.0003301, 1.782, 2.942]
+      }
     },
     "hammerhead": {
       "source": "hammerhead",
@@ -409,7 +442,17 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_ferrumitecannon": ["bone_main_turret", -0.4707, 3.771, 3.021],
+        "eff_weapon_cognisheavystubber": ["bone_middle_turret", 0.0003307, 1.782, 2.979],
+        "eff_weapon_cognisheavystubber_L": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_cognisheavystubber_R": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_L_U": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_R_U": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_L_M": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_R_M": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799]
+      }
     },
     "hammerhead_ion": {
       "source": "hammerhead_ion",
@@ -447,7 +490,19 @@
           ]
         }
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)"
+      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "muzzle": {
+        "eff_weapon_bellerosenergycannon": ["main_ion_cannon", -0.4808, 3.689, 0.9],
+        "eff_weapon_cognisheavystubber": ["bone_middle_turret", 0.0003307, 1.782, 2.979],
+        "eff_weapon_cognisheavystubber_L": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_cognisheavystubber_R": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_L_U": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_R_U": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_L_M": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_R_M": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_L_D": ["bone_left_chaingun_turret", -1.783, 1.595, 2.799],
+        "eff_weapon_disruptormissile_R_D": ["bone_right_chaingun_turret", 1.783, 1.595, 2.799]
+      }
     },
     "riptide": {
       "source": "riptide",
@@ -485,7 +540,21 @@
             "aim_vertical_left01"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_plasma_decimator": ["bone18", 1.406, 4.263, 4.14],
+        "eff_volcano_lance": ["bone13", -1.434, 4.346, 3.38],
+        "eff_L_shieldbreaker": ["bone13", -1.434, 4.346, 3.38],
+        "eff_R_shieldbreaker": ["bone18", 1.406, 4.263, 4.14],
+        "eff_L_twinsiege_01": ["bone13", -1.434, 4.346, 3.38],
+        "eff_L_twinsiege_02": ["bone13", -1.434, 4.346, 3.38],
+        "eff_R_twinsiege_01": ["bone18", 1.406, 4.263, 4.14],
+        "eff_R_twinsiege_02": ["bone18", 1.406, 4.263, 4.14],
+        "eff_L_twinmelta_01": ["bone13", -1.434, 4.346, 3.38],
+        "eff_L_twinmelta_02": ["bone13", -1.434, 4.346, 3.38],
+        "eff_R_twinmelta_01": ["bone18", 1.406, 4.263, 4.14],
+        "eff_R_twinmelta_02": ["bone18", 1.406, 4.263, 4.14]
+      }
     },
     "marker_drone": {
       "source": "marker_drone",

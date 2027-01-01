@@ -44,12 +44,11 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 with burst cannons, and carries two squads on foot, the Ethereal included. Select infantry and right-click on it to board; its button "Unload" lets everybody out.
 A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When it is destroyed, its passengers are thrown out with 40 % less health.
 Battlesuits (Crisis, Broadside, the Commander), Krootox Riders and vehicles stay outside. The computer player neither buys nor loads it.
-It needs the shared plugin 0.7.0.
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The bold ones were all tested in matches on 2026-12-30, and the computer
-player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their effects and sounds are stock.
+*New in 0.6.0. Tested in matches on 2026-12-30.* The bold ones were all tested in matches on 2026-12-30, and the computer
+player uses them. They are built from abilities of the stock game (all factions) with own numbers, names and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, the faction's shots and hits have colours of their own, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off).
 
 | Who | Ability |
 |---|---|

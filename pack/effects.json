@@ -1,19 +1,19 @@
 {
   // What the pack's units show in place of the Adeptus Mechanicus' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "rail gun of the Hammerhead, one straight blue beam", "gun": "weapon_cannon_ferrumite", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.3, 0.4], "colour": "#58b0ff" },
-    { "note": "rail rifle", "gun": "weapon_rifle_transuranicarquebus", "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#58b0ff" },
-    { "note": "pulse weapons: blue bolts, no muzzle fire", "gun": ["weapon_heavystubber_*", "weapon_autocannon_*", "weapon_radium_serpenta", "weapon_rifle_galvanic"], "like": "weapon_phosphor_blaster", "flash": false, "sound": "weapon_plasma_caliver", "colour": "#58b0ff" },
-    { "note": "ion weapons: light blue", "gun": ["weapon_beam_eradication*", "weapon_beam_torsioncannon", "weapon_beam_heavygravcannon", "weapon_beam_volcanolance", "weapon_phosphor_*"], "colour": "#90dcff" },
-    { "note": "fusion blasters", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.25, 0.35], "colour": "#90dcff" }
+    { "note": "rail gun of the Hammerhead, one straight blue beam", "gun": "weapon_cannon_ferrumite", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.3, 0.4], "colour": "#58b0ff", "light": 0 },
+    { "note": "rail rifle", "gun": "weapon_rifle_transuranicarquebus", "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#58b0ff", "light": 0 },
+    { "note": "pulse weapons: blue bolts, no muzzle fire", "gun": ["weapon_heavystubber_*", "weapon_autocannon_*", "weapon_radium_serpenta", "weapon_rifle_galvanic"], "like": "weapon_phosphor_blaster", "flash": false, "hit": "weapon_rifle_lasgun", "sound": "weapon_plasma_caliver", "colour": "#58b0ff", "light": 0 },
+    { "note": "ion weapons: light blue", "gun": ["weapon_beam_eradication*", "weapon_beam_torsioncannon", "weapon_beam_heavygravcannon", "weapon_beam_volcanolance", "weapon_phosphor_*"], "colour": "#90dcff", "light": 0 },
+    { "note": "fusion blasters", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.25, 0.35], "colour": "#90dcff", "light": 0 }
   ],
   "flying": [
     { "note": "the rail gun: the beam is enough", "what": ["prjctl_adm_skorpius_ferrumitecannon"], "effect": "39e90a97290403f4aa70c525107f7608" },
-    { "note": "ion cannon", "what": ["prjctl_adm_skorpius_belleros*"], "colour": "#90dcff" }
+    { "note": "ion cannon", "what": ["prjctl_adm_skorpius_belleros*"], "colour": "#90dcff", "form": "light=0" }
   ],
   "blasts": [
-    { "note": "hit of the rail gun: blue and smaller, not a fireball", "what": ["*aoe_prjctl_adm_skorpius_ferrumitecannon"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8" },
-    { "what": ["*aoe_prjctl_adm_skorpius_belleros*"], "colour": "#90dcff" }
+    { "note": "hit of the rail gun: blue and smaller, not a fireball", "what": ["*aoe_prjctl_adm_skorpius_ferrumitecannon"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8 light=0" },
+    { "what": ["*aoe_prjctl_adm_skorpius_belleros*"], "colour": "#90dcff", "form": "light=0" }
   ],
   "glow": [
     { "for": ["abi_tau_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }

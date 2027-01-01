@@ -462,7 +462,7 @@
       ],
       "args": "--show geohammer_head,geoengine_l,geoengine_r,geosensors,geoburstcannon_m,geoburstbarrels_m,gun_drone_l,gundrone_rifles_l,gundrone_r,gundrone_rifles_r --clips idle_hull_1,fire_burstcannon,die_1",
       "mapping": {
-        "height": 3.0,
+        "height": 4.1,
         "idle": [
           "idle_hull_1"
         ],
@@ -503,7 +503,7 @@
       ],
       "args": "--show sensors,engine_l,engine_r,markerlight_r,markerlight_l,seeker_r03,seeker_r02,seeker_r01,seeker_l03,seeker_l02,seeker_l01,skyray_turret,smartmissile_l,drone_l,smartmissile_r,drone_r,hammer_head --clips idle_hull,fire_left_smartmissile,fire_right_smartmissile,die_1b,die_2",
       "mapping": {
-        "height": 3.3,
+        "height": 4.5,
         "idle": [
           "idle_hull"
         ],
@@ -528,7 +528,7 @@
       ],
       "args": "--show hammer_head,main_turret,main_rail_gun,sensors,engine_l,engine_r,drone_l,drone_r,burstcannon_l,burstcannon_r,burstbarrels_l,burstbarrels_r --clips idle_hull_1,fire_railgun,die_1",
       "mapping": {
-        "height": 3.3,
+        "height": 4.5,
         "idle": [
           "idle_hull_1"
         ],
@@ -565,7 +565,7 @@
         "burstbarrels_r"
       ],
       "mapping": {
-        "height": 3.3,
+        "height": 4.5,
         "idle": [
           "idle_hull_1"
         ],
@@ -643,13 +643,13 @@
       ],
       "args": "--show tc_pelvis,tc_chest,tc_jetpack,tc_calfbooster_left,tc_calfbooster_right,tc_shoulderpad_left,tc_shoulderpad_right,tc_head_lv1,tc_arm_lv1_left,tc_arm_lv1_right,tc_leg_lv1_left,tc_leg_lv1_right,tc_hand_left,tc_hand_right,tc_plasma --clips idle_1,idle_3,idle_4,move_1,melee_attack_1,melee_attack_2,melee_attack_3,plasma_rifle_idle_firing,die_2,die_4",
       "mapping": {
-        "height": 2.9,
+        "height": 3.7, "ring": 1.2,
         "idle": [
           "idle_1",
           "idle_3",
           "idle_4"
         ],
-        "moveSpeed": 5.2,
+        "moveSpeed": 6.63,
         "move": [
           "move_1"
         ],

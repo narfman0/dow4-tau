@@ -359,7 +359,7 @@
       "idle": ["idle_hull_1"],
       "fire": ["fire_burstcannon"],
       "die": ["die_1"],
-      "height": 3.0,
+      "height": 4.1,
       "move": [],
       "melee": [],
       "aim": [{"yaw": "bone_middle_horiz_aim", "arc": 60}, {"yaw": "bone_left_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_left_chaingun_vert_aim"]}, {"yaw": "bone_right_chaingun_horizontal_aim", "arc": 50, "pitch": ["bone_right_chaingun_vert_aim"]}],
@@ -388,7 +388,7 @@
         "die_1b",
         "die_2"
       ],
-      "height": 3.3,
+      "height": 4.5,
       "move": [],
       "melee": [],
       "aim": [
@@ -438,7 +438,7 @@
       "die": [
         "die_1"
       ],
-      "height": 3.3,
+      "height": 4.5,
       "move": [],
       "melee": [],
       "aim": [
@@ -486,7 +486,7 @@
       "die": [
         "die_1"
       ],
-      "height": 3.3,
+      "height": 4.5,
       "move": [],
       "melee": [],
       "aim": [
@@ -603,7 +603,7 @@
         "idle_3",
         "idle_4"
       ],
-      "moveSpeed": 5.2,
+      "moveSpeed": 6.63,
       "move": [
         "move_1"
       ],
@@ -619,7 +619,7 @@
         "die_2",
         "die_4"
       ],
-      "height": 2.9
+      "height": 3.7, "ring": 1.2
     },
     "ethereal": {
       "source": "ethereal",

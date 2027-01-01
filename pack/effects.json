@@ -1,0 +1,39 @@
+{
+  // What the pack's units show in place of the Adeptus Mechanicus' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
+  "shots": [
+    { "note": "rail gun of the Hammerhead, one straight blue beam", "gun": "weapon_cannon_ferrumite", "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.3, 0.4], "colour": "#58b0ff" },
+    { "note": "rail rifle", "gun": "weapon_rifle_transuranicarquebus", "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#58b0ff" },
+    { "note": "pulse weapons: blue bolts, no muzzle fire", "gun": ["weapon_heavystubber_*", "weapon_autocannon_*", "weapon_radium_serpenta", "weapon_rifle_galvanic"], "like": "weapon_phosphor_blaster", "flash": false, "sound": "weapon_plasma_caliver", "colour": "#58b0ff" },
+    { "note": "ion weapons: light blue", "gun": ["weapon_beam_eradication*", "weapon_beam_torsioncannon", "weapon_beam_heavygravcannon", "weapon_beam_volcanolance", "weapon_phosphor_*"], "colour": "#90dcff" },
+    { "note": "fusion blasters", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.25, 0.35], "colour": "#90dcff" }
+  ],
+  "flying": [
+    { "note": "the rail gun: the beam is enough", "what": ["prjctl_adm_skorpius_ferrumitecannon"], "effect": "39e90a97290403f4aa70c525107f7608" },
+    { "note": "ion cannon", "what": ["prjctl_adm_skorpius_belleros*"], "colour": "#90dcff" }
+  ],
+  "blasts": [
+    { "note": "hit of the rail gun: blue and smaller, not a fireball", "what": ["*aoe_prjctl_adm_skorpius_ferrumitecannon"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8" },
+    { "what": ["*aoe_prjctl_adm_skorpius_belleros*"], "colour": "#90dcff" }
+  ],
+  "glow": [
+    { "for": ["abi_tau_*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.7", "size": 0.75, "seconds": 8, "at": [[0, 0.05, 0]] }
+  ],
+  "damage": [
+    { "note": "smoke: a pale cloud that rises and stays behind, and a small dark one beside it: one shows on dark ground, the other on light", "for": ["hammerhead*", "sky_ray"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.42 speed=1.8 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.2, 0.8, -1.5]] },
+    { "for": ["hammerhead*", "sky_ray"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.32 speed=1.6 life=1.5 rate=0.4 trail", "at": [[0.3, 0.75, -1.0]] },
+    { "for": ["riptide"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.5 speed=1.9 life=1.6 rate=0.6 grey=3 trail", "at": [[-0.3, 0.85, -1.6]] },
+    { "for": ["riptide"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.36 speed=1.7 life=1.5 rate=0.4 trail", "at": [[0.5, 0.75, -1.3]] },
+    { "for": ["crisis_suit*"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.24 speed=1.7 life=1.6 rate=0.55 grey=3 trail", "at": [[0, 0.95, -0.8]] },
+    { "for": ["crisis_suit*"], "below": 0.6, "effect": "062c6c42a3e774c45817e82ee6985688", "form": "size=0.18 speed=1.4 life=1.5 rate=0.4 trail", "at": [[0.2, 0.9, -0.6]] },
+    { "for": ["piranha*"], "below": 0.6, "effect": "338c1175b97251649b748b8c80e12b22", "form": "size=0.18 speed=1.6 life=1.6 rate=0.5 grey=3 trail", "at": [[0, 0.8, -0.8]] },
+    { "for": ["hammerhead*", "sky_ray"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.3, 0.7, -1.1]] },
+    { "for": ["riptide"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 1.3, "at": [[0.5, 0.7, -1.0]] },
+    { "for": ["crisis_suit*"], "below": 0.3, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "at": [[0.2, 0.75, -0.3]] },
+    { "for": ["bdg_*"], "below": 0.5, "effect": "9d1a05b8d7106ca4289b0b5cc5ba5975", "size": 2, "at": [[2, 0.4, 2], [-2, 0.5, -1]] }
+  ],
+  "engine": [
+    { "for": ["hammerhead*", "sky_ray"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.6", "size": 1.3, "at": [[0, 0.05, 1], [0, 0.05, -1.5]] },
+    { "for": ["hammerhead*", "sky_ray"], "effect": "ac7a7940d2ca22a4d9b431f22d308306" },
+    { "for": ["piranha*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.6", "size": 0.7, "at": [[0, 0.05, -0.6]] }
+  ]
+}

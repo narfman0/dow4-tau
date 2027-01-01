@@ -3,11 +3,11 @@
   "phases": [
     {"warriors": 0.4, "pathfinders": 1.5, "scouts": 0.9},
     {"hunt": 0.6, "warriors": 0.4, "pathfinders": 1.2, "scouts": 0.5},
-    {"hunt": 0.3, "warriors": 1, "broadsides": 0.6, "krootox": 0.8, "pathfinders": 0.5, "scouts": 0.2},
-    {"hunt": 0.4, "warriors": 0.4, "broadsides": 0.69, "krootox": 0.7, "crisis": 0.2, "piranha": 1.75, "vespid": 1.4, "pathfinders": 1.8},
-    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
-    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15},
-    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15}
+    {"hunt": 0.3, "warriors": 1, "broadsides": 0.6, "krootox": 0.8, "pathfinders": 0.5, "scouts": 0.2, "devilfish": 0.4},
+    {"hunt": 0.4, "warriors": 0.4, "broadsides": 0.69, "krootox": 0.7, "crisis": 0.2, "piranha": 1.75, "vespid": 1.4, "pathfinders": 1.8, "devilfish": 0.5},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15, "devilfish": 0.4},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15, "devilfish": 0.4},
+    {"warriors": 0.15, "pathfinders": 0.15, "hunt": 0.15, "kroot": 0.15, "krootox": 0.15, "broadsides": 0.15, "vespid": 0.15, "crisis": 0.15, "piranha": 0.15, "skyray": 0.15, "hammerhead": 0.15, "scouts": 0.15, "devilfish": 0.4}
   ],
   "lateFrom": 4,
   "late": {
@@ -35,7 +35,8 @@
     "piranha": {"tier": 1, "units": {"unit_adm_ironstrider_cognisauto_default": 1}},
     "skyray": {"tier": 2, "units": {"unit_adm_dunecrawler_eradicbeamer_default": 1}},
     "hammerhead": {"tier": 2, "units": {"unit_adm_skorpius_ferrumitecannon": 1}},
-    "scouts": {"tier": 0, "units": {"unit_adm_skiranger_galvrifle_default": 2}}
+    "scouts": {"tier": 0, "units": {"unit_adm_skiranger_galvrifle_default": 2}},
+    "devilfish": {"tier": 1, "units": {"unit_tau_devilfish": 1, "unit_adm_skivanguard_radium_default": [2, 2]}}
   },
   "wargear": {
     "armour": ["upg_adm_katadestroy_cognisflamer", "upg_adm_katadestroy_moremodels", "upg_adm_katadestroy_moremodels2", "upg_adm_katadestroy_plasculv", "upg_adm_sicarian_moremodels", "upg_adm_sicarian_moremodels2", "upg_adm_katabreach_moremodels", "upg_adm_katabreach_moremodels2", "upg_adm_katabreach_torsioncannon"],

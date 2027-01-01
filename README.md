@@ -43,7 +43,8 @@ skirmish lobby, playing on the Adeptus Mechanicus rules. Single-player skirmish 
 *New in 0.7.0.* The **Devilfish** is a new unit from the Fire Caste Barracks: 200 requisition, 15 power, 20 seconds. It is fast, lightly armoured, shoots at infantry
 with burst cannons, and carries two squads on foot, the Ethereal included. Select infantry and right-click on it to board; its button "Unload" lets everybody out.
 A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When it is destroyed, its passengers are thrown out with 40 % less health.
-Battlesuits (Crisis, Broadside, the Commander), Krootox Riders and vehicles stay outside. The computer player neither buys nor loads it.
+Battlesuits (Crisis, Broadside, the Commander), Krootox Riders and vehicles stay outside. Since 0.9.0 computer
+players from Medium up buy it, load fresh squads at the base, drive to the front and let them out about 40 m before the enemy.
 
 ## Abilities
 

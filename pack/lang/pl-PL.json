@@ -12,7 +12,7 @@
   "Transport": "Transporter",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Przewozi dwa oddziały</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Lekkie uzbrojenie</indent>",
   "Burst Cannons": "Działka Szybkostrzelne",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Wysoka szybkostrzelność</indent>\n• <indent=3%>Nieskuteczność przeciwko opancerzonym celom</indent>",
   "Photon Grenades": "Granaty Fotonowe",
   "Enemies in range move slower and deal less damage for a duration.": "Przez pewien czas wrogowie w zasięgu poruszają się wolniej i zadają mniejsze obrażenia.",
   "Markerlights": "Znaczniki Świetlne",
@@ -45,8 +45,8 @@
   "Increases the range of Drone Sensors.": "Zwiększa zasięg Sensorów Dronów.",
   "Drone Beacon Production Costs": "Koszty produkcji Nadajnika Dronów",
   "Drone Sensor Range": "Zasięg Sensorów Dronów",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Może korzystać z dodatkowego uzbrojenia</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Dodatkowe uzbrojenie</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
   "Command and Control": "Dowodzenie i Kontrola",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Odblokowuje wyposażenie <b>Pełny Szczep Żądłoskrzydłych</b> dla Żądłoskrzydłych Vespidów.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Odblokowuje wyposażenie <b>Rozszerzona Drużyna Crisis</b> dla Pancerzy Bojowych Crisis.",
@@ -372,7 +372,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_description": [
    "ee717715",
-   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_name": [
    "7e8c43b8",
@@ -380,7 +380,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
    "ee717715",
-   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Wyjątkowa skuteczność przeciwko lekkim pancerzom</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
    "7e8c43b8",
@@ -404,7 +404,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Wyjątkowa skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "7e8c43b8",
@@ -412,7 +412,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Wyjątkowa skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Niska szybkostrzelność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "7e8c43b8",
@@ -420,7 +420,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "7e8c43b8",
@@ -428,7 +428,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
+   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Wysoka celność</indent>\n• <indent=3%>Zwiększa moc Sieci Dronów</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "7e8c43b8",
@@ -676,83 +676,171 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "61c70106",
-   "• <indent=3%>Buduje konstrukcje</indent>\n• <indent=3%>Może dokonywać napraw</indent>\n• <indent=3%>Może przyłączać się do Pancerzy Bojowych Crisis</indent>"
+   "• <indent=3%>Buduje konstrukcje</indent>\n• <indent=3%>Może naprawiać</indent>\n• <indent=3%>Dołącza do Pancerzy Crisis</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "db473cfe",
    "Dron Budowniczy"
   ],
+  "unit_adm_datasmith_standard_default_role": [
+   "f1da28f5",
+   "Technicy"
+  ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Podniebna Płaszczka"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_description": [
+   "6ecf392b",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
   ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Podniebna Płaszczka"
   ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
+  ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
    "Podniebna Płaszczka"
+  ],
+  "unit_adm_electropriest_gauntlets_default_description": [
+   "2890e469",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Obrażenia obszarowe</indent>\n• <indent=3%>Ataki osłabiają pancerz</indent>"
   ],
   "unit_adm_electropriest_gauntlets_default_name": [
    "4f903948",
    "Żądłoskrzydli Vespidzi"
   ],
+  "unit_adm_ironstrider_cognisauto_default_description": [
+   "ba5032de",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Dobre na piechotę</indent>"
+  ],
   "unit_adm_ironstrider_cognisauto_default_name": [
    "ff8ad180",
    "Pirania"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Dobre na pojazdy</indent>"
   ],
   "unit_adm_ironstrider_cognislas_name": [
    "ff8ad180",
    "Pirania"
   ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
+  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Pancerze Bojowe Crisis"
+  ],
+  "unit_adm_kastelan_incencomb_default_description": [
+   "f0f8e717",
+   "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Pancerze Bojowe Crisis"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_description": [
+   "35588aed",
+   "• <indent=3%>Świetne na krótki dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "Jeźdźcy Krootoxów"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_role": [
+   "f7c288c1",
+   "Piechota na pancerz"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Pancerze Bojowe Broadside"
   ],
+  "unit_adm_knightcastellan_standard_default_description": [
+   "21850fbe",
+   "• <indent=3%>Świetne na dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
+  ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",
    "Riptide"
+  ],
+  "unit_adm_knightcastellan_standard_default_role": [
+   "91c2aa60",
+   "Superciężki Kroczący"
+  ],
+  "unit_adm_sicarian_blades_default_description": [
+   "b034ef23",
+   "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Niewidoczne z daleka</indent>"
   ],
   "unit_adm_sicarian_blades_default_name": [
    "24178ae1",
    "Mięsożercy Kroot"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Piechota do zwarcia"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "a4cad8e8",
-   "• <indent=3%>Dowódca na linii frontu</indent>\n• <indent=3%>Wzmacnia sojusznicze jednostki</indent>\n• <indent=3%>Jednostce towarzyszą Wojownicy Ognia</indent>"
+   "• <indent=3%>Dowódca na linii frontu</indent>\n• <indent=3%>Wzmacnia swoich</indent>\n• <indent=3%>Z Wojownikami Ognia</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "7747349b",
    "Dowódca Tau"
   ],
+  "unit_adm_skiranger_galvrifle_default_description": [
+   "076719c1",
+   "• <indent=3%>Dobre na długi dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Niska mobilność</indent>"
+  ],
   "unit_adm_skiranger_galvrifle_default_name": [
    "2e7a2b97",
    "Tropiciele"
+  ],
+  "unit_adm_skivanguard_radium_default_description": [
+   "e35b88dc",
+   "• <indent=3%>Dobre na krótki zasięg</indent>\n• <indent=3%>Wysoka mobilność</indent>\n• <indent=3%>Ataki osłabiają pancerz</indent>"
   ],
   "unit_adm_skivanguard_radium_default_name": [
    "b54e117d",
    "Drużyny Uderzeniowe Wojowników Ognia"
   ],
+  "unit_adm_skorpius_belleroscannon_default_description": [
+   "d042e2b3",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Może wystrzeliwać rakiety</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_adm_skorpius_belleroscannon_default_name": [
    "d064f056",
    "Głowomłot"
   ],
+  "unit_adm_skorpius_belleroscannon_default_role": [
+   "9bb28c0d",
+   "Pojazd"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_description": [
+   "d042e2b3",
+   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Może wystrzeliwać rakiety</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
+  ],
   "unit_adm_skorpius_ferrumitecannon_name": [
    "d064f056",
    "Głowomłot"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Pojazd"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "a39ceaff",
@@ -844,7 +932,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "be97de77",
-   "• <indent=3%>Skuteczność na wszystkich dystansach</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Zwiększone obrażenia w porównaniu z: <b>Karabin Plazmowy</b></indent>"
+   "• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Zwiększone obrażenia w porównaniu z: <b>Karabin Plazmowy</b></indent>"
   ],
   "upg_adm_tchnoarchuniq_infoslaveskull_description": [
    "4833543b",

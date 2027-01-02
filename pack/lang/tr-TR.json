@@ -10,9 +10,9 @@
   "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "Kadronun ağı: İçindeki her Dron Feneri ve bina Yüce İyilik'e katkı sağlar.",
   "Devilfish": "Şeytanbalığı",
   "Transport": "Nakliye Aracı",
-  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
   "Burst Cannons": "Seri Toplar",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
   "Photon Grenades": "Foton El Bombaları",
   "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
   "Markerlights": "İşaret Işıkları",
@@ -46,7 +46,7 @@
   "Drone Beacon Production Costs": "Dron Feneri Üretim Maliyetleri",
   "Drone Sensor Range": "Dron Sensörü Menzili",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>İlave silah kuşanabilir</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
   "Command and Control": "Komuta ve Kontrol",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Vespid İğnekanatlar için <b>Tam İğnekanat Sürüsü</b> Savaş Giysisini açar.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Kriz Savaş Zırhları için <b>Genişletilmiş Kriz Timi</b> Savaş Giysisini açar.",
@@ -304,7 +304,7 @@
   ],
   "bdg_adm_powergenerator_s1_description": [
    "3361f43d",
-   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılık</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_powergenerator_s1_name": [
    "817f4f12",
@@ -344,7 +344,7 @@
   ],
   "bdg_adm_pylon_s1_description": [
    "2646536f",
-   "• <indent=3%>Dron Ağı'nı genişletir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+   "• <indent=3%>Dron Ağı'nı genişletir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
   ],
   "bdg_adm_pylon_s1_name": [
    "cbfb3fe8",
@@ -404,7 +404,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "7e8c43b8",
@@ -412,7 +412,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "7e8c43b8",
@@ -420,7 +420,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "7e8c43b8",
@@ -428,7 +428,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "7e8c43b8",
@@ -676,83 +676,159 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "61c70106",
-   "• <indent=3%>Yapı inşa eder</indent>\n• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Kriz Savaş Zırhlarına bağlanabilir</indent>"
+   "• <indent=3%>Yapı inşa eder</indent>\n• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Kriz Zırhlarına bağlanır</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "db473cfe",
    "İnşaatçı Dron"
   ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Gök Vatozu"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_description": [
+   "6ecf392b",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Gök Vatozu"
   ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
+  ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
    "Gök Vatozu"
+  ],
+  "unit_adm_electropriest_gauntlets_default_description": [
+   "2890e469",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Saldırılar, Zırhı azaltır</indent>"
   ],
   "unit_adm_electropriest_gauntlets_default_name": [
    "4f903948",
    "Vespid İğnekanatlar"
   ],
+  "unit_adm_ironstrider_cognisauto_default_description": [
+   "ba5032de",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Piyadeye etkili</indent>"
+  ],
   "unit_adm_ironstrider_cognisauto_default_name": [
    "ff8ad180",
    "Pirana"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Araçlara etkili</indent>"
   ],
   "unit_adm_ironstrider_cognislas_name": [
    "ff8ad180",
    "Pirana"
   ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
+  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Kriz Savaş Zırhları"
+  ],
+  "unit_adm_kastelan_incencomb_default_description": [
+   "f0f8e717",
+   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Kriz Savaş Zırhları"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_description": [
+   "35588aed",
+   "• <indent=3%>Kısa mesafede çok etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "Krootox Binicileri"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Borda Savaş Zırhları"
   ],
+  "unit_adm_knightcastellan_standard_default_description": [
+   "21850fbe",
+   "• <indent=3%>Uzaktan çok etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",
    "Anafor"
+  ],
+  "unit_adm_sicarian_blades_default_description": [
+   "b034ef23",
+   "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
   ],
   "unit_adm_sicarian_blades_default_name": [
    "24178ae1",
    "Kroot Etoburları"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "a4cad8e8",
-   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>\n• <indent=3%>Yanında Ateş Savaşçısı eşlikçileri bulunur</indent>"
+   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>\n• <indent=3%>Ateş Savaşçıları eşlik eder</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "7747349b",
    "Tau Komutanı"
   ],
+  "unit_adm_skiranger_galvrifle_default_description": [
+   "076719c1",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_adm_skiranger_galvrifle_default_name": [
    "2e7a2b97",
    "Yolbulanlar"
+  ],
+  "unit_adm_skivanguard_radium_default_description": [
+   "e35b88dc",
+   "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Saldırılar, Zırhı azaltır</indent>"
   ],
   "unit_adm_skivanguard_radium_default_name": [
    "b54e117d",
    "Ateş Savaşçısı Vurucu Timleri"
   ],
+  "unit_adm_skorpius_belleroscannon_default_description": [
+   "d042e2b3",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Füze fırlatabilir</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_adm_skorpius_belleroscannon_default_name": [
    "d064f056",
    "Çekiçbaş"
   ],
+  "unit_adm_skorpius_belleroscannon_default_role": [
+   "9bb28c0d",
+   "Araç"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_description": [
+   "d042e2b3",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Füze fırlatabilir</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_adm_skorpius_ferrumitecannon_name": [
    "d064f056",
    "Çekiçbaş"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Araç"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "a39ceaff",
@@ -844,7 +920,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "be97de77",
-   "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%><b>Plazma Tüfeği</b>'ne kıyasla artırılmış hasar verir</indent>"
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%><b>Plazma Tüfeği</b>'ne kıyasla artırılmış hasar verir</indent>"
   ],
   "upg_adm_tchnoarchuniq_infoslaveskull_description": [
    "4833543b",

@@ -10,9 +10,9 @@
   "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "Сеть кадра: каждый маяк дронов и каждое строение в ней служат Высшему Благу.",
   "Devilfish": "«Рыба-дьявол»",
   "Transport": "Транспорт",
-  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Перевозит два отделения.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Везет два отряда.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
   "Burst Cannons": "Скорострельные пушки",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
   "Photon Grenades": "Фотонные гранаты",
   "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
   "Markerlights": "Целеуказатели",
@@ -45,8 +45,8 @@
   "Increases the range of Drone Sensors.": "Увеличивает дальность сенсоров дронов.",
   "Drone Beacon Production Costs": "Стоимость производства маяков дронов",
   "Drone Sensor Range": "Дальность сенсоров дронов",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Можно установить дополнительное оружие.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Место для оружия.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
   "Command and Control": "Управление и контроль",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Открывает снаряжение <b>«Полный рой жалокрылов»</b> для веспидов-жалокрылов.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Открывает снаряжение <b>«Расширенная группа „Кризис“»</b> для боескафандров «Кризис».",
@@ -372,7 +372,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_description": [
    "ee717715",
-   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_s1_name": [
    "7e8c43b8",
@@ -380,7 +380,7 @@
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
    "ee717715",
-   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
    "7e8c43b8",
@@ -404,7 +404,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "7e8c43b8",
@@ -412,7 +412,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "7e8c43b8",
@@ -420,7 +420,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "7e8c43b8",
@@ -428,7 +428,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "7e8c43b8",
@@ -676,83 +676,179 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "61c70106",
-   "• <indent=3%>Возводит строения.</indent>\n• <indent=3%>Может проводить ремонт.</indent>\n• <indent=3%>Может быть прикреплен к боескафандрам «Кризис».</indent>"
+   "• <indent=3%>Возводит строения.</indent>\n• <indent=3%>Ремонтирует.</indent>\n• <indent=3%>Усиливает отряд «Кризис».</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "db473cfe",
    "Дрон-строитель"
   ],
+  "unit_adm_datasmith_standard_default_role": [
+   "f1da28f5",
+   "Инженерная пехота"
+  ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "«Небесный скат»"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_description": [
+   "6ecf392b",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
   ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "«Небесный скат»"
   ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
+  ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
    "«Небесный скат»"
+  ],
+  "unit_adm_electropriest_gauntlets_default_description": [
+   "2890e469",
+   "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Атаки снижают броню.</indent>"
   ],
   "unit_adm_electropriest_gauntlets_default_name": [
    "4f903948",
    "Веспиды-жалокрылы"
   ],
+  "unit_adm_electropriest_gauntlets_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_description": [
+   "ba5032de",
+   "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Против пехоты.</indent>"
+  ],
   "unit_adm_ironstrider_cognisauto_default_name": [
    "ff8ad180",
    "«Пиранья»"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Против техники.</indent>"
   ],
   "unit_adm_ironstrider_cognislas_name": [
    "ff8ad180",
    "«Пиранья»"
   ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
+  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Боескафандры «Кризис»"
+  ],
+  "unit_adm_kastelan_incencomb_default_description": [
+   "f0f8e717",
+   "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Боескафандры «Кризис»"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_description": [
+   "35588aed",
+   "• <indent=3%>Мастер боя накоротке.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "Наездники на крутоксах"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_role": [
+   "f7c288c1",
+   "Против техники"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Боескафандры «Бродсайд»"
   ],
+  "unit_adm_katadestroy_gravcannon_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_adm_knightcastellan_standard_default_description": [
+   "21850fbe",
+   "• <indent=3%>Мастер дальнего боя.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",
    "«Риптайд»"
+  ],
+  "unit_adm_sicarian_blades_default_description": [
+   "b034ef23",
+   "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Издали не видно.</indent>"
   ],
   "unit_adm_sicarian_blades_default_name": [
    "24178ae1",
    "Плотоядные круты"
   ],
+  "unit_adm_sicarian_blades_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
   "unit_adm_skimarshaluniq_default_description": [
    "a4cad8e8",
-   "• <indent=3%>Командир первой линии.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>\n• <indent=3%>Имеет свиту воинов огня.</indent>"
+   "• <indent=3%>Командир первой линии.</indent>\n• <indent=3%>Усиливает союзников.</indent>\n• <indent=3%>Имеет свиту воинов огня.</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "7747349b",
    "Командир тау"
   ],
+  "unit_adm_skiranger_galvrifle_default_description": [
+   "076719c1",
+   "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_adm_skiranger_galvrifle_default_name": [
    "2e7a2b97",
    "Следопыты"
+  ],
+  "unit_adm_skiranger_galvrifle_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_adm_skivanguard_radium_default_description": [
+   "e35b88dc",
+   "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Атаки снижают броню.</indent>"
   ],
   "unit_adm_skivanguard_radium_default_name": [
    "b54e117d",
    "Ударные группы воинов огня"
   ],
+  "unit_adm_skorpius_belleroscannon_default_description": [
+   "d042e2b3",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Использует ракеты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_adm_skorpius_belleroscannon_default_name": [
    "d064f056",
    "«Рыба-молот»"
   ],
+  "unit_adm_skorpius_belleroscannon_default_role": [
+   "9bb28c0d",
+   "Маяк техники"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_description": [
+   "d042e2b3",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Использует ракеты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_adm_skorpius_ferrumitecannon_name": [
    "d064f056",
    "«Рыба-молот»"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "Маяк техники"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "a39ceaff",
@@ -844,7 +940,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "be97de77",
-   "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Увеличенный урон по сравнению с <b>плазменной винтовкой</b>.</indent>"
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Увеличенный урон по сравнению с <b>плазменной винтовкой</b>.</indent>"
   ],
   "upg_adm_tchnoarchuniq_infoslaveskull_description": [
    "4833543b",

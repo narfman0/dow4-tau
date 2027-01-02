@@ -46,7 +46,7 @@
   "Drone Beacon Production Costs": "ドローンビーコンの生産コスト",
   "Drone Sensor Range": "ドローンセンサー範囲",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>追加の武器を装備可能</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
   "Command and Control": "指揮統制",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "ヴェスピッド・スティングウィングのウォーギア「<b>最大スティングウィング群</b>」が解除される",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "クライシス・バトルスーツのウォーギア「<b>拡張クライシスチーム</b>」が解除される",
@@ -404,7 +404,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "98e0bb63",
-   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "7e8c43b8",
@@ -412,7 +412,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "98e0bb63",
-   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "7e8c43b8",
@@ -676,7 +676,7 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "61c70106",
-   "• <indent=3%>建造物を建設する</indent>\n• <indent=3%>修理を行える</indent>\n• <indent=3%>クライシス・バトルスーツに合流できる</indent>"
+   "• <indent=3%>建造物を建設する</indent>\n• <indent=3%>修理を行える</indent>\n• <indent=3%>クライシス部隊に合流可能</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "db473cfe",
@@ -694,6 +694,10 @@
    "cfe76996",
    "スカイレイ"
   ],
+  "unit_adm_electropriest_gauntlets_default_description": [
+   "2890e469",
+   "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n• <indent=3%>攻撃でアーマーを削る</indent>"
+  ],
   "unit_adm_electropriest_gauntlets_default_name": [
    "4f903948",
    "ヴェスピッド・スティングウィング"
@@ -705,6 +709,10 @@
   "unit_adm_ironstrider_cognislas_name": [
    "ff8ad180",
    "ピラーニャ"
+  ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>"
   ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
@@ -722,9 +730,17 @@
    "f661f397",
    "ブロードサイド・バトルスーツ"
   ],
+  "unit_adm_knightcastellan_standard_default_description": [
+   "21850fbe",
+   "• <indent=3%>遠隔攻撃がきわめて得意</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",
    "リップタイド"
+  ],
+  "unit_adm_sicarian_blades_default_description": [
+   "b034ef23",
+   "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>遠くからは見えない</indent>"
   ],
   "unit_adm_sicarian_blades_default_name": [
    "24178ae1",
@@ -732,7 +748,7 @@
   ],
   "unit_adm_skimarshaluniq_default_description": [
    "a4cad8e8",
-   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方ユニットを強化する</indent>\n• <indent=3%>ファイアウォリアーが同行する</indent>"
+   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方を強化する</indent>\n• <indent=3%>ファイアウォリアーが同行する</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "7747349b",
@@ -742,6 +758,10 @@
    "2e7a2b97",
    "パスファインダー"
   ],
+  "unit_adm_skivanguard_radium_default_description": [
+   "e35b88dc",
+   "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>攻撃でアーマーを削る</indent>"
+  ],
   "unit_adm_skivanguard_radium_default_name": [
    "b54e117d",
    "ファイアウォリアー・ストライクチーム"
@@ -750,9 +770,17 @@
    "d064f056",
    "ハンマーヘッド"
   ],
+  "unit_adm_skorpius_belleroscannon_default_role": [
+   "9bb28c0d",
+   "ビークル"
+  ],
   "unit_adm_skorpius_ferrumitecannon_name": [
    "d064f056",
    "ハンマーヘッド"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "ビークル"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "a39ceaff",
@@ -844,7 +872,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "be97de77",
-   "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>プラズマライフル</b>」より与ダメージが大きい</indent>"
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>プラズマライフル</b>」より与ダメージが大きい</indent>"
   ],
   "upg_adm_tchnoarchuniq_infoslaveskull_description": [
    "4833543b",

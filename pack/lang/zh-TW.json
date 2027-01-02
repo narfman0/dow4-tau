@@ -750,9 +750,17 @@
    "d064f056",
    "錘頭鯊戰車"
   ],
+  "unit_adm_skorpius_belleroscannon_default_role": [
+   "9bb28c0d",
+   "載具"
+  ],
   "unit_adm_skorpius_ferrumitecannon_name": [
    "d064f056",
    "錘頭鯊戰車"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_role": [
+   "9bb28c0d",
+   "載具"
   ],
   "unit_adm_tchnoarchuniq_default_name": [
    "a39ceaff",

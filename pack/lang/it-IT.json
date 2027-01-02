@@ -12,7 +12,7 @@
   "Transport": "Trasporto",
   "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
   "Burst Cannons": "Cannoni a raffica",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
   "Photon Grenades": "Granate fotoniche",
   "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
   "Markerlights": "Marcatori luminosi",
@@ -45,8 +45,8 @@
   "Increases the range of Drone Sensors.": "Aumenta il raggio dei Sensori dei droni.",
   "Drone Beacon Production Costs": "Costi di produzione Fari droni",
   "Drone Sensor Range": "Raggio dei Sensori dei droni",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Può avere armamento aggiuntivo</indent>\n• <indent=3%>Può dissipare la Nebbia di guerra</indent>",
-  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Può dissipare la Nebbia di guerra</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Armamento aggiuntivo</indent>\n• <indent=3%>Dissipa la Nebbia di guerra</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Dissipa la Nebbia di guerra</indent>",
   "Command and Control": "Comando e controllo",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Sblocca l'attrezzatura <b>Ceppo Alipungente completo</b> per i Vespid Alipungenti.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Sblocca l'attrezzatura <b>Squadra Crisis ampliata</b> per le Tute da Combattimento Crisis.",
@@ -404,7 +404,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Eccellente contro i veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+   "• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_s1_name": [
    "7e8c43b8",
@@ -412,7 +412,7 @@
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
    "98e0bb63",
-   "• <indent=3%>Eccellente contro i veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+   "• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
   ],
   "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
    "7e8c43b8",
@@ -420,7 +420,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_s1_name": [
    "7e8c43b8",
@@ -428,7 +428,7 @@
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
    "252fbfbb",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
   ],
   "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
    "7e8c43b8",
@@ -676,55 +676,107 @@
   ],
   "unit_adm_datasmith_standard_default_description": [
    "61c70106",
-   "• <indent=3%>Costruisce strutture</indent>\n• <indent=3%>Può eseguire riparazioni</indent>\n• <indent=3%>Può collegarsi alle Tute da Combattimento Crisis</indent>"
+   "• <indent=3%>Costruisce strutture</indent>\n• <indent=3%>Esegue riparazioni</indent>\n• <indent=3%>Si unisce alle Tute Crisis</indent>"
   ],
   "unit_adm_datasmith_standard_default_name": [
    "db473cfe",
    "Drone Costruttore"
   ],
+  "unit_adm_dunecrawler_daedalus_description": [
+   "73ff8547",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Niente mischia</indent>"
+  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Sky Ray"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_description": [
+   "6ecf392b",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Niente mischia</indent>"
   ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Sky Ray"
   ],
+  "unit_adm_dunecrawler_neutronlaser_description": [
+   "5ef7a247",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Niente mischia</indent>"
+  ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
    "Sky Ray"
+  ],
+  "unit_adm_electropriest_gauntlets_default_description": [
+   "2890e469",
+   "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Attacchi anti-armatura</indent>"
   ],
   "unit_adm_electropriest_gauntlets_default_name": [
    "4f903948",
    "Vespid Alipungenti"
   ],
+  "unit_adm_ironstrider_cognisauto_default_description": [
+   "ba5032de",
+   "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Buono contro fanteria</indent>"
+  ],
   "unit_adm_ironstrider_cognisauto_default_name": [
    "ff8ad180",
    "Piranha"
+  ],
+  "unit_adm_ironstrider_cognislas_description": [
+   "587a102e",
+   "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Buono contro veicoli</indent>"
   ],
   "unit_adm_ironstrider_cognislas_name": [
    "ff8ad180",
    "Piranha"
   ],
+  "unit_adm_kastelan_hvyphosphor_description": [
+   "f81178b5",
+   "• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Niente mischia</indent>"
+  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Tute da Combattimento Crisis"
+  ],
+  "unit_adm_kastelan_incencomb_default_description": [
+   "f0f8e717",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Niente mischia</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Tute da Combattimento Crisis"
   ],
+  "unit_adm_katabreach_hvyarcrifle_default_description": [
+   "35588aed",
+   "• <indent=3%>Eccellente a corto raggio</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "Cavalieri Krootox"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_description": [
+   "d908c689",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Tute da Combattimento Broadside"
   ],
+  "unit_adm_knightcastellan_standard_default_description": [
+   "21850fbe",
+   "• <indent=3%>Eccellente a distanza</indent>\n• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>"
+  ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",
    "Riptide"
+  ],
+  "unit_adm_knightcastellan_standard_default_role": [
+   "91c2aa60",
+   "Camminatore colossale"
   ],
   "unit_adm_sicarian_blades_default_name": [
    "24178ae1",
@@ -732,15 +784,23 @@
   ],
   "unit_adm_skimarshaluniq_default_description": [
    "a4cad8e8",
-   "• <indent=3%>Leader in prima linea</indent>\n• <indent=3%>Potenzia le unità alleate</indent>\n• <indent=3%>Accompagnato da Guerrieri del Fuoco</indent>"
+   "• <indent=3%>Leader in prima linea</indent>\n• <indent=3%>Potenzia gli alleati</indent>\n• <indent=3%>Con Guerrieri del Fuoco</indent>"
   ],
   "unit_adm_skimarshaluniq_default_name": [
    "7747349b",
    "Comandante Tau"
   ],
+  "unit_adm_skiranger_galvrifle_default_description": [
+   "076719c1",
+   "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità ridotta</indent>"
+  ],
   "unit_adm_skiranger_galvrifle_default_name": [
    "2e7a2b97",
    "Esploratori"
+  ],
+  "unit_adm_skivanguard_radium_default_description": [
+   "e35b88dc",
+   "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Attacchi anti-armatura</indent>"
   ],
   "unit_adm_skivanguard_radium_default_name": [
    "b54e117d",
@@ -844,7 +904,7 @@
   ],
   "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
    "be97de77",
-   "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Danni aumentati rispetto a <b>Fucile plasma</b></indent>"
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Danni aumentati rispetto a <b>Fucile plasma</b></indent>"
   ],
   "upg_adm_tchnoarchuniq_infoslaveskull_description": [
    "4833543b",

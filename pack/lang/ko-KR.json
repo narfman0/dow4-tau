@@ -47,6 +47,14 @@
   "Drone Sensor Range": "드론 센서 범위",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>영적 지도자</indent>\n• <indent=3%>추가 무장을 장착할 수 있음</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>영적 지도자</indent>\n• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>근거리에서 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>원거리에서 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
   "Command and Control": "지휘 통제",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "베스피드 스팅윙의 <b>완편 스팅윙 무리</b> 워기어를 잠금 해제합니다.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "크라이시스 배틀슈트의 <b>확장 크라이시스 팀</b> 워기어를 잠금 해제합니다.",
@@ -682,10 +690,6 @@
    "db473cfe",
    "빌더 드론"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>근접 전투 불가능</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "스카이 레이"
@@ -710,41 +714,21 @@
    "ff8ad180",
    "피라냐"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "크라이시스 배틀슈트"
-  ],
-  "unit_adm_kastelan_incencomb_default_description": [
-   "f0f8e717",
-   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>근접 전투 불가능</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "크라이시스 배틀슈트"
   ],
-  "unit_adm_katabreach_hvyarcrifle_default_description": [
-   "35588aed",
-   "• <indent=3%>근거리에서 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
-  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "크루톡스 라이더"
   ],
-  "unit_adm_katadestroy_gravcannon_default_description": [
-   "d908c689",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 높음</indent>"
-  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "브로드사이드 배틀슈트"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>원거리에서 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

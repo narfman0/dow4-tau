@@ -47,6 +47,14 @@
   "Drone Sensor Range": "Dron Sensörü Menzili",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>İlave silah kuşanabilir</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Kısa mesafede çok etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Uzaktan çok etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>",
   "Command and Control": "Komuta ve Kontrol",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Vespid İğnekanatlar için <b>Tam İğnekanat Sürüsü</b> Savaş Giysisini açar.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Kriz Savaş Zırhları için <b>Genişletilmiş Kriz Timi</b> Savaş Giysisini açar.",
@@ -682,25 +690,13 @@
    "db473cfe",
    "İnşaatçı Dron"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Gök Vatozu"
   ],
-  "unit_adm_dunecrawler_eradicbeamer_default_description": [
-   "6ecf392b",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
-  ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Gök Vatozu"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
@@ -730,41 +726,21 @@
    "ff8ad180",
    "Pirana"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Kriz Savaş Zırhları"
-  ],
-  "unit_adm_kastelan_incencomb_default_description": [
-   "f0f8e717",
-   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Yakın dövüşe giremez</indent>"
   ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Kriz Savaş Zırhları"
   ],
-  "unit_adm_katabreach_hvyarcrifle_default_description": [
-   "35588aed",
-   "• <indent=3%>Kısa mesafede çok etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
-  ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
    "Krootox Binicileri"
   ],
-  "unit_adm_katadestroy_gravcannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
-  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Borda Savaş Zırhları"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>Uzaktan çok etkili</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

@@ -47,6 +47,14 @@
   "Drone Sensor Range": "Alcance de Sensores de dron",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Líder espiritual</indent>\n• <indent=3%>Admite más armamento</indent>\n• <indent=3%>Revela la niebla de guerra</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Líder espiritual</indent>\n• <indent=3%>Eficaz a todo alcance</indent>\n• <indent=3%>Revela la niebla de guerra</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Demoledor a corto alcance</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Demoledor a distancia</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>",
   "Command and Control": "Mando y control",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Desbloquea el equipo de guerra <b>Cepa de Aguijones Alados completa</b> para los Aguijones Alados Vespid.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Desbloquea el equipo de guerra <b>Equipo Crisis ampliado</b> para las Armaduras de Combate Crisis.",
@@ -682,25 +690,13 @@
    "db473cfe",
    "Dron Constructor"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Raya Celeste"
   ],
-  "unit_adm_dunecrawler_eradicbeamer_default_description": [
-   "6ecf392b",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
-  ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Raya Celeste"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
@@ -734,25 +730,13 @@
    "ff8ad180",
    "Piraña"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Demoledor: vehículos</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Armaduras de Combate Crisis"
   ],
-  "unit_adm_kastelan_incencomb_default_description": [
-   "f0f8e717",
-   "• <indent=3%>Demoledor: infantería</indent>\n• <indent=3%>Resistencia muy alta</indent>\n• <indent=3%>Sin cuerpo a cuerpo</indent>"
-  ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Armaduras de Combate Crisis"
-  ],
-  "unit_adm_katabreach_hvyarcrifle_default_description": [
-   "35588aed",
-   "• <indent=3%>Demoledor a corto alcance</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>"
   ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
@@ -762,10 +746,6 @@
    "f7c288c1",
    "Tropa antitanque"
   ],
-  "unit_adm_katadestroy_gravcannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Eficaz a distancia</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Resistencia alta</indent>"
-  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Armaduras de Combate Apocalipsis"
@@ -773,10 +753,6 @@
   "unit_adm_katadestroy_gravcannon_default_role": [
    "19e0a977",
    "Infantería versátil"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>Demoledor a distancia</indent>\n• <indent=3%>Demoledor con todo</indent>\n• <indent=3%>Resistencia muy alta</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

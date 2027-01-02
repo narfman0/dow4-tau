@@ -47,6 +47,14 @@
   "Drone Sensor Range": "Zasięg Sensorów Dronów",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Dodatkowe uzbrojenie</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Przywódca duchowy</indent>\n• <indent=3%>Na każdy dystans</indent>\n• <indent=3%>Może usuwać mgłę wojny</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Świetne na krótki dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Świetne na dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>",
   "Command and Control": "Dowodzenie i Kontrola",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Odblokowuje wyposażenie <b>Pełny Szczep Żądłoskrzydłych</b> dla Żądłoskrzydłych Vespidów.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Odblokowuje wyposażenie <b>Rozszerzona Drużyna Crisis</b> dla Pancerzy Bojowych Crisis.",
@@ -686,25 +694,13 @@
    "f1da28f5",
    "Technicy"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "Podniebna Płaszczka"
   ],
-  "unit_adm_dunecrawler_eradicbeamer_default_description": [
-   "6ecf392b",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
-  ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "Podniebna Płaszczka"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
@@ -734,25 +730,13 @@
    "ff8ad180",
    "Pirania"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Świetne na pojazdy</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Pancerze Bojowe Crisis"
   ],
-  "unit_adm_kastelan_incencomb_default_description": [
-   "f0f8e717",
-   "• <indent=3%>Świetne na piechotę</indent>\n• <indent=3%>Wielka wytrzymałość</indent>\n• <indent=3%>Nie walczy wręcz</indent>"
-  ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Pancerze Bojowe Crisis"
-  ],
-  "unit_adm_katabreach_hvyarcrifle_default_description": [
-   "35588aed",
-   "• <indent=3%>Świetne na krótki dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
   ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
@@ -762,17 +746,9 @@
    "f7c288c1",
    "Piechota na pancerz"
   ],
-  "unit_adm_katadestroy_gravcannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Dobre na dystans</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Duża wytrzymałość</indent>"
-  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Pancerze Bojowe Broadside"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>Świetne na dystans</indent>\n• <indent=3%>Świetne na każdy cel</indent>\n• <indent=3%>Wielka wytrzymałość</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

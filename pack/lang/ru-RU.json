@@ -47,6 +47,14 @@
   "Drone Sensor Range": "Дальность сенсоров дронов",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Место для оружия.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Рассеивает туман войны.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Мастер боя накоротке.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Мастер дальнего боя.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>",
   "Command and Control": "Управление и контроль",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Открывает снаряжение <b>«Полный рой жалокрылов»</b> для веспидов-жалокрылов.",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Открывает снаряжение <b>«Расширенная группа „Кризис“»</b> для боескафандров «Кризис».",
@@ -686,25 +694,13 @@
    "f1da28f5",
    "Инженерная пехота"
   ],
-  "unit_adm_dunecrawler_daedalus_description": [
-   "73ff8547",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
-  ],
   "unit_adm_dunecrawler_daedalus_name": [
    "cfe76996",
    "«Небесный скат»"
   ],
-  "unit_adm_dunecrawler_eradicbeamer_default_description": [
-   "6ecf392b",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
-  ],
   "unit_adm_dunecrawler_eradicbeamer_default_name": [
    "cfe76996",
    "«Небесный скат»"
-  ],
-  "unit_adm_dunecrawler_neutronlaser_description": [
-   "5ef7a247",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
   ],
   "unit_adm_dunecrawler_neutronlaser_name": [
    "cfe76996",
@@ -738,25 +734,13 @@
    "ff8ad180",
    "«Пиранья»"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "Боескафандры «Кризис»"
   ],
-  "unit_adm_kastelan_incencomb_default_description": [
-   "f0f8e717",
-   "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Без ближнего боя.</indent>"
-  ],
   "unit_adm_kastelan_incencomb_default_name": [
    "10885f6b",
    "Боескафандры «Кризис»"
-  ],
-  "unit_adm_katabreach_hvyarcrifle_default_description": [
-   "35588aed",
-   "• <indent=3%>Мастер боя накоротке.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_adm_katabreach_hvyarcrifle_default_name": [
    "ac86625c",
@@ -766,10 +750,6 @@
    "f7c288c1",
    "Против техники"
   ],
-  "unit_adm_katadestroy_gravcannon_default_description": [
-   "d908c689",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Высокая прочность.</indent>"
-  ],
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "Боескафандры «Бродсайд»"
@@ -777,10 +757,6 @@
   "unit_adm_katadestroy_gravcannon_default_role": [
    "19e0a977",
    "Линейная пехота"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>Мастер дальнего боя.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

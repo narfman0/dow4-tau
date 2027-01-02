@@ -47,6 +47,14 @@
   "Drone Sensor Range": "ドローンセンサー範囲",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>追加の武器を装備可能</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
   "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Excels versus vehicles</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Excels versus infantry</indent>\n• <indent=3%>Very high durability</indent>\n• <indent=3%>Cannot fight in melee</indent>": "• <indent=3%>歩兵にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>",
+  "• <indent=3%>Excels at short range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>近距離をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus all foes</indent>\n• <indent=3%>High durability</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>耐久力が高い</indent>",
+  "• <indent=3%>Excels at range</indent>\n• <indent=3%>Excels versus all foes</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>遠隔攻撃がきわめて得意</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
   "Command and Control": "指揮統制",
   "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "ヴェスピッド・スティングウィングのウォーギア「<b>最大スティングウィング群</b>」が解除される",
   "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "クライシス・バトルスーツのウォーギア「<b>拡張クライシスチーム</b>」が解除される",
@@ -710,10 +718,6 @@
    "ff8ad180",
    "ピラーニャ"
   ],
-  "unit_adm_kastelan_hvyphosphor_description": [
-   "f81178b5",
-   "• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>\n• <indent=3%>近接攻撃ができない</indent>"
-  ],
   "unit_adm_kastelan_hvyphosphor_name": [
    "10885f6b",
    "クライシス・バトルスーツ"
@@ -729,10 +733,6 @@
   "unit_adm_katadestroy_gravcannon_default_name": [
    "f661f397",
    "ブロードサイド・バトルスーツ"
-  ],
-  "unit_adm_knightcastellan_standard_default_description": [
-   "21850fbe",
-   "• <indent=3%>遠隔攻撃がきわめて得意</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_adm_knightcastellan_standard_default_name": [
    "2bfd4000",

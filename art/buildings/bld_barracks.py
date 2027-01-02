@@ -118,6 +118,7 @@ with K.at(T(.2, .78, 2.55), rz(-35)):
 K.cyl((-.2, .74, 2.5), (-.2, .74, 2.75), .035, "dark", n=8)
 K.cyl((-.2, .74, 2.7), (-.2, .74, 3.26), .024, "hull", .012, 8)
 count(K, "dome")
+K.dome = len(K.bm.verts)                                        # all up to here is the roof: it lifts for what hovers (tau_stage.py)
 
 # ---- wall under the shell --------------------------------------------------------------------------------------------------
 RW = lambda z: 2.78 - .2 * (z - Z0)

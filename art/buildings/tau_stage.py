@@ -48,12 +48,13 @@ class Kit(StageKit):
                 for s in (-1, 1):
                     self.box(((x0 + x1) / 2 + s * (x1 - x0) * .40, y - t * .52, z + h / 2), ((x1 - x0) * .07, .035, h * .34), "blue", 0)
 
-    def porch(self, w, z0, z1, y0, y1, label="porch", at=(.50, .62), t=.20):
+    def porch(self, w, z0, z1, y0, y1, label="porch", at=(.50, .62), t=.20, roof=None):
         """Plain frame with cut corners round an opening w wide, from the front y0 back to y1, lit round its mouth."""
         o = [(-w / 2 - t, z0), (-w / 2 - t, z1 - .18), (-w / 2 + .12, z1 + t), (w / 2 - .12, z1 + t), (w / 2 + t, z1 - .18), (w / 2 + t, z0)]
         i = [(-w / 2, z0), (-w / 2, z1 - .24), (-w / 2 + .2, z1), (w / 2 - .2, z1), (w / 2, z1 - .24), (w / 2, z0)]
-        with self.group(label, at=at, move=(0, -2.2 * self.k, 0), way="slide"):
-            for a in range(5):
+        for which in ((0, 4), (1, 2, 3)):                            # roof: the mover the upper part belongs to
+            with self.on(roof) if roof and which[0] else self.group(label, at=at, move=(0, -2.2 * self.k, 0), way="slide"):
+              for a in which:
                 P = [(o[a][0], o[a][1]), (o[a + 1][0], o[a + 1][1]), (i[a + 1][0], i[a + 1][1]), (i[a][0], i[a][1])]
                 V = [(x, y, z) for y in (y0, y1) for x, z in P]
                 self.emit(V, [(0, 1, 2, 3), (7, 6, 5, 4)] + [(k, k + 4, (k + 1) % 4 + 4, (k + 1) % 4) for k in range(4)], "hull" if a != 2 else "maroon", False)
@@ -64,10 +65,15 @@ class Kit(StageKit):
     # ---- building by building --------------------------------------------------------------------------------------------------------
     def barracks(self):
         # the largest thing it makes is the Devilfish, 7.5 wide and 4.1 high in the game = 3.66 by 2.0 here
+        # it hovers: its hull is drawn from 2.3 to 6.7 m above the floor, higher than any gate under this roof. So the whole dome rises with the door
         w, z0, z1 = 3.84, -.19, 2.06
+        self.door("roof", (0, 0, 2), move=(0, 0, 1.95), at=(0, .6), seconds=.6)
+        self.bm.verts.ensure_lookup_table()
+        self.take("roof", self.bm.verts[:self.dome])
+        self.arrive["roof"] = ((0, 0, 8), .56, .84)
         self.tunnel((-w / 2, w / 2), (-3.7, 2.35), (z0 - .1, z1))
-        self.hall((-w / 2, w / 2), (-3.15, 2.3), (z0, z1), "hull3", "dark", "blue", n=4)
-        self.porch(w, z0 - .02, z1, -3.55, -1.9)
+        self.hall((-w / 2, w / 2), (-3.15, 2.3), (z0, z1), "hull3", "dark", "blue", roof=False, n=4)
+        self.porch(w, z0 - .02, z1, -3.55, -1.9, roof="roof")
         self.sinking(-w / 2, w / 2, -3.32, z0, z1, 3)
         self.drones("drones", (0, 0, 3.55), 2.35, .62, 4, "make", (0, 0, 2.3))
         self.drones("probe", (0, 0, 3.2), 1.3, .5, 2, "study", (0, 0, 2.3), seconds=16)

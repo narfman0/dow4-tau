@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "Империя Тау",
+  "Tau Commander": "Командир тау",
+  "Battlesuit commander of the cadre.": "Командир кадра в боескафандре.",
+  "Ethereal": "Эфирный",
+  "Caste leader who steadies the line.": "Глава касты, укрепляющий дух строя.",
+  "Unity": "Единство",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "Сеть кадра: каждый маяк дронов и каждое строение в ней служат Высшему Благу.",
+  "Devilfish": "«Рыба-дьявол»",
+  "Transport": "Транспорт",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Перевозит два отделения.</indent>\n• <indent=3%>Высокая мобильность.</indent>\n• <indent=3%>Слабое вооружение.</indent>",
+  "Burst Cannons": "Скорострельные пушки",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Малоэффективна против брони.</indent>",
+  "Photon Grenades": "Фотонные гранаты",
+  "Enemies in range move slower and deal less damage for a duration.": "Враги в области действия на время замедляются и наносят меньше урона.",
+  "Markerlights": "Целеуказатели",
+  "Mark enemies in range, increasing all damage they take for a duration.": "Отмечает врагов в области действия, на время увеличивая весь получаемый ими урон.",
+  "Diving Strike": "Удар с пикирования",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "Пикирует в указанное место, игнорируя препятствия и нанося урон при приземлении.",
+  "Jet Pack Jump": "Прыжок на реактивном ранце",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "Прыгает в указанное место, игнорируя препятствия и нанося урон при приземлении.\n\nПрикрепленный дрон-строитель остается на месте.",
+  "Trample": "Затаптывание",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Braced Fire": "Огонь с упора",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "На время увеличивает скорость атаки и бронебойность, но снижает скорость передвижения.",
+  "Hit and Run": "Бей и беги",
+  "Moves faster and takes less damage for a duration.": "На время увеличивает скорость передвижения и снижает получаемый урон.",
+  "Missile Salvo": "Ракетный залп",
+  "Increases attack speed for a duration.": "На время увеличивает скорость атаки.",
+  "Storm of Fire": "Огненная буря",
+  "Units in range deal more damage for a duration.": "Боевые единицы в области действия на время наносят больше урона.",
+  "Calm of Tides": "Спокойствие приливов",
+  "Units in range take less damage for a duration.": "Боевые единицы в области действия на время получают меньше урона.",
+  "Kroot Fieldcraft": "Полевое мастерство крутов",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Боевая единица невидима для врагов, пока не атакует, не захватывает точку и не входит в зону обнаружения врага.\n\nПолучает пониженный стрелковый урон при обнаружении.",
+  "Shield Generator": "Генератор щита",
+  "Reduces all damage taken by this unit.": "Снижает весь получаемый этой боевой единицей урон.",
+  "Target Lock": "Захват цели",
+  "Increases all damage dealt by this unit.": "Увеличивает весь наносимый этой боевой единицей урон.",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "Переключает прикрепленные боескафандры «Кризис» между режимами <b>«Генератор щита»</b> и <b>«Захват цели»</b>.",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "Дает способность:\n• <indent=3%><b>Сменить систему поддержки</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "Выпускает в указанного врага самонаводящиеся ракеты, нанося большой урон.",
+  "Increases the range of Drone Sensors.": "Увеличивает дальность сенсоров дронов.",
+  "Drone Beacon Production Costs": "Стоимость производства маяков дронов",
+  "Drone Sensor Range": "Дальность сенсоров дронов",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Можно установить дополнительное оружие.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Духовный лидер.</indent>\n• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Может рассеять туман войны.</indent>",
+  "Command and Control": "Управление и контроль",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Открывает снаряжение <b>«Полный рой жалокрылов»</b> для веспидов-жалокрылов.",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Открывает снаряжение <b>«Расширенная группа „Кризис“»</b> для боескафандров «Кризис».",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "Открывает снаряжение <b>«Полная группа „Кризис“»</b> для боескафандров «Кризис».",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "Открывает снаряжение <b>«Крупный род крутов»</b> для плотоядных крутов.",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "Открывает снаряжение <b>«Великий род крутов»</b> для плотоядных крутов.",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "Увеличивает максимальное здоровье и открывает снаряжение <b>«Крупный рой жалокрылов»</b> для веспидов-жалокрылов.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Расширенная группа следопытов»</b> для следопытов</indent>\n• <indent=3%><b>«Расширенная ударная группа»</b> для ударных групп воинов огня</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Полная группа следопытов»</b> для следопытов</indent>\n• <indent=3%><b>«Полная ударная группа»</b> для ударных групп воинов огня</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Крупное стадо крутоксов»</b> для наездников на крутоксах</indent>\n• <indent=3%><b>«Расширенная группа „Бродсайд“»</b> для боескафандров «Бродсайд»</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "Открывает снаряжение:\n• <indent=3%><b>«Полное стадо крутоксов»</b> для наездников на крутоксах</indent>\n• <indent=3%><b>«Полная группа „Бродсайд“»</b> для боескафандров «Бродсайд»</indent>",
+  "Utility Structure": "Вспомогательное строение",
+  "Commander": "Командир",
+  "Anti-Infantry Skimmer": "Противопехотный скиммер",
+  "Anti-Armour Skimmer": "Противотанковый скиммер",
+  "All-Purpose Skimmer": "Универсальный скиммер",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает исследования:\n• <indent=3%>Протоколы быстрого захвата</indent>\n• <indent=3%>Отряд дронов-строителей I</indent>\n• <indent=3%>Расширенные ударные группы</indent>\n• <indent=3%>Расширенные тяжелые расчеты</indent>\n• <indent=3%>Ауксиларии-ветераны</indent>\n• <indent=3%>Сборные укрепления</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает боевые единицы:\n• <indent=3%>Веспиды-жалокрылы</indent>\n\nОткрывает исследования:\n• <indent=3%>Эффективная логистика</indent>\n• <indent=3%>Отряд дронов-строителей II</indent>\n• <indent=3%>Укрепленные позиции</indent>\n• <indent=3%>Панцирь жалокрылов</indent>\n• <indent=3%>Полные ударные группы</indent>\n• <indent=3%>Полные тяжелые расчеты</indent>\n• <indent=3%>Полные рои жалокрылов</indent>\n• <indent=3%>Крупные роды крутов</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает строение:\n• <indent=3%>Маяк техники</indent>\n\nОткрывает исследования:\n• <indent=3%>Отряд дронов-строителей III</indent>\n• <indent=3%>Великие роды крутов</indent>\n• <indent=3%>Полные группы «Кризис»</indent>\n• <indent=3%>Переоснащение «Пираньи»</indent>\n• <indent=3%>Расширенные группы «Кризис»</indent>\n• <indent=3%>Дроны ремонта строений</indent>",
+  "Nova Charge": "Нова-заряд",
+  "Seeker Missile Strike": "Удар самонаводящимися ракетами",
+  "Gun Drone": "Боевой дрон",
+  "Command and Control: Extra Charges": "Управление и контроль: Дополнительные заряды",
+  "Fusion Blaster": "Термоядерный бластер",
+  "Equalizers": "Уравнители",
+  "Missile Drone": "Ракетный дрон",
+  "Smart Missiles and Missile Pods": "Умные ракеты и ракетные блоки",
+  "Missile Pods and Smart Missiles": "Ракетные блоки и умные ракеты",
+  "Seeker Missile": "Самонаводящаяся ракета",
+  "Full Stingwing Strains": "Полные рои жалокрылов",
+  "Hunter's Reflexes": "Рефлексы охотника",
+  "Expanded Crisis Team (Fusion Blasters)": "Расширенная группа «Кризис» (бластеры)",
+  "Onager Gauntlet": "Перчатка «Онагр»",
+  "Expanded Strike Teams": "Расширенные ударные группы",
+  "Full Strike Teams": "Полные ударные группы",
+  "Expanded Heavy Teams": "Расширенные тяжелые расчеты",
+  "Full Heavy Teams": "Полные тяжелые расчеты",
+  "Bodyguard": "Телохранители",
+  "Burst Cannon": "Скорострельная пушка",
+  "Fusion Cutter": "Термоядерный резак",
+  "Stingwing Carapace": "Панцирь жалокрылов",
+  "Shared Sight": "Общее зрение",
+  "Plasma Rifle": "Плазменная винтовка",
+  "Drone Network Booster": "Усилитель сети дронов",
+  "Prefabricated Defences": "Сборные укрепления",
+  "Barracks Mobilisation": "Мобилизация казарм",
+  "Markerlit Targets": "Подсвеченные цели",
+  "Battle Records": "Боевые записи",
+  "Marker Drone": "Дрон-целеуказатель",
+  "Switch Support System": "Сменить систему поддержки",
+  "Honour Blade": "Клинок чести",
+  "Pulse Pistol": "Импульсный пистолет",
+  "Burst Cannon Drone Turret": "Дрон-турель со скорострельной пушкой",
+  "Expanded Crisis Teams": "Расширенные группы «Кризис»",
+  "Full Crisis Teams": "Полные группы «Кризис»",
+  "Larger Kroot Kindreds": "Крупные роды крутов",
+  "Great Kroot Kindreds": "Великие роды крутов",
+  "Piranha Refit": "Переоснащение «Пираньи»",
+  "Penetrator Rounds": "Бронебойные снаряды",
+  "Added Bodyguards": "Дополнительные телохранители",
+  "Missile Drone Turret": "Ракетная дрон-турель",
+  "Piranha and Crisis Suit Deployment": "Развертывание «Пираний» и «Кризисов»",
+  "Fire Caste Conditioning": "Подготовка касты Огня",
+  "Heavy Team Mobilisation": "Мобилизация тяжелых расчетов",
+  "Structure Repair Drones": "Дроны ремонта строений",
+  "Plasma Drone Turret": "Плазменная дрон-турель",
+  "Improved Repair Drones": "Улучшенные дроны-ремонтники",
+  "Krootox and Broadside Refit": "Переоснащение крутоксов и «Бродсайдов»",
+  "Attach Builder Drone": "Прикрепить дрона-строителя",
+  "Shield Dome": "Купол щита",
+  "Flamer Drone": "Огнемётный дрон",
+  "Drone Turret Drop": "Сброс дрон-турели",
+  "Full Stingwing Strain": "Полный рой жалокрылов",
+  "EMP Grenade": "ЭМИ-граната",
+  "Kroot Hunting Rites": "Охотничьи обряды крутов",
+  "Flamer Drone Turret": "Огнемётная дрон-турель",
+  "Smart Missile System": "Система умных ракет",
+  "Seeker Missile Rack": "Подвеска самонаводящихся ракет",
+  "Larger Stingwing Strain": "Крупный рой жалокрылов",
+  "Heavy Kroot Gun": "Тяжелое ружье крутов",
+  "Smart Missiles": "Умные ракеты",
+  "Drone Network Uplink": "Канал связи с сетью дронов",
+  "Railgun": "Рельсовая пушка",
+  "Sense of Stone": "Чувство камня",
+  "Vehicle Beacon Uplink": "Канал связи с маяком техники",
+  "Bonding Ritual": "Ритуал уз",
+  "Sky Ray Reinforcements": "Подкрепление: «Небесный скат»",
+  "Full Broadside Team": "Полная группа «Бродсайд»",
+  "Listening Post Reinforcement": "Укрепление поста прослушивания",
+  "Full Strike Team": "Полная ударная группа",
+  "Pulse Carbines": "Импульсные карабины",
+  "Ion Cannon": "Ионная пушка",
+  "Repair Drone": "Дрон-ремонтник",
+  "Blade Mastery": "Мастерство клинка",
+  "Piranha Burst Cannon": "Скорострельная пушка «Пираньи»",
+  "Crisis Suit Fusion Blasters": "Термоядерные бластеры «Кризиса»",
+  "Full Krootox Herd": "Полное стадо крутоксов",
+  "Expanded Broadside Team": "Расширенная группа «Бродсайд»",
+  "Listening Post Mk II": "Пост прослушивания, модель II",
+  "Listening Post Mk III": "Пост прослушивания, модель III",
+  "Expanded Strike Team": "Расширенная ударная группа",
+  "Vehicle Repair Drones": "Дроны ремонта техники",
+  "Piranha Fusion Blaster": "Термоядерный бластер «Пираньи»",
+  "Larger Krootox Herd": "Крупное стадо крутоксов",
+  "Full Pathfinder Team": "Полная группа следопытов",
+  "Expanded Cadre": "Расширенный кадр",
+  "Veteran Auxiliaries": "Ауксиларии-ветераны",
+  "Velocity Tracker Missiles": "Ракеты с отслеживанием скорости",
+  "Full Crisis Team": "Полная группа «Кризис»",
+  "High-Yield Missile Pods": "Ракетные блоки повышенной мощности",
+  "Great Kroot Kindred": "Великий род крутов",
+  "Expanded Pathfinder Team": "Расширенная группа следопытов",
+  "Repair Drones": "Дроны-ремонтники",
+  "Orbital Ion Strike": "Орбитальный ионный удар",
+  "Expanded Crisis Team": "Расширенная группа «Кризис»",
+  "Larger Kroot Kindred": "Крупный род крутов",
+  "Kauyon": "Кауйон",
+  "Riptide Deployment": "Развертывание «Риптайда»",
+  "Crisis Suit Flamers": "Огнемёты «Кризиса»",
+  "Rail Rifles": "Рельсовые винтовки",
+  "Fire Caste Marksmanship": "Меткость касты Огня",
+  "Markerlight Accuracy": "Точность целеуказателей",
+  "Earth Caste Efficiency": "Эффективность касты Земли",
+  "Fire Caste Combat Armour": "Боевая броня касты Огня",
+  "Vehicle Armour Plating": "Бронеобшивка техники",
+  "Shield Recharge": "Перезарядка щита",
+  "Riptide": "«Риптайд»",
+  "Armour-Piercing Pulse Rounds": "Бронебойные импульсные заряды",
+  "Builder Drone Detachment I": "Отряд дронов-строителей I",
+  "Builder Drone Detachment II": "Отряд дронов-строителей II",
+  "Builder Drone Detachment III": "Отряд дронов-строителей III",
+  "Drone Network Bonus": "Бонус сети дронов",
+  "Field Repair": "Полевой ремонт",
+  "Plasma Generator I": "Плазменный генератор I",
+  "Plasma Generator II": "Плазменный генератор II",
+  "Plasma Generator III": "Плазменный генератор III",
+  "Fortified Positions": "Укрепленные позиции",
+  "Rapid Mobilisation": "Быстрая мобилизация",
+  "Drone Beacon Plating": "Обшивка маяков дронов",
+  "Efficient Logistics": "Эффективная логистика",
+  "Vespid Stingwings": "Веспиды-жалокрылы",
+  "Earth Caste Overseer": "Надзиратель касты Земли",
+  "Plasma Generator": "Плазменный генератор",
+  "Headquarters Sensor Array": "Сенсорный комплекс штаба",
+  "Song of the Fire Caste": "Песнь касты Огня",
+  "Listening Post": "Пост прослушивания",
+  "Stealth Field": "Поле невидимости",
+  "Listening Posts": "Посты прослушивания",
+  "Fire Warrior Strike Team": "Ударная группа воинов огня",
+  "Broadside Battlesuits": "Боескафандры «Бродсайд»",
+  "Piranha": "«Пиранья»",
+  "Sky Ray": "«Небесный скат»",
+  "Orca Transport": "Транспорт «Косатка»",
+  "Rapid Capture Protocols": "Протоколы быстрого захвата",
+  "Krootox Riders": "Наездники на крутоксах",
+  "Fire Caste Barracks": "Казарма касты Огня",
+  "Kroot Shaping Centre": "Центр формирования крутов",
+  "Vehicle Beacon": "Маяк техники",
+  "Mont'ka Shrine": "Святилище Монт’ка",
+  "Large Shield Generator": "Большой генератор щита",
+  "Drone Turret": "Дрон-турель",
+  "Close Combat Training": "Подготовка к ближнему бою",
+  "Drone Beacon Range": "Дальность маяков дронов",
+  "Vehicle Weapon Calibration": "Калибровка орудий техники",
+  "Pathfinders": "Следопыты",
+  "Builder Drone": "Дрон-строитель",
+  "Headquarters Shield Generator": "Генератор щита штаба",
+  "Drone Beacon Boost": "Усиление маяков дронов",
+  "Kroot Carnivores": "Плотоядные круты",
+  "Crisis Battlesuits": "Боескафандры «Кризис»",
+  "Hammerhead": "«Рыба-молот»",
+  "Power Node": "Энергетический узел",
+  "Drone Beacon": "Маяк дронов",
+  "Cadre Headquarters": "Штаб кадра",
+  "T'au": "Т’ау",
+  "Bork'an": "Борк’ан",
+  "Dal'yth": "Дал’ит",
+  "D'yanoi": "Д’яной",
+  "Fal'shia": "Фал’шиа",
+  "Sa'cea": "Са’цеа",
+  "Tau'n": "Тау’н",
+  "Vior'la": "Виор’ла",
+  "Fire Warrior": "Воин огня",
+  "Fire Warrior Carbine": "Воин огня с карабином",
+  "Shasui": "Шас’уи",
+  "Pathfinder": "Следопыт",
+  "Pathfinder Rail": "Следопыт с рельсовой винтовкой",
+  "Kroot": "Крут",
+  "Kroot Shaper": "Крут-формирователь",
+  "Vespid": "Веспид",
+  "Builder": "Строитель",
+  "Crisis Suit": "Боескафандр «Кризис»",
+  "Crisis Suit Flamer": "Боескафандр «Кризис» с огнемётом",
+  "Krootox": "Крутокс",
+  "Broadside": "«Бродсайд»",
+  "Piranha Fusion": "«Пиранья» с термоядерным бластером",
+  "Hammerhead Ion": "«Рыба-молот» с ионной пушкой",
+  "Overseer": "Надзиратель",
+  "Headquarters": "Штаб",
+  "Barracks": "Казарма",
+  "Kroot Nest": "Гнездо крутов",
+  "Vehicle": "Маяк техники",
+  "Battlesuit": "Боескафандр",
+  "Beacon": "Маяк",
+  "Shield": "Щит",
+  "Shield Large": "Большой щит",
+  "Delivery": "Доставка",
+  "Listening Post 2": "Пост прослушивания 2",
+  "Listening Post 3": "Пост прослушивания 3",
+  "Generator": "Генератор",
+  "Turret": "Турель",
+  "Turret Missile": "Турель с ракетами",
+  "Turret Plasma": "Турель с плазменной пушкой"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "Требуется прикрепленная боевая единица: Боескафандры «Кризис»"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>Производит базовую пехоту.</indent>\n• <indent=3%>Производит командиров.</indent>\n• <indent=3%>Создает сеть дронов.</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "Штаб кадра"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "Наездники на крутоксах"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Имеет спаренную ионную пушку.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Имеет рельсовую пушку.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>Производит дополнительную энергию.</indent>\n• <indent=3%>Низкая прочность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>Производит боевые единицы касты Огня.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "Казарма касты Огня"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>Производит боевые единицы ауксилариев.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "Центр формирования крутов"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>Производит технику.</indent>\n• <indent=3%>Позволяет проводить исследования.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "Маяк техники"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>Разворачивает «Риптайд».</indent>\n• <indent=3%>Можно развернуть в любом месте в поле зрения.</indent>\n• <indent=3%>Наносит урон по области перед развертыванием.</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "Святилище Монт’ка"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>Расширяет сеть дронов.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>\n• <indent=3%>Низкая прочность.</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "Маяк дронов"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "Маяк дронов"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>Отражает все входящие стрелковые атаки.</indent>\n• <indent=3%>Стрелковые атаки снижают прочность щита.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "Большой генератор щита"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>Снижает стрелковый урон, получаемый находящимися внутри бойцами.</indent>\n• <indent=3%>Поглощает урон в ближнем бою, получаемый находящимися внутри бойцами.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "Генератор щита"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>Очень эффективны против легкой брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Эффективен против легкой брони.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Эффективен против легкой брони.</indent>\n• <indent=3%>Высокая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Очень эффективен против техники.</indent>\n• <indent=3%>Низкая скорострельность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Высокая точность.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "Дрон-турель"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "Сила сети дронов"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "Постройте казарму касты Огня"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "Здесь можно производить боевые единицы касты Огня"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "Постройте центр формирования крутов"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "Здесь можно производить боевые единицы ауксилариев"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "Постройте маяк техники"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "Доступно святилище Монт’ка"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "Разверните, чтобы произвести «Риптайд»"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "Создайте сеть дронов"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "Окружите штаб кадра строениями"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "Доступно исследование: Штаб кадра"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "Доступно исследование: Казарма касты Огня"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "Доступно исследование: Центр формирования крутов"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "Доступно исследование: Маяк техники"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "Дронов-строителей можно быстро и бесплатно производить, пока на поле боя их не больше 2."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "Дронов-строителей можно быстро и бесплатно производить, пока на поле боя их не больше 4."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "Дронов-строителей можно быстро и бесплатно производить, пока на поле боя их не больше 8."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "Снижает стоимость производства строений:\n• <indent=3%>Маяк дронов</indent>\n• <indent=3%>Дрон-турель</indent>\n• <indent=3%>Генератор щита</indent>\n• <indent=3%>Большой генератор щита</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "Увеличивает весь урон, наносимый боевыми единицами из центров формирования крутов."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "Увеличивает весь урон, наносимый боевыми единицами из казарм касты Огня и маяков техники."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для веспидов-жалокрылов."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "Открывает снаряжение </b>«Аугментация войск I»</b> для боескафандров «Кризис»."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для боескафандров «Кризис»."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для плотоядных крутов."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для плотоядных крутов."
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "Увеличивает максимальное здоровье «Пираний»."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для боевых единиц:\n• <indent=3%>Следопыты</indent>\n• <indent=3%>Ударные группы воинов огня</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для боевых единиц:\n• <indent=3%>Следопыты</indent>\n• <indent=3%>Ударные группы воинов огня</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "Увеличивает максимальное здоровье и открывает снаряжение <b>«Аугментация войск I»</b> для веспидов-жалокрылов."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "Открывает снаряжение <b>«Аугментация войск I»</b> для боевых единиц:\n• <indent=3%>Наездники на крутоксах</indent>\n• <indent=3%>Боескафандры «Бродсайд»</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "Открывает снаряжение <b>«Аугментация войск II»</b> для боевых единиц:\n• <indent=3%>Наездники на крутоксах</indent>\n• <indent=3%>Боескафандры «Бродсайд»</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "Увеличивает скорость восстановления здоровья всех строений.\n\nНе распространяется на:\n• <indent=3%>Пост прослушивания</indent>\n• <indent=3%>Плазменный генератор</indent>\n• <indent=3%>Генератор щита</indent>\n• <indent=3%>Большой генератор щита</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "Увеличивает урон, наносимый боевыми единицами:\n• <indent=3%>«Небесные скаты»</indent>\n• <indent=3%>«Рыбы-молоты»</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "Дроны-строители производятся с 3 уровнем ветеранства.\n\nВсе остальные боевые единицы из центров формирования крутов начинают с 1 уровнем ветеранства."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "Дронов-строителей можно прикреплять к боескафандрам «Кризис», чтобы повысить их эффективность."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "Переключает боевой протокол прикрепленных боескафандров «Кризис»."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "Эта боевая единица мобильна, и способность <b>«Захват цели»</b> на нее не действует."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "Захват цели"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "Увеличивает максимальное количество зарядов способности <b>«Управление и контроль»</b>."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "Управление и контроль"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "Отправляет дрон-целеуказатель в указанное место или к врагу, рассеивая туман войны и раскрывая невидимые боевые единицы в этой области."
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "Строения и боевые единицы в сети дронов получают различные преимущества.\n\nВозводите строения внутри сети, чтобы усилить получаемые преимущества."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "Сеть дронов"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "Это строение не подключено к сети дронов и не получает ее преимуществ."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "Чем выше сила сети дронов, тем больше преимуществ получают строения и боевые единицы внутри нее.\n\nВозводите строения в области действия сети, чтобы увеличить ее силу."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает боевые единицы:\n• <indent=3%>«Пиранья»</indent>\n• <indent=3%>Боескафандры «Кризис»</indent>\n\nОткрывает строение:\n• <indent=3%>Штаб кадра</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает боевые единицы:\n• <indent=3%>«Рыба-молот»</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "Дает дополнительные преимущества строениям в сети дронов."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "Дает дополнительные преимущества строениям в сети дронов.\n\nОткрывает строение:\n• <indent=3%>Большой генератор щита</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "Сила сети дронов"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "Разворачивает «Риптайд» в указанном месте, нанося урон по области перед приземлением."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "Разворачивает в указанном месте дрон-турель и наездников на крутоксах."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>Возводит строения.</indent>\n• <indent=3%>Может проводить ремонт.</indent>\n• <indent=3%>Может быть прикреплен к боескафандрам «Кризис».</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "Дрон-строитель"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "«Небесный скат»"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "«Небесный скат»"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "«Небесный скат»"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "Веспиды-жалокрылы"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "«Пиранья»"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "«Пиранья»"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "Боескафандры «Кризис»"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "Боескафандры «Кризис»"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "Наездники на крутоксах"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "Боескафандры «Бродсайд»"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "«Риптайд»"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "Плотоядные круты"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>Командир первой линии.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>\n• <indent=3%>Имеет свиту воинов огня.</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "Командир тау"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "Следопыты"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "Ударные группы воинов огня"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "«Рыба-молот»"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "«Рыба-молот»"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "Эфирный"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "Эфирный"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "Эфирный"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "Эфирный"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "Надзиратель касты Земли"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "Переключает боевой протокол прикрепленных боескафандров «Кризис»."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "Рельсовая пушка"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>Устанавливает на строение оружие.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>Улучшает оружие строения.</indent>\n• <indent=3%>Увеличивает производство снабжения.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>Улучшает энергетический узел.</indent>\n• <indent=3%>Увеличивает производство энергии.</indent>\n• <indent=3%>Усиливает сеть дронов.</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "Увеличивает максимальное количество зарядов способности <b>«Управление и контроль»</b>."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "Управление и контроль"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "Плазменная винтовка"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Увеличенный урон по сравнению с <b>плазменной винтовкой</b>.</indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "Отправляет дрон-целеуказатель в указанное место или к врагу, рассеивая туман войны и раскрывая скрытых врагов."
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "Спаренные ионные когнис-пушки"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "Добавляет по дрону-строителю к каждой боевой единице этого типа, увеличивая максимальное здоровье."
+  ]
+ }
+}

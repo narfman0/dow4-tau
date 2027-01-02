@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "타우 제국",
+  "Tau Commander": "타우 커맨더",
+  "Battlesuit commander of the cadre.": "카드레를 이끄는 배틀슈트 지휘관.",
+  "Ethereal": "에테리얼",
+  "Caste leader who steadies the line.": "전열을 굳건히 하는 카스트 지도자.",
+  "Unity": "단합",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "카드레의 네트워크. 그 안의 모든 드론 비컨과 건물이 대의에 힘을 보탠다.",
+  "Devilfish": "데블피쉬",
+  "Transport": "수송 차량",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>두 개 분대 수송</indent>\n• <indent=3%>높은 기동성</indent>\n• <indent=3%>가벼운 무장</indent>",
+  "Burst Cannons": "버스트 캐논",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>장갑을 상대로 비효율적임</indent>",
+  "Photon Grenades": "광자 수류탄",
+  "Enemies in range move slower and deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적의 이동 속도와 주는 피해량이 감소합니다.",
+  "Markerlights": "마커라이트",
+  "Mark enemies in range, increasing all damage they take for a duration.": "범위 내에 있는 적을 표시하여 일정 시간 동안 받는 모든 피해량을 증가시킵니다.",
+  "Diving Strike": "급강하 타격",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "장애물을 무시하고 대상 지점으로 급강하하여 착지할 때 피해를 줍니다.",
+  "Jet Pack Jump": "제트 팩 점프",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "장애물을 무시하고 대상 지점으로 점프하여 착지할 때 피해를 줍니다.\n\n합류한 빌더 드론은 남습니다.",
+  "Trample": "짓밟기",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Braced Fire": "거치 사격",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "일정 시간 동안 공격 속도와 장갑 관통이 증가하지만 이동 속도가 감소합니다.",
+  "Hit and Run": "치고 빠지기",
+  "Moves faster and takes less damage for a duration.": "일정 시간 동안 이동 속도가 증가하고 받는 피해량이 감소합니다.",
+  "Missile Salvo": "미사일 일제사격",
+  "Increases attack speed for a duration.": "일정 시간 동안 공격 속도가 증가합니다.",
+  "Storm of Fire": "불의 폭풍",
+  "Units in range deal more damage for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Calm of Tides": "물결의 고요",
+  "Units in range take less damage for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 받는 피해량이 감소합니다.",
+  "Kroot Fieldcraft": "크루트 야전술",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "이 유닛은 공격하거나, 점령하거나, 적의 탐지 범위 안으로 이동하기 전까지 적에게 보이지 않습니다.\n\n발각되었을 때 받는 원거리 피해량이 감소합니다.",
+  "Shield Generator": "실드 생성기",
+  "Reduces all damage taken by this unit.": "이 유닛이 받는 모든 피해량이 감소합니다.",
+  "Target Lock": "목표 고정",
+  "Increases all damage dealt by this unit.": "이 유닛이 주는 모든 피해량이 증가합니다.",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "합류한 크라이시스 배틀슈트를 <b>실드 생성기</b>와 <b>목표 고정</b> 사이에서 전환합니다.",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "능력 부여:\n• <indent=3%><b>지원 시스템 전환</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "적 대상에게 시커 미사일을 발사하여 막대한 피해를 줍니다.",
+  "Increases the range of Drone Sensors.": "드론 센서의 범위가 증가합니다.",
+  "Drone Beacon Production Costs": "드론 비컨 생산 비용",
+  "Drone Sensor Range": "드론 센서 범위",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>영적 지도자</indent>\n• <indent=3%>추가 무장을 장착할 수 있음</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>영적 지도자</indent>\n• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>전장의 안개를 밝힐 수 있음</indent>",
+  "Command and Control": "지휘 통제",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "베스피드 스팅윙의 <b>완편 스팅윙 무리</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "크라이시스 배틀슈트의 <b>확장 크라이시스 팀</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "크라이시스 배틀슈트의 <b>완편 크라이시스 팀</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "크루트 카니보어의 <b>더 큰 크루트 혈족</b> 워기어를 잠금 해제합니다.",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "크루트 카니보어의 <b>거대한 크루트 혈족</b> 워기어를 잠금 해제합니다.",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "베스피드 스팅윙의 최대 체력이 증가하고 <b>더 큰 스팅윙 무리</b> 워기어를 잠금 해제합니다.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>패스파인더의 <b>확장 패스파인더 팀</b></indent>\n• <indent=3%>파이어 워리어 스트라이크 팀의 <b>확장 스트라이크 팀</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>패스파인더의 <b>완편 패스파인더 팀</b></indent>\n• <indent=3%>파이어 워리어 스트라이크 팀의 <b>완편 스트라이크 팀</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>크루톡스 라이더의 <b>더 큰 크루톡스 무리</b></indent>\n• <indent=3%>브로드사이드 배틀슈트의 <b>확장 브로드사이드 팀</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "다음 워기어를 잠금 해제합니다.\n• <indent=3%>크루톡스 라이더의 <b>완편 크루톡스 무리</b></indent>\n• <indent=3%>브로드사이드 배틀슈트의 <b>완편 브로드사이드 팀</b></indent>",
+  "Utility Structure": "보조 건물",
+  "Commander": "지휘관",
+  "Anti-Infantry Skimmer": "대보병 스키머",
+  "Anti-Armour Skimmer": "대장갑 스키머",
+  "All-Purpose Skimmer": "만능형 스키머",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n연구 잠금 해제:\n• <indent=3%>신속 점령 프로토콜</indent>\n• <indent=3%>빌더 드론 파견대 I</indent>\n• <indent=3%>확장 스트라이크 팀</indent>\n• <indent=3%>확장 중화기 팀</indent>\n• <indent=3%>베테랑 보조군</indent>\n• <indent=3%>조립식 방어 시설</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>베스피드 스팅윙</indent>\n\n연구 잠금 해제:\n• <indent=3%>효율적인 병참</indent>\n• <indent=3%>빌더 드론 파견대 II</indent>\n• <indent=3%>진지 요새화</indent>\n• <indent=3%>스팅윙 갑각</indent>\n• <indent=3%>완편 스트라이크 팀</indent>\n• <indent=3%>완편 중화기 팀</indent>\n• <indent=3%>완편 스팅윙 무리</indent>\n• <indent=3%>더 큰 크루트 혈족</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n구조물 잠금 해제:\n• <indent=3%>차량 비컨</indent>\n\n연구 잠금 해제:\n• <indent=3%>빌더 드론 파견대 III</indent>\n• <indent=3%>거대한 크루트 혈족</indent>\n• <indent=3%>완편 크라이시스 팀</indent>\n• <indent=3%>피라냐 개장</indent>\n• <indent=3%>확장 크라이시스 팀</indent>\n• <indent=3%>구조물 수리 드론</indent>",
+  "Nova Charge": "노바 충전",
+  "Seeker Missile Strike": "시커 미사일 타격",
+  "Gun Drone": "건 드론",
+  "Command and Control: Extra Charges": "지휘 통제: 추가 충전",
+  "Fusion Blaster": "퓨전 블래스터",
+  "Equalizers": "이퀄라이저",
+  "Missile Drone": "미사일 드론",
+  "Smart Missiles and Missile Pods": "스마트 미사일/미사일 포드",
+  "Missile Pods and Smart Missiles": "미사일 포드/스마트 미사일",
+  "Seeker Missile": "시커 미사일",
+  "Full Stingwing Strains": "완편 스팅윙 무리",
+  "Hunter's Reflexes": "사냥꾼의 반사신경",
+  "Expanded Crisis Team (Fusion Blasters)": "확장 크라이시스 팀(퓨전 블래스터)",
+  "Onager Gauntlet": "오나거 건틀릿",
+  "Expanded Strike Teams": "확장 스트라이크 팀",
+  "Full Strike Teams": "완편 스트라이크 팀",
+  "Expanded Heavy Teams": "확장 중화기 팀",
+  "Full Heavy Teams": "완편 중화기 팀",
+  "Bodyguard": "경호대",
+  "Burst Cannon": "버스트 캐논",
+  "Fusion Cutter": "퓨전 커터",
+  "Stingwing Carapace": "스팅윙 갑각",
+  "Shared Sight": "시야 공유",
+  "Plasma Rifle": "플라스마 라이플",
+  "Drone Network Booster": "드론 네트워크 증폭기",
+  "Prefabricated Defences": "조립식 방어 시설",
+  "Barracks Mobilisation": "병영 동원령",
+  "Markerlit Targets": "마커라이트 표적",
+  "Battle Records": "전투 기록",
+  "Marker Drone": "마커 드론",
+  "Switch Support System": "지원 시스템 전환",
+  "Honour Blade": "명예의 검",
+  "Pulse Pistol": "펄스 피스톨",
+  "Burst Cannon Drone Turret": "버스트 캐논 드론 터렛",
+  "Expanded Crisis Teams": "확장 크라이시스 팀",
+  "Full Crisis Teams": "완편 크라이시스 팀",
+  "Larger Kroot Kindreds": "더 큰 크루트 혈족",
+  "Great Kroot Kindreds": "거대한 크루트 혈족",
+  "Piranha Refit": "피라냐 개장",
+  "Penetrator Rounds": "관통탄",
+  "Added Bodyguards": "경호대 추가",
+  "Missile Drone Turret": "미사일 드론 터렛",
+  "Piranha and Crisis Suit Deployment": "피라냐 및 크라이시스 슈트 배치",
+  "Fire Caste Conditioning": "파이어 카스트 훈련",
+  "Heavy Team Mobilisation": "중화기 팀 동원령",
+  "Structure Repair Drones": "구조물 수리 드론",
+  "Plasma Drone Turret": "플라스마 드론 터렛",
+  "Improved Repair Drones": "수리 드론 개선",
+  "Krootox and Broadside Refit": "크루톡스 및 브로드사이드 개장",
+  "Attach Builder Drone": "빌더 드론 합류",
+  "Shield Dome": "실드 돔",
+  "Flamer Drone": "플레이머 드론",
+  "Drone Turret Drop": "드론 터렛 투하",
+  "Full Stingwing Strain": "완편 스팅윙 무리",
+  "EMP Grenade": "EMP 수류탄",
+  "Kroot Hunting Rites": "크루트 사냥 의식",
+  "Flamer Drone Turret": "플레이머 드론 터렛",
+  "Smart Missile System": "스마트 미사일 시스템",
+  "Seeker Missile Rack": "시커 미사일 거치대",
+  "Larger Stingwing Strain": "더 큰 스팅윙 무리",
+  "Heavy Kroot Gun": "헤비 크루트 건",
+  "Smart Missiles": "스마트 미사일",
+  "Drone Network Uplink": "드론 네트워크 업링크",
+  "Railgun": "레일건",
+  "Sense of Stone": "돌의 감각",
+  "Vehicle Beacon Uplink": "차량 비컨 업링크",
+  "Bonding Ritual": "결속 의식",
+  "Sky Ray Reinforcements": "스카이 레이 증원",
+  "Full Broadside Team": "완편 브로드사이드 팀",
+  "Listening Post Reinforcement": "청음 초소 보강",
+  "Full Strike Team": "완편 스트라이크 팀",
+  "Pulse Carbines": "펄스 카빈",
+  "Ion Cannon": "이온 캐논",
+  "Repair Drone": "수리 드론",
+  "Blade Mastery": "검술 통달",
+  "Piranha Burst Cannon": "피라냐 버스트 캐논",
+  "Crisis Suit Fusion Blasters": "크라이시스 슈트 퓨전 블래스터",
+  "Full Krootox Herd": "완편 크루톡스 무리",
+  "Expanded Broadside Team": "확장 브로드사이드 팀",
+  "Listening Post Mk II": "청음 초소 개량형 II",
+  "Listening Post Mk III": "청음 초소 개량형 III",
+  "Expanded Strike Team": "확장 스트라이크 팀",
+  "Vehicle Repair Drones": "차량 수리 드론",
+  "Piranha Fusion Blaster": "피라냐 퓨전 블래스터",
+  "Larger Krootox Herd": "더 큰 크루톡스 무리",
+  "Full Pathfinder Team": "완편 패스파인더 팀",
+  "Expanded Cadre": "카드레 확장",
+  "Veteran Auxiliaries": "베테랑 보조군",
+  "Velocity Tracker Missiles": "벨로시티 트래커 미사일",
+  "Full Crisis Team": "완편 크라이시스 팀",
+  "High-Yield Missile Pods": "고위력 미사일 포드",
+  "Great Kroot Kindred": "거대한 크루트 혈족",
+  "Expanded Pathfinder Team": "확장 패스파인더 팀",
+  "Repair Drones": "수리 드론",
+  "Orbital Ion Strike": "궤도 이온 타격",
+  "Expanded Crisis Team": "확장 크라이시스 팀",
+  "Larger Kroot Kindred": "더 큰 크루트 혈족",
+  "Kauyon": "카우욘",
+  "Riptide Deployment": "립타이드 배치",
+  "Crisis Suit Flamers": "크라이시스 슈트 플레이머",
+  "Rail Rifles": "레일 라이플",
+  "Fire Caste Marksmanship": "파이어 카스트 사격술",
+  "Markerlight Accuracy": "마커라이트 명중률",
+  "Earth Caste Efficiency": "어스 카스트 효율성",
+  "Fire Caste Combat Armour": "파이어 카스트 전투 갑옷",
+  "Vehicle Armour Plating": "차량 장갑판",
+  "Shield Recharge": "실드 충전",
+  "Riptide": "립타이드",
+  "Armour-Piercing Pulse Rounds": "철갑 펄스탄",
+  "Builder Drone Detachment I": "빌더 드론 파견대 I",
+  "Builder Drone Detachment II": "빌더 드론 파견대 II",
+  "Builder Drone Detachment III": "빌더 드론 파견대 III",
+  "Drone Network Bonus": "드론 네트워크 보너스",
+  "Field Repair": "야전 수리",
+  "Plasma Generator I": "플라스마 발전기 I",
+  "Plasma Generator II": "플라스마 발전기 II",
+  "Plasma Generator III": "플라스마 발전기 III",
+  "Fortified Positions": "진지 요새화",
+  "Rapid Mobilisation": "신속한 동원령",
+  "Drone Beacon Plating": "드론 비컨 장갑판",
+  "Efficient Logistics": "효율적인 병참",
+  "Vespid Stingwings": "베스피드 스팅윙",
+  "Earth Caste Overseer": "어스 카스트 감독관",
+  "Plasma Generator": "플라스마 발전기",
+  "Headquarters Sensor Array": "본부 센서 배열",
+  "Song of the Fire Caste": "파이어 카스트의 노래",
+  "Listening Post": "청음 초소",
+  "Stealth Field": "은폐장",
+  "Listening Posts": "청음 초소",
+  "Fire Warrior Strike Team": "파이어 워리어 스트라이크 팀",
+  "Broadside Battlesuits": "브로드사이드 배틀슈트",
+  "Piranha": "피라냐",
+  "Sky Ray": "스카이 레이",
+  "Orca Transport": "오르카 수송기",
+  "Rapid Capture Protocols": "신속 점령 프로토콜",
+  "Krootox Riders": "크루톡스 라이더",
+  "Fire Caste Barracks": "파이어 카스트 병영",
+  "Kroot Shaping Centre": "크루트 셰이핑 센터",
+  "Vehicle Beacon": "차량 비컨",
+  "Mont'ka Shrine": "몬트카 성소",
+  "Large Shield Generator": "대형 실드 생성기",
+  "Drone Turret": "드론 터렛",
+  "Close Combat Training": "근접 전투 훈련",
+  "Drone Beacon Range": "드론 비컨 범위",
+  "Vehicle Weapon Calibration": "차량 무기 조정",
+  "Pathfinders": "패스파인더",
+  "Builder Drone": "빌더 드론",
+  "Headquarters Shield Generator": "본부 실드 생성기",
+  "Drone Beacon Boost": "드론 비컨 증폭",
+  "Kroot Carnivores": "크루트 카니보어",
+  "Crisis Battlesuits": "크라이시스 배틀슈트",
+  "Hammerhead": "해머헤드",
+  "Power Node": "전력 노드",
+  "Drone Beacon": "드론 비컨",
+  "Cadre Headquarters": "카드레 본부",
+  "T'au": "타우",
+  "Bork'an": "보르칸",
+  "Dal'yth": "달리스",
+  "D'yanoi": "드야노이",
+  "Fal'shia": "팔시아",
+  "Sa'cea": "사세아",
+  "Tau'n": "타운",
+  "Vior'la": "비오르라",
+  "Fire Warrior": "파이어 워리어",
+  "Fire Warrior Carbine": "파이어 워리어 카빈",
+  "Shasui": "샤스우이",
+  "Pathfinder": "패스파인더",
+  "Pathfinder Rail": "패스파인더 레일",
+  "Kroot": "크루트",
+  "Kroot Shaper": "크루트 셰이퍼",
+  "Vespid": "베스피드",
+  "Builder": "빌더",
+  "Crisis Suit": "크라이시스 슈트",
+  "Crisis Suit Flamer": "크라이시스 슈트 플레이머",
+  "Krootox": "크루톡스",
+  "Broadside": "브로드사이드",
+  "Piranha Fusion": "피라냐 퓨전",
+  "Hammerhead Ion": "해머헤드 이온",
+  "Overseer": "감독관",
+  "Headquarters": "본부",
+  "Barracks": "병영",
+  "Kroot Nest": "크루트 둥지",
+  "Vehicle": "차량",
+  "Battlesuit": "배틀슈트",
+  "Beacon": "비컨",
+  "Shield": "실드",
+  "Shield Large": "실드 대형",
+  "Delivery": "수송기",
+  "Listening Post 2": "청음 초소 2",
+  "Listening Post 3": "청음 초소 3",
+  "Generator": "발전기",
+  "Turret": "터렛",
+  "Turret Missile": "터렛 미사일",
+  "Turret Plasma": "터렛 플라스마"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "합류한 유닛 필요: 크라이시스 배틀슈트"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>기본 보병을 생산함</indent>\n• <indent=3%>지휘관을 생산함</indent>\n• <indent=3%>드론 네트워크를 생성함</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "카드레 본부"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "크루톡스 라이더"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>트윈 이온 캐논으로 무장함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>레일건으로 무장함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>추가 전력을 제공함</indent>\n• <indent=3%>내구도 낮음</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>파이어 카스트 유닛을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "파이어 카스트 병영"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>보조군 유닛을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "크루트 셰이핑 센터"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>차량을 생산함</indent>\n• <indent=3%>연구를 제공함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "차량 비컨"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>립타이드를 배치함</indent>\n• <indent=3%>시야가 밝혀진 장소라면 어디든 배치 가능</indent>\n• <indent=3%>배치 전에 광역 피해를 줌</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "몬트카 성소"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>드론 네트워크를 확장함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>\n• <indent=3%>내구도 낮음</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "드론 비컨"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "드론 비컨"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>모든 원거리 공격을 무시함</indent>\n• <indent=3%>원거리 피해를 받으면 보호막 강도가 감소함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "대형 실드 생성기"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>주둔 병력이 받는 원거리 피해 감소</indent>\n• <indent=3%>주둔 병력이 받는 근접 피해를 흡수함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "실드 생성기"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>경장갑을 상대로 매우 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>경장갑을 상대로 매우 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>경장갑을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>경장갑을 상대로 좋음</indent>\n• <indent=3%>발사 속도 빠름</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>차량을 상대로 매우 좋음</indent>\n• <indent=3%>발사 속도 느림</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>명중률 높음</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>명중률 높음</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "드론 터렛"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "드론 네트워크 강도"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "파이어 카스트 병영 건설"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "건설 시 파이어 카스트 유닛을 생산할 수 있습니다"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "크루트 셰이핑 센터 건설"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "건설 시 보조군 유닛을 생산할 수 있습니다"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "차량 비컨 건설"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "몬트카 성소 사용 가능"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "배치하여 립타이드를 생산할 수 있습니다"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "드론 네트워크 형성"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "카드레 본부 근처에 구조물을 건설하십시오"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "연구 가능: 카드레 본부"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "연구 가능: 파이어 카스트 병영"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "연구 가능: 크루트 셰이핑 센터"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "연구 가능: 차량 비컨"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "전장에 있는 빌더 드론이 2기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "전장에 있는 빌더 드론이 4기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "전장에 있는 빌더 드론이 8기 이하면 무료로 빠르게 생산할 수 있습니다."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "다음 구조물의 생산 비용이 감소합니다.\n• <indent=3%>드론 비컨</indent>\n• <indent=3%>드론 터렛</indent>\n• <indent=3%>실드 생성기</indent>\n• <indent=3%>대형 실드 생성기</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "크루트 셰이핑 센터에서 생산되는 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "파이어 카스트 병영과 차량 비컨에서 생산되는 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "베스피드 스팅윙의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "크라이시스 배틀슈트의 </b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "크라이시스 배틀슈트의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "크루트 카니보어의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "크루트 카니보어의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "피라냐의 최대 체력이 증가합니다."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "다음 유닛의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다.\n• <indent=3%>패스파인더</indent>\n• <indent=3%>파이어 워리어 스트라이크 팀</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "다음 유닛의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다.\n• <indent=3%>패스파인더</indent>\n• <indent=3%>파이어 워리어 스트라이크 팀</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "베스피드 스팅윙의 최대 체력이 증가하고 <b>전력 증강 I</b> 워기어를 잠금 해제합니다."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "다음 유닛의 <b>전력 증강 I</b> 워기어를 잠금 해제합니다.\n• <indent=3%>크루톡스 라이더</indent>\n• <indent=3%>브로드사이드 배틀슈트</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "다음 유닛의 <b>전력 증강 II</b> 워기어를 잠금 해제합니다.\n• <indent=3%>크루톡스 라이더</indent>\n• <indent=3%>브로드사이드 배틀슈트</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "모든 구조물의 체력 회복 속도가 증가합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>청음 초소</indent>\n• <indent=3%>플라스마 발전기</indent>\n• <indent=3%>실드 생성기</indent>\n• <indent=3%>대형 실드 생성기</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "다음 유닛이 주는 피해량이 증가합니다.\n• <indent=3%>스카이 레이</indent>\n• <indent=3%>해머헤드</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "빌더 드론이 생산될 때 숙련도 레벨 3으로 시작합니다.\n\n크루트 셰이핑 센터에서 생산되는 다른 모든 유닛은 숙련도 레벨 1로 시작합니다."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "빌더 드론이 크라이시스 배틀슈트에 합류하여 성능을 강화할 수 있습니다."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "합류한 크라이시스 배틀슈트의 전투 프로토콜을 전환합니다."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "이 유닛은 이동할 수 있으며 <b>목표 고정</b>의 혜택을 받지 않습니다."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "목표 고정"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "<b>지휘 통제</b> 능력의 최대 충전 횟수가 증가합니다."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "지휘 통제"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "대상 지점이나 적에게 마커 드론을 보내 전장의 안개를 밝히고 해당 지역의 보이지 않는 유닛을 드러냅니다."
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "드론 네트워크 안에 있는 구조물과 유닛은 다양한 혜택을 받습니다.\n\n네트워크 안에 구조물을 건설하여 혜택을 강화하십시오."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "드론 네트워크"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "이 구조물은 드론 네트워크에 연결되어 있지 않아 혜택을 받지 못합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "드론 네트워크 강도가 높을수록 안에 있는 구조물과 유닛이 받는 혜택이 커집니다.\n\n네트워크 범위 안에 구조물을 건설하여 네트워크 강도를 높이십시오."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>피라냐</indent>\n• <indent=3%>크라이시스 배틀슈트</indent>\n\n구조물 잠금 해제:\n• <indent=3%>카드레 본부</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n유닛 잠금 해제:\n• <indent=3%>해머헤드</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "드론 네트워크 안에 있는 구조물에 더 큰 혜택을 제공합니다.\n\n구조물 잠금 해제:\n• <indent=3%>대형 실드 생성기</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "드론 네트워크 강도"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "대상 지점에 립타이드를 배치하며, 착륙하기 전에 광역 피해를 줍니다."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "대상 지점에 드론 터렛과 크루톡스 라이더 유닛을 배치합니다."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>구조물을 건설함</indent>\n• <indent=3%>수리 능력 사용 가능</indent>\n• <indent=3%>크라이시스 배틀슈트에 합류 가능</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "빌더 드론"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "스카이 레이"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "스카이 레이"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "스카이 레이"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "베스피드 스팅윙"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "피라냐"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "피라냐"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "크라이시스 배틀슈트"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "크라이시스 배틀슈트"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "크루톡스 라이더"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "브로드사이드 배틀슈트"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "립타이드"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "크루트 카니보어"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>전방 지휘관</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>\n• <indent=3%>파이어 워리어의 호위를 받음</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "타우 커맨더"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "패스파인더"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "파이어 워리어 스트라이크 팀"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "해머헤드"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "해머헤드"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "에테리얼"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "에테리얼"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "에테리얼"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "에테리얼"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "어스 카스트 감독관"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "합류한 크라이시스 배틀슈트의 전투 프로토콜을 전환합니다."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "레일건"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>해당 구조물에 무장을 추가함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>해당 구조물의 무장을 업그레이드함</indent>\n• <indent=3%>징발 자원 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>전력 노드를 업그레이드함</indent>\n• <indent=3%>전력 획득량이 증가함</indent>\n• <indent=3%>드론 네트워크를 강화함</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "<b>지휘 통제</b> 능력의 최대 충전 횟수가 증가합니다."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "지휘 통제"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "플라스마 라이플"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%><b>플라스마 라이플</b>에 비해 피해량이 높음</indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "대상 지점이나 적에게 마커 드론을 배치하여 전장의 안개를 밝히고 은폐 중인 적을 드러냅니다."
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "코그니스 트윈 이온 캐논"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "이 종류의 유닛마다 빌더 드론을 추가하여 최대 체력이 증가합니다."
+  ]
+ }
+}

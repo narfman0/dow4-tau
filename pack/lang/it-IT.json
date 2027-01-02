@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into it-IT, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "Impero Tau",
+  "Tau Commander": "Comandante Tau",
+  "Battlesuit commander of the cadre.": "Comandante del contingente in tuta da combattimento.",
+  "Ethereal": "Etereo",
+  "Caste leader who steadies the line.": "Guida della casta che tiene salde le linee.",
+  "Unity": "Unione",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "La rete del contingente: ogni Faro droni e ogni struttura al suo interno contribuiscono al Bene Superiore.",
+  "Devilfish": "Devilfish",
+  "Transport": "Trasporto",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>Trasporta due squadre</indent>\n• <indent=3%>Mobilità elevata</indent>\n• <indent=3%>Armamento leggero</indent>",
+  "Burst Cannons": "Cannoni a raffica",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Inefficace contro le armature</indent>",
+  "Photon Grenades": "Granate fotoniche",
+  "Enemies in range move slower and deal less damage for a duration.": "I nemici nel raggio d'azione si muovono più lentamente e infliggono meno danni per breve tempo.",
+  "Markerlights": "Marcatori luminosi",
+  "Mark enemies in range, increasing all damage they take for a duration.": "Marca i nemici nel raggio d'azione, aumentando per breve tempo tutti i danni che subiscono.",
+  "Diving Strike": "Attacco in picchiata",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "Piomba sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'atterraggio.",
+  "Jet Pack Jump": "Salto con jet pack",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "Salta sulla posizione bersaglio, ignorando gli ostacoli e infliggendo danni all'atterraggio.\n\nUn Drone Costruttore assegnato viene lasciato indietro.",
+  "Trample": "Calpesta",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Carica verso la posizione bersaglio, infliggendo danni ai nemici colpiti e atterrandoli.",
+  "Braced Fire": "Fuoco stabilizzato",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "Aumenta la velocità d'attacco e la Penetrazione armatura per breve tempo, ma riduce la velocità di movimento.",
+  "Hit and Run": "Mordi e fuggi",
+  "Moves faster and takes less damage for a duration.": "Si muove più velocemente e subisce meno danni per breve tempo.",
+  "Missile Salvo": "Raffica di missili",
+  "Increases attack speed for a duration.": "Aumenta la velocità d'attacco per breve tempo.",
+  "Storm of Fire": "Tempesta di fuoco",
+  "Units in range deal more damage for a duration.": "Le unità nel raggio d'azione infliggono più danni per breve tempo.",
+  "Calm of Tides": "Calma delle maree",
+  "Units in range take less damage for a duration.": "Le unità nel raggio d'azione subiscono meno danni per breve tempo.",
+  "Kroot Fieldcraft": "Arte della caccia Kroot",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Questa unità è invisibile ai nemici finché non attacca, cattura o entra nel raggio di rilevamento di un nemico.\n\nSubisce danni a distanza ridotti quando viene rilevata.",
+  "Shield Generator": "Generatore di scudo",
+  "Reduces all damage taken by this unit.": "Riduce tutti i danni subiti da questa unità.",
+  "Target Lock": "Aggancio bersaglio",
+  "Increases all damage dealt by this unit.": "Aumenta tutti i danni inflitti da questa unità.",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "Alterna le Tute da Combattimento Crisis assegnate tra <b>Generatore di scudo</b> e <b>Aggancio bersaglio</b>.",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "Conferisce l'abilità:\n• <indent=3%><b>Cambia sistema di supporto</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "Lancia missili cercatori contro il nemico bersaglio, infliggendo ingenti danni.",
+  "Increases the range of Drone Sensors.": "Aumenta il raggio dei Sensori dei droni.",
+  "Drone Beacon Production Costs": "Costi di produzione Fari droni",
+  "Drone Sensor Range": "Raggio dei Sensori dei droni",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Può avere armamento aggiuntivo</indent>\n• <indent=3%>Può dissipare la Nebbia di guerra</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Leader spirituale</indent>\n• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Può dissipare la Nebbia di guerra</indent>",
+  "Command and Control": "Comando e controllo",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Sblocca l'attrezzatura <b>Ceppo Alipungente completo</b> per i Vespid Alipungenti.",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Sblocca l'attrezzatura <b>Squadra Crisis ampliata</b> per le Tute da Combattimento Crisis.",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "Sblocca l'attrezzatura <b>Squadra Crisis completa</b> per le Tute da Combattimento Crisis.",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "Sblocca l'attrezzatura <b>Stirpe Kroot ampliata</b> per i Kroot Carnivori.",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "Sblocca l'attrezzatura <b>Grande stirpe Kroot</b> per i Kroot Carnivori.",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "Aumenta i PS massimi e sblocca l'attrezzatura <b>Ceppo Alipungente ampliato</b> per i Vespid Alipungenti.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "Sblocca questa attrezzatura:\n• <indent=3%><b>Squadra Esploratori ampliata</b> per gli Esploratori</indent>\n• <indent=3%><b>Squadra d'Attacco ampliata</b> per le Squadre d'Attacco Guerrieri del Fuoco</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "Sblocca questa attrezzatura:\n• <indent=3%><b>Squadra Esploratori completa</b> per gli Esploratori</indent>\n• <indent=3%><b>Squadra d'Attacco completa</b> per le Squadre d'Attacco Guerrieri del Fuoco</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "Sblocca questa attrezzatura:\n• <indent=3%><b>Mandria di Krootox ampliata</b> per i Cavalieri Krootox</indent>\n• <indent=3%><b>Squadra Broadside ampliata</b> per le Tute da Combattimento Broadside</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "Sblocca questa attrezzatura:\n• <indent=3%><b>Mandria di Krootox completa</b> per i Cavalieri Krootox</indent>\n• <indent=3%><b>Squadra Broadside completa</b> per le Tute da Combattimento Broadside</indent>",
+  "Utility Structure": "Struttura semplice",
+  "Commander": "Comandante",
+  "Anti-Infantry Skimmer": "Skimmer anti-fanteria",
+  "Anti-Armour Skimmer": "Skimmer anti-armature",
+  "All-Purpose Skimmer": "Skimmer multiuso",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca ricerche:\n• <indent=3%>Protocolli di cattura rapida</indent>\n• <indent=3%>Distaccamento di Droni Costruttori I</indent>\n• <indent=3%>Squadre d'Attacco ampliate</indent>\n• <indent=3%>Squadre pesanti ampliate</indent>\n• <indent=3%>Ausiliari veterani</indent>\n• <indent=3%>Difese prefabbricate</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca unità:\n• <indent=3%>Vespid Alipungenti</indent>\n\nSblocca ricerche:\n• <indent=3%>Logistica efficiente</indent>\n• <indent=3%>Distaccamento di Droni Costruttori II</indent>\n• <indent=3%>Posizioni fortificate</indent>\n• <indent=3%>Carapace Alipungente</indent>\n• <indent=3%>Squadre d'Attacco complete</indent>\n• <indent=3%>Squadre pesanti complete</indent>\n• <indent=3%>Ceppi Alipungenti completi</indent>\n• <indent=3%>Stirpi Kroot ampliate</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca strutture:\n• <indent=3%>Faro veicoli</indent>\n\nSblocca ricerche:\n• <indent=3%>Distaccamento di Droni Costruttori III</indent>\n• <indent=3%>Grandi stirpi Kroot</indent>\n• <indent=3%>Squadre Crisis complete</indent>\n• <indent=3%>Riequipaggiamento Piranha</indent>\n• <indent=3%>Squadre Crisis ampliate</indent>\n• <indent=3%>Droni riparatori per strutture</indent>",
+  "Nova Charge": "Carica nova",
+  "Seeker Missile Strike": "Attacco con missili cercatori",
+  "Gun Drone": "Drone armato",
+  "Command and Control: Extra Charges": "Comando e controllo: Cariche extra",
+  "Fusion Blaster": "Blaster a fusione",
+  "Equalizers": "Equalizzatori",
+  "Missile Drone": "Drone lanciamissili",
+  "Smart Missiles and Missile Pods": "Missili intelligenti e pod missilistici",
+  "Missile Pods and Smart Missiles": "Pod missilistici e missili intelligenti",
+  "Seeker Missile": "Missile cercatore",
+  "Full Stingwing Strains": "Ceppi Alipungenti completi",
+  "Hunter's Reflexes": "Riflessi del cacciatore",
+  "Expanded Crisis Team (Fusion Blasters)": "Squadra Crisis ampliata (blaster a fusione)",
+  "Onager Gauntlet": "Guanto Onager",
+  "Expanded Strike Teams": "Squadre d'Attacco ampliate",
+  "Full Strike Teams": "Squadre d'Attacco complete",
+  "Expanded Heavy Teams": "Squadre pesanti ampliate",
+  "Full Heavy Teams": "Squadre pesanti complete",
+  "Bodyguard": "Guardia del corpo",
+  "Burst Cannon": "Cannone a raffica",
+  "Fusion Cutter": "Taglierina a fusione",
+  "Stingwing Carapace": "Carapace Alipungente",
+  "Shared Sight": "Vista condivisa",
+  "Plasma Rifle": "Fucile plasma",
+  "Drone Network Booster": "Amplificatore della Rete droni",
+  "Prefabricated Defences": "Difese prefabbricate",
+  "Barracks Mobilisation": "Mobilitazione caserme",
+  "Markerlit Targets": "Bersagli marcati",
+  "Battle Records": "Registri di battaglia",
+  "Marker Drone": "Drone marcatore",
+  "Switch Support System": "Cambia sistema di supporto",
+  "Honour Blade": "Lama d'onore",
+  "Pulse Pistol": "Pistola a impulsi",
+  "Burst Cannon Drone Turret": "Torretta drone con cannone a raffica",
+  "Expanded Crisis Teams": "Squadre Crisis ampliate",
+  "Full Crisis Teams": "Squadre Crisis complete",
+  "Larger Kroot Kindreds": "Stirpi Kroot ampliate",
+  "Great Kroot Kindreds": "Grandi stirpi Kroot",
+  "Piranha Refit": "Riequipaggiamento Piranha",
+  "Penetrator Rounds": "Proiettili perforanti",
+  "Added Bodyguards": "Guardie del corpo aggiuntive",
+  "Missile Drone Turret": "Torretta drone lanciamissili",
+  "Piranha and Crisis Suit Deployment": "Schieramento Piranha e Tute Crisis",
+  "Fire Caste Conditioning": "Condizionamento della Casta del Fuoco",
+  "Heavy Team Mobilisation": "Mobilitazione squadre pesanti",
+  "Structure Repair Drones": "Droni riparatori per strutture",
+  "Plasma Drone Turret": "Torretta drone al plasma",
+  "Improved Repair Drones": "Droni riparatori migliorati",
+  "Krootox and Broadside Refit": "Riequipaggiamento Krootox e Broadside",
+  "Attach Builder Drone": "Assegna Drone Costruttore",
+  "Shield Dome": "Cupola di scudi",
+  "Flamer Drone": "Drone lanciafiamme",
+  "Drone Turret Drop": "Lancio di torretta drone",
+  "Full Stingwing Strain": "Ceppo Alipungente completo",
+  "EMP Grenade": "Granata EMP",
+  "Kroot Hunting Rites": "Riti di caccia Kroot",
+  "Flamer Drone Turret": "Torretta drone lanciafiamme",
+  "Smart Missile System": "Sistema di missili intelligenti",
+  "Seeker Missile Rack": "Rastrelliera di missili cercatori",
+  "Larger Stingwing Strain": "Ceppo Alipungente ampliato",
+  "Heavy Kroot Gun": "Fucile Kroot pesante",
+  "Smart Missiles": "Missili intelligenti",
+  "Drone Network Uplink": "Collegamento alla Rete droni",
+  "Railgun": "Cannone a rotaia",
+  "Sense of Stone": "Senso della pietra",
+  "Vehicle Beacon Uplink": "Collegamento del Faro veicoli",
+  "Bonding Ritual": "Rituale del legame",
+  "Sky Ray Reinforcements": "Rinforzi Sky Ray",
+  "Full Broadside Team": "Squadra Broadside completa",
+  "Listening Post Reinforcement": "Rinforzo del Posto d'ascolto",
+  "Full Strike Team": "Squadra d'Attacco completa",
+  "Pulse Carbines": "Carabine a impulsi",
+  "Ion Cannon": "Cannone ionico",
+  "Repair Drone": "Drone riparatore",
+  "Blade Mastery": "Maestria della lama",
+  "Piranha Burst Cannon": "Cannone a raffica Piranha",
+  "Crisis Suit Fusion Blasters": "Blaster a fusione delle Tute Crisis",
+  "Full Krootox Herd": "Mandria di Krootox completa",
+  "Expanded Broadside Team": "Squadra Broadside ampliata",
+  "Listening Post Mk II": "Posto d'ascolto Mk II",
+  "Listening Post Mk III": "Posto d'ascolto Mk III",
+  "Expanded Strike Team": "Squadra d'Attacco ampliata",
+  "Vehicle Repair Drones": "Droni riparatori per veicoli",
+  "Piranha Fusion Blaster": "Blaster a fusione Piranha",
+  "Larger Krootox Herd": "Mandria di Krootox ampliata",
+  "Full Pathfinder Team": "Squadra Esploratori completa",
+  "Expanded Cadre": "Contingente ampliato",
+  "Veteran Auxiliaries": "Ausiliari veterani",
+  "Velocity Tracker Missiles": "Missili a tracciamento di velocità",
+  "Full Crisis Team": "Squadra Crisis completa",
+  "High-Yield Missile Pods": "Pod missilistici ad alto potenziale",
+  "Great Kroot Kindred": "Grande stirpe Kroot",
+  "Expanded Pathfinder Team": "Squadra Esploratori ampliata",
+  "Repair Drones": "Droni riparatori",
+  "Orbital Ion Strike": "Attacco ionico orbitale",
+  "Expanded Crisis Team": "Squadra Crisis ampliata",
+  "Larger Kroot Kindred": "Stirpe Kroot ampliata",
+  "Kauyon": "Kauyon",
+  "Riptide Deployment": "Schieramento Riptide",
+  "Crisis Suit Flamers": "Lanciafiamme delle Tute Crisis",
+  "Rail Rifles": "Fucili a rotaia",
+  "Fire Caste Marksmanship": "Mira della Casta del Fuoco",
+  "Markerlight Accuracy": "Precisione dei marcatori luminosi",
+  "Earth Caste Efficiency": "Efficienza della Casta della Terra",
+  "Fire Caste Combat Armour": "Armatura da combattimento della Casta del Fuoco",
+  "Vehicle Armour Plating": "Corazzatura dei veicoli",
+  "Shield Recharge": "Ricarica dello scudo",
+  "Riptide": "Riptide",
+  "Armour-Piercing Pulse Rounds": "Proiettili a impulsi perforanti",
+  "Builder Drone Detachment I": "Distaccamento di Droni Costruttori I",
+  "Builder Drone Detachment II": "Distaccamento di Droni Costruttori II",
+  "Builder Drone Detachment III": "Distaccamento di Droni Costruttori III",
+  "Drone Network Bonus": "Bonus della Rete droni",
+  "Field Repair": "Riparazione sul campo",
+  "Plasma Generator I": "Generatore al plasma I",
+  "Plasma Generator II": "Generatore al plasma II",
+  "Plasma Generator III": "Generatore al plasma III",
+  "Fortified Positions": "Posizioni fortificate",
+  "Rapid Mobilisation": "Mobilitazione rapida",
+  "Drone Beacon Plating": "Corazzatura dei Fari droni",
+  "Efficient Logistics": "Logistica efficiente",
+  "Vespid Stingwings": "Vespid Alipungenti",
+  "Earth Caste Overseer": "Supervisore della Casta della Terra",
+  "Plasma Generator": "Generatore al plasma",
+  "Headquarters Sensor Array": "Sistema di sensori del Quartier generale",
+  "Song of the Fire Caste": "Canto della Casta del Fuoco",
+  "Listening Post": "Posto d'ascolto",
+  "Stealth Field": "Campo di occultamento",
+  "Listening Posts": "Posti d'ascolto",
+  "Fire Warrior Strike Team": "Squadra d'Attacco Guerrieri del Fuoco",
+  "Broadside Battlesuits": "Tute da Combattimento Broadside",
+  "Piranha": "Piranha",
+  "Sky Ray": "Sky Ray",
+  "Orca Transport": "Trasporto Orca",
+  "Rapid Capture Protocols": "Protocolli di cattura rapida",
+  "Krootox Riders": "Cavalieri Krootox",
+  "Fire Caste Barracks": "Caserma della Casta del Fuoco",
+  "Kroot Shaping Centre": "Centro di plasmazione Kroot",
+  "Vehicle Beacon": "Faro veicoli",
+  "Mont'ka Shrine": "Santuario Mont'ka",
+  "Large Shield Generator": "Grande generatore di scudo",
+  "Drone Turret": "Torretta drone",
+  "Close Combat Training": "Addestramento al corpo a corpo",
+  "Drone Beacon Range": "Portata dei Fari droni",
+  "Vehicle Weapon Calibration": "Calibrazione delle armi dei veicoli",
+  "Pathfinders": "Esploratori",
+  "Builder Drone": "Drone Costruttore",
+  "Headquarters Shield Generator": "Generatore di scudo del Quartier generale",
+  "Drone Beacon Boost": "Potenziamento dei Fari droni",
+  "Kroot Carnivores": "Kroot Carnivori",
+  "Crisis Battlesuits": "Tute da Combattimento Crisis",
+  "Hammerhead": "Hammerhead",
+  "Power Node": "Nodo energetico",
+  "Drone Beacon": "Faro droni",
+  "Cadre Headquarters": "Quartier generale del contingente",
+  "T'au": "T'au",
+  "Bork'an": "Bork'an",
+  "Dal'yth": "Dal'yth",
+  "D'yanoi": "D'yanoi",
+  "Fal'shia": "Fal'shia",
+  "Sa'cea": "Sa'cea",
+  "Tau'n": "Tau'n",
+  "Vior'la": "Vior'la",
+  "Fire Warrior": "Guerriero del Fuoco",
+  "Fire Warrior Carbine": "Guerriero del Fuoco con carabina",
+  "Shasui": "Shas'ui",
+  "Pathfinder": "Esploratore",
+  "Pathfinder Rail": "Esploratore con fucile a rotaia",
+  "Kroot": "Kroot",
+  "Kroot Shaper": "Plasmatore Kroot",
+  "Vespid": "Vespid",
+  "Builder": "Costruttore",
+  "Crisis Suit": "Tuta Crisis",
+  "Crisis Suit Flamer": "Tuta Crisis con lanciafiamme",
+  "Krootox": "Krootox",
+  "Broadside": "Broadside",
+  "Piranha Fusion": "Piranha con fusione",
+  "Hammerhead Ion": "Hammerhead con cannone ionico",
+  "Overseer": "Supervisore",
+  "Headquarters": "Quartier generale",
+  "Barracks": "Caserma",
+  "Kroot Nest": "Nido Kroot",
+  "Vehicle": "Veicolo",
+  "Battlesuit": "Tuta da combattimento",
+  "Beacon": "Faro",
+  "Shield": "Scudo",
+  "Shield Large": "Scudo grande",
+  "Delivery": "Consegna",
+  "Listening Post 2": "Posto d'ascolto 2",
+  "Listening Post 3": "Posto d'ascolto 3",
+  "Generator": "Generatore",
+  "Turret": "Torretta",
+  "Turret Missile": "Torretta lanciamissili",
+  "Turret Plasma": "Torretta al plasma"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "Richiede unità assegnata: Tute da Combattimento Crisis"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>Produce fanteria di base</indent>\n• <indent=3%>Produce Comandanti</indent>\n• <indent=3%>Crea una Rete droni</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "Quartier generale del contingente"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "Cavalieri Krootox"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Possiede un doppio cannone ionico</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>Fornisce Requisizione</indent>\n• <indent=3%>Possiede un cannone a rotaia</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>Fornisce energia aggiuntiva</indent>\n• <indent=3%>Durevolezza ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>Produce unità della Casta del Fuoco</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "Caserma della Casta del Fuoco"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>Produce unità ausiliarie</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "Centro di plasmazione Kroot"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>Produce veicoli</indent>\n• <indent=3%>Fornisce ricerca</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "Faro veicoli"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>Schiera un Riptide</indent>\n• <indent=3%>Si può schierare ovunque nel campo visivo</indent>\n• <indent=3%>Infligge danni ad area prima dello schieramento</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "Santuario Mont'ka"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>Amplia la Rete droni</indent>\n• <indent=3%>Rafforza la Rete droni</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "Faro droni"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "Faro droni"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>Nega tutti i danni a distanza in arrivo</indent>\n• <indent=3%>Gli attacchi a distanza riducono la forza dello scudo</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "Grande generatore di scudo"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>Riduce i danni a distanza agli occupanti</indent>\n• <indent=3%>Assorbe i danni in mischia agli occupanti</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "Generatore di scudo"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>Eccellente contro le armature leggere</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>Eccellente contro le armature leggere</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Efficace contro le armature leggere</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Efficace contro le armature leggere</indent>\n• <indent=3%>Elevata cadenza di fuoco</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Eccellente contro i veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Eccellente contro i veicoli</indent>\n• <indent=3%>Cadenza di fuoco ridotta</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Precisione elevata</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "Torretta drone"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "Forza della Rete droni"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "Costruisci una Caserma della Casta del Fuoco"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "Costruisci per produrre unità della Casta del Fuoco"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "Costruisci un Centro di plasmazione Kroot"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "Costruisci per produrre unità ausiliarie"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "Costruisci un Faro veicoli"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "Santuario Mont'ka disponibile"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "Schiera per produrre un Riptide"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "Stabilisci la Rete droni"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "Costruisci strutture vicino a un Quartier generale del contingente"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "Ricerca disponibile: Quartier generale del contingente"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "Ricerca disponibile: Caserma della Casta del Fuoco"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "Ricerca disponibile: Centro di plasmazione Kroot"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "Ricerca disponibile: Faro veicoli"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "I Droni Costruttori possono essere prodotti rapidamente e gratis finché in campo ce ne sono 2 o meno."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "I Droni Costruttori possono essere prodotti rapidamente e gratis finché in campo ce ne sono 4 o meno."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "I Droni Costruttori possono essere prodotti rapidamente e gratis finché in campo ce ne sono 8 o meno."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "Riduce il costo di produzione di queste strutture:\n• <indent=3%>Faro droni</indent>\n• <indent=3%>Torretta drone</indent>\n• <indent=3%>Generatore di scudo</indent>\n• <indent=3%>Grande generatore di scudo</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "Aumenta tutti i danni inflitti dalle unità dei Centri di plasmazione Kroot."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "Aumenta tutti i danni inflitti dalle unità delle Caserme della Casta del Fuoco e dei Fari veicoli."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "Sblocca l'attrezzatura <b>Aumento della forza II</b> per i Vespid Alipungenti."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "Sblocca l'attrezzatura </b>Aumento della forza I</b> per le Tute da Combattimento Crisis."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "Sblocca l'attrezzatura <b>Aumento della forza II</b> per le Tute da Combattimento Crisis."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "Sblocca l'attrezzatura <b>Aumento della forza I</b> per i Kroot Carnivori."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "Sblocca l'attrezzatura <b>Aumento della forza II</b> per i Kroot Carnivori."
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "Aumenta i PS massimi dei Piranha."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "Sblocca l'attrezzatura <b>Aumento della forza I</b> per queste unità:\n• <indent=3%>Esploratori</indent>\n• <indent=3%>Squadre d'Attacco Guerrieri del Fuoco</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "Sblocca l'attrezzatura <b>Aumento della forza II</b> per queste unità:\n• <indent=3%>Esploratori</indent>\n• <indent=3%>Squadre d'Attacco Guerrieri del Fuoco</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "Aumenta i PS massimi e sblocca l'attrezzatura <b>Aumento della forza I</b> per i Vespid Alipungenti."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "Sblocca l'attrezzatura <b>Aumento della forza I</b> per queste unità:\n• <indent=3%>Cavalieri Krootox</indent>\n• <indent=3%>Tute da Combattimento Broadside</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "Sblocca l'attrezzatura <b>Aumento della forza II</b> per queste unità:\n• <indent=3%>Cavalieri Krootox</indent>\n• <indent=3%>Tute da Combattimento Broadside</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "Aumenta la velocità di rigenerazione dei PS di tutte le strutture.\n\nNon si applica a:\n• <indent=3%>Posto d'ascolto</indent>\n• <indent=3%>Generatore al plasma</indent>\n• <indent=3%>Generatore di scudo</indent>\n• <indent=3%>Grande generatore di scudo</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "Aumenta i danni inflitti da queste unità:\n• <indent=3%>Sky Ray</indent>\n• <indent=3%>Hammerhead</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "I Droni Costruttori vengono prodotti con livello di maestria 3.\n\nTutte le altre unità prodotte dai Centri di plasmazione Kroot iniziano al livello di maestria 1."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "I Droni Costruttori possono collegarsi alle Tute da Combattimento Crisis per aumentarne l'efficacia."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "Cambia il protocollo di combattimento delle Tute da Combattimento Crisis assegnate."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "Questa unità è mobile e non beneficia di <b>Aggancio bersaglio</b>."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "Aggancio bersaglio"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "Aumenta il numero massimo di cariche dell'abilità <b>Comando e controllo</b>."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "Comando e controllo"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "Invia un drone marcatore verso la posizione o il nemico bersaglio, dissipando la Nebbia di guerra e rivelando le unità invisibili nell'area."
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "Le strutture e le unità all'interno della Rete droni ottengono vari benefici.\n\nCostruisci strutture all'interno della rete per migliorare i benefici forniti."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "Rete droni"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "Questa struttura non è collegata alla Rete droni e non ne ottiene i benefici."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "Maggiore è la forza della Rete droni, maggiori sono i benefici forniti alle strutture e alle unità al suo interno.\n\nCostruisci strutture nel raggio della rete per aumentare la forza della rete."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca unità:\n• <indent=3%>Piranha</indent>\n• <indent=3%>Tute da Combattimento Crisis</indent>\n\nSblocca strutture:\n• <indent=3%>Quartier generale del contingente</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca unità:\n• <indent=3%>Hammerhead</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "Fornisce maggiori benefici alle strutture all'interno della Rete droni.\n\nSblocca strutture:\n• <indent=3%>Grande generatore di scudo</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "Forza della Rete droni"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "Schiera un Riptide nella posizione bersaglio, infliggendo danni ad area prima dell'atterraggio."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "Schiera una Torretta drone e un'unità di Cavalieri Krootox nella posizione bersaglio."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>Costruisce strutture</indent>\n• <indent=3%>Può eseguire riparazioni</indent>\n• <indent=3%>Può collegarsi alle Tute da Combattimento Crisis</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "Drone Costruttore"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "Sky Ray"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "Sky Ray"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "Sky Ray"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "Vespid Alipungenti"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "Piranha"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "Piranha"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "Tute da Combattimento Crisis"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "Tute da Combattimento Crisis"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "Cavalieri Krootox"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "Tute da Combattimento Broadside"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "Riptide"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "Kroot Carnivori"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>Leader in prima linea</indent>\n• <indent=3%>Potenzia le unità alleate</indent>\n• <indent=3%>Accompagnato da Guerrieri del Fuoco</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "Comandante Tau"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "Esploratori"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "Squadre d'Attacco Guerrieri del Fuoco"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "Hammerhead"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "Hammerhead"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "Etereo"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "Etereo"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "Etereo"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "Etereo"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "Supervisore della Casta della Terra"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "Cambia il protocollo di combattimento delle Tute da Combattimento Crisis assegnate."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "Cannone a rotaia"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>Impedisce la cattura da parte del nemico</indent>\n• <indent=3%>Aumenta l'ottenimento di requisizione</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Posto d'ascolto I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>Aggiunge un armamento a questa struttura</indent>\n• <indent=3%>Aumenta l'ottenimento di requisizione</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posto d'ascolto II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>Potenzia l'armamento della struttura</indent>\n• <indent=3%>Aumenta l'ottenimento di requisizione</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posto d'ascolto III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>Potenzia il Nodo energetico</indent>\n• <indent=3%>Aumenta l'ottenimento di energia</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>Potenzia il Nodo energetico</indent>\n• <indent=3%>Aumenta l'ottenimento di energia</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>Potenzia il Nodo energetico</indent>\n• <indent=3%>Aumenta l'ottenimento di energia</indent>\n• <indent=3%>Rafforza la Rete droni</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Generatore al plasma"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "Aumenta il numero massimo di cariche dell'abilità <b>Comando e controllo</b>."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "Comando e controllo"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "Fucile plasma"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Danni aumentati rispetto a <b>Fucile plasma</b></indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "Schiera un drone marcatore verso la posizione o il nemico bersaglio, dissipando la Nebbia di guerra e rivelando i nemici con Furtività."
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "Doppi cannoni ionici cognis"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "Aggiunge un Drone Costruttore per ogni unità di questo tipo, aumentando i PS massimi."
+  ]
+ }
+}

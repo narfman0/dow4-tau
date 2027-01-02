@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "Tau İmparatorluğu",
+  "Tau Commander": "Tau Komutanı",
+  "Battlesuit commander of the cadre.": "Kadronun savaş zırhlı komutanı.",
+  "Ethereal": "Eterik",
+  "Caste leader who steadies the line.": "Hattı sağlam tutan kast lideri.",
+  "Unity": "Birlik",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "Kadronun ağı: İçindeki her Dron Feneri ve bina Yüce İyilik'e katkı sağlar.",
+  "Devilfish": "Şeytanbalığı",
+  "Transport": "Nakliye Aracı",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>İki manga taşır</indent>\n• <indent=3%>Hareket becerisi yüksektir</indent>\n• <indent=3%>Hafif silahlıdır</indent>",
+  "Burst Cannons": "Seri Toplar",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Zırhlara karşı kullanışsızdır</indent>",
+  "Photon Grenades": "Foton El Bombaları",
+  "Enemies in range move slower and deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha yavaş hareket eder ve daha az hasar verir.",
+  "Markerlights": "İşaret Işıkları",
+  "Mark enemies in range, increasing all damage they take for a duration.": "Menzildeki düşmanları işaretler ve aldıkları tüm hasarı bir süreliğine artırır.",
+  "Diving Strike": "Dalış Saldırısı",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "Hedef konuma dalar, engelleri görmezden gelir ve indiğinde hasar verir.",
+  "Jet Pack Jump": "Jet Çantası Sıçrayışı",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "Hedef konuma atlar, engelleri görmezden gelir ve indiğinde hasar verir.\n\nBağlı İnşaatçı Dron geride kalır.",
+  "Trample": "Çiğneme",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Braced Fire": "Destekli Ateş",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "Saldırı hızını ve Zırh Delmeyi bir süreliğine artırır ama hareket hızını azaltır.",
+  "Hit and Run": "Vur Kaç",
+  "Moves faster and takes less damage for a duration.": "Bir süreliğine daha hızlı hareket eder ve daha az hasar alır.",
+  "Missile Salvo": "Füze Salvosu",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Storm of Fire": "Ateş Fırtınası",
+  "Units in range deal more damage for a duration.": "Menzildeki birimler bir süreliğine daha fazla hasar verir.",
+  "Calm of Tides": "Gelgitlerin Dinginliği",
+  "Units in range take less damage for a duration.": "Menzildeki birimler bir süreliğine daha az hasar alır.",
+  "Kroot Fieldcraft": "Kroot Arazi Ustalığı",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "Bu birim saldırana, ele geçirme yapana veya bir düşmanın tespit menziline girene kadar düşmanlara görünmez.\n\nTespit edildiğinde daha az menzilli hasar alır.",
+  "Shield Generator": "Kalkan Jeneratörü",
+  "Reduces all damage taken by this unit.": "Bu birimin aldığı tüm hasarı azaltır.",
+  "Target Lock": "Hedef Kilidi",
+  "Increases all damage dealt by this unit.": "Bu birimin verdiği tüm hasarı artırır.",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "Bağlı Kriz Savaş Zırhlarını <b>Kalkan Jeneratörü</b> ve <b>Hedef Kilidi</b> arasında geçirir.",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "Şu kabiliyeti kazandırır:\n• <indent=3%><b>Destek Sistemini Değiştir</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "Hedef düşmana ağır hasar veren arayıcı füzeler ateşler.",
+  "Increases the range of Drone Sensors.": "Dron Sensörlerinin menzilini artırır.",
+  "Drone Beacon Production Costs": "Dron Feneri Üretim Maliyetleri",
+  "Drone Sensor Range": "Dron Sensörü Menzili",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>İlave silah kuşanabilir</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>Ruhani liderdir</indent>\n• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Savaş Sisi'ni kaldırabilir</indent>",
+  "Command and Control": "Komuta ve Kontrol",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "Vespid İğnekanatlar için <b>Tam İğnekanat Sürüsü</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "Kriz Savaş Zırhları için <b>Genişletilmiş Kriz Timi</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "Kriz Savaş Zırhları için <b>Tam Kriz Timi</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "Kroot Etoburları için <b>Daha Büyük Kroot Soyu</b> Savaş Giysisini açar.",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "Kroot Etoburları için <b>Büyük Kroot Soyu</b> Savaş Giysisini açar.",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "Vespid İğnekanatların maksimum canını artırır ve <b>Daha Büyük İğnekanat Sürüsü</b> Savaş Giysisini açar.",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Yolbulanlar için <b>Genişletilmiş Yolbulan Timi</b></indent>\n• <indent=3%>Ateş Savaşçısı Vurucu Timleri için <b>Genişletilmiş Vurucu Tim</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Yolbulanlar için <b>Tam Yolbulan Timi</b></indent>\n• <indent=3%>Ateş Savaşçısı Vurucu Timleri için <b>Tam Vurucu Tim</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Krootox Binicileri için <b>Daha Büyük Krootox Sürüsü</b></indent>\n• <indent=3%>Borda Savaş Zırhları için <b>Genişletilmiş Borda Timi</b></indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "Şu Savaş Giysisini açar:\n• <indent=3%>Krootox Binicileri için <b>Tam Krootox Sürüsü</b></indent>\n• <indent=3%>Borda Savaş Zırhları için <b>Tam Borda Timi</b></indent>",
+  "Utility Structure": "Hizmet Yapısı",
+  "Commander": "Komutan",
+  "Anti-Infantry Skimmer": "Anti Piyade Süzülücü",
+  "Anti-Armour Skimmer": "Anti Zırh Süzülücü",
+  "All-Purpose Skimmer": "Çok Amaçlı Süzülücü",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu araştırmaları açar:\n• <indent=3%>Hızlı Ele Geçirme Protokolleri</indent>\n• <indent=3%>İnşaatçı Dron Müfrezesi I</indent>\n• <indent=3%>Genişletilmiş Vurucu Timler</indent>\n• <indent=3%>Genişletilmiş Ağır Timler</indent>\n• <indent=3%>Kıdemli Yardımcı Kuvvetler</indent>\n• <indent=3%>Prefabrik Savunmalar</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Vespid İğnekanatlar</indent>\n\nŞu araştırmaları açar:\n• <indent=3%>Verimli Lojistik</indent>\n• <indent=3%>İnşaatçı Dron Müfrezesi II</indent>\n• <indent=3%>Tahkim Edilmiş Konumlar</indent>\n• <indent=3%>İğnekanat Kabuğu</indent>\n• <indent=3%>Tam Vurucu Timler</indent>\n• <indent=3%>Tam Ağır Timler</indent>\n• <indent=3%>Tam İğnekanat Sürüleri</indent>\n• <indent=3%>Daha Büyük Kroot Soyları</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu yapıları açar:\n• <indent=3%>Araç Feneri</indent>\n\nŞu araştırmaları açar:\n• <indent=3%>İnşaatçı Dron Müfrezesi III</indent>\n• <indent=3%>Büyük Kroot Soyları</indent>\n• <indent=3%>Tam Kriz Timleri</indent>\n• <indent=3%>Pirana Yenilemesi</indent>\n• <indent=3%>Genişletilmiş Kriz Timleri</indent>\n• <indent=3%>Yapı Onarım Dronları</indent>",
+  "Nova Charge": "Nova Yüklemesi",
+  "Seeker Missile Strike": "Arayıcı Füze Saldırısı",
+  "Gun Drone": "Silahlı Dron",
+  "Command and Control: Extra Charges": "Komuta ve Kontrol: Ek Kullanımlar",
+  "Fusion Blaster": "Füzyon Patlar Tüfeği",
+  "Equalizers": "Eşitleyiciler",
+  "Missile Drone": "Füze Dronu",
+  "Smart Missiles and Missile Pods": "Akıllı Füzeler ve Füze Kapsülleri",
+  "Missile Pods and Smart Missiles": "Füze Kapsülleri ve Akıllı Füzeler",
+  "Seeker Missile": "Arayıcı Füze",
+  "Full Stingwing Strains": "Tam İğnekanat Sürüleri",
+  "Hunter's Reflexes": "Avcı Refleksleri",
+  "Expanded Crisis Team (Fusion Blasters)": "Genişletilmiş Kriz Timi (Füzyon Patlar Tüfekleri)",
+  "Onager Gauntlet": "Onager Eldiveni",
+  "Expanded Strike Teams": "Genişletilmiş Vurucu Timler",
+  "Full Strike Teams": "Tam Vurucu Timler",
+  "Expanded Heavy Teams": "Genişletilmiş Ağır Timler",
+  "Full Heavy Teams": "Tam Ağır Timler",
+  "Bodyguard": "Koruma",
+  "Burst Cannon": "Seri Top",
+  "Fusion Cutter": "Füzyon Kesici",
+  "Stingwing Carapace": "İğnekanat Kabuğu",
+  "Shared Sight": "Paylaşılan Görüş",
+  "Plasma Rifle": "Plazma Tüfeği",
+  "Drone Network Booster": "Dron Ağı Güçlendirici",
+  "Prefabricated Defences": "Prefabrik Savunmalar",
+  "Barracks Mobilisation": "Kışla Seferberliği",
+  "Markerlit Targets": "İşaretlenmiş Hedefler",
+  "Battle Records": "Savaş Kayıtları",
+  "Marker Drone": "İşaretçi Dron",
+  "Switch Support System": "Destek Sistemini Değiştir",
+  "Honour Blade": "Onur Kılıcı",
+  "Pulse Pistol": "Atım Tabancası",
+  "Burst Cannon Drone Turret": "Seri Toplu Dron Tareti",
+  "Expanded Crisis Teams": "Genişletilmiş Kriz Timleri",
+  "Full Crisis Teams": "Tam Kriz Timleri",
+  "Larger Kroot Kindreds": "Daha Büyük Kroot Soyları",
+  "Great Kroot Kindreds": "Büyük Kroot Soyları",
+  "Piranha Refit": "Pirana Yenilemesi",
+  "Penetrator Rounds": "Delici Mermiler",
+  "Added Bodyguards": "İlave Korumalar",
+  "Missile Drone Turret": "Füzeli Dron Tareti",
+  "Piranha and Crisis Suit Deployment": "Pirana ve Kriz Zırhı Konuşlandırması",
+  "Fire Caste Conditioning": "Ateş Kastı Eğitimi",
+  "Heavy Team Mobilisation": "Ağır Tim Seferberliği",
+  "Structure Repair Drones": "Yapı Onarım Dronları",
+  "Plasma Drone Turret": "Plazmalı Dron Tareti",
+  "Improved Repair Drones": "Geliştirilmiş Onarım Dronları",
+  "Krootox and Broadside Refit": "Krootox ve Borda Yenilemesi",
+  "Attach Builder Drone": "İnşaatçı Dron Bağla",
+  "Shield Dome": "Kalkan Kubbesi",
+  "Flamer Drone": "Alevsaçanlı Dron",
+  "Drone Turret Drop": "Dron Tareti İndirmesi",
+  "Full Stingwing Strain": "Tam İğnekanat Sürüsü",
+  "EMP Grenade": "EMP El Bombası",
+  "Kroot Hunting Rites": "Kroot Av Ritüelleri",
+  "Flamer Drone Turret": "Alevsaçanlı Dron Tareti",
+  "Smart Missile System": "Akıllı Füze Sistemi",
+  "Seeker Missile Rack": "Arayıcı Füze Rafı",
+  "Larger Stingwing Strain": "Daha Büyük İğnekanat Sürüsü",
+  "Heavy Kroot Gun": "Ağır Kroot Silahı",
+  "Smart Missiles": "Akıllı Füzeler",
+  "Drone Network Uplink": "Dron Ağı Bağlantısı",
+  "Railgun": "Ray Topu",
+  "Sense of Stone": "Taş Duyusu",
+  "Vehicle Beacon Uplink": "Araç Feneri Bağlantısı",
+  "Bonding Ritual": "Bağ Ritüeli",
+  "Sky Ray Reinforcements": "Gök Vatozu Takviyeleri",
+  "Full Broadside Team": "Tam Borda Timi",
+  "Listening Post Reinforcement": "Dinleme Karakolu Takviyesi",
+  "Full Strike Team": "Tam Vurucu Tim",
+  "Pulse Carbines": "Atım Karabinaları",
+  "Ion Cannon": "İyon Topu",
+  "Repair Drone": "Onarım Dronu",
+  "Blade Mastery": "Kılıç Ustalığı",
+  "Piranha Burst Cannon": "Pirana Seri Topu",
+  "Crisis Suit Fusion Blasters": "Kriz Zırhı Füzyon Patlar Tüfekleri",
+  "Full Krootox Herd": "Tam Krootox Sürüsü",
+  "Expanded Broadside Team": "Genişletilmiş Borda Timi",
+  "Listening Post Mk II": "Dinleme Karakolu Mk II",
+  "Listening Post Mk III": "Dinleme Karakolu Mk III",
+  "Expanded Strike Team": "Genişletilmiş Vurucu Tim",
+  "Vehicle Repair Drones": "Araç Onarım Dronları",
+  "Piranha Fusion Blaster": "Pirana Füzyon Patlar Tüfeği",
+  "Larger Krootox Herd": "Daha Büyük Krootox Sürüsü",
+  "Full Pathfinder Team": "Tam Yolbulan Timi",
+  "Expanded Cadre": "Genişletilmiş Kadro",
+  "Veteran Auxiliaries": "Kıdemli Yardımcı Kuvvetler",
+  "Velocity Tracker Missiles": "Hız İzleyicili Füzeler",
+  "Full Crisis Team": "Tam Kriz Timi",
+  "High-Yield Missile Pods": "Yüksek Verimli Füze Kapsülleri",
+  "Great Kroot Kindred": "Büyük Kroot Soyu",
+  "Expanded Pathfinder Team": "Genişletilmiş Yolbulan Timi",
+  "Repair Drones": "Onarım Dronları",
+  "Orbital Ion Strike": "Yörünge İyon Saldırısı",
+  "Expanded Crisis Team": "Genişletilmiş Kriz Timi",
+  "Larger Kroot Kindred": "Daha Büyük Kroot Soyu",
+  "Kauyon": "Kauyon",
+  "Riptide Deployment": "Anafor Konuşlandırması",
+  "Crisis Suit Flamers": "Kriz Zırhı Alevsaçanları",
+  "Rail Rifles": "Ray Tüfekleri",
+  "Fire Caste Marksmanship": "Ateş Kastı Nişancılığı",
+  "Markerlight Accuracy": "İşaret Işığı İsabetliliği",
+  "Earth Caste Efficiency": "Toprak Kastı Verimliliği",
+  "Fire Caste Combat Armour": "Ateş Kastı Savaş Zırhı",
+  "Vehicle Armour Plating": "Araç Zırh Kaplaması",
+  "Shield Recharge": "Kalkan Dolumu",
+  "Riptide": "Anafor",
+  "Armour-Piercing Pulse Rounds": "Zırh Delici Atım Mermileri",
+  "Builder Drone Detachment I": "İnşaatçı Dron Müfrezesi I",
+  "Builder Drone Detachment II": "İnşaatçı Dron Müfrezesi II",
+  "Builder Drone Detachment III": "İnşaatçı Dron Müfrezesi III",
+  "Drone Network Bonus": "Dron Ağı Bonusu",
+  "Field Repair": "Saha Onarımı",
+  "Plasma Generator I": "Plazma Jeneratörü I",
+  "Plasma Generator II": "Plazma Jeneratörü II",
+  "Plasma Generator III": "Plazma Jeneratörü III",
+  "Fortified Positions": "Tahkim Edilmiş Konumlar",
+  "Rapid Mobilisation": "Hızlı Seferberlik",
+  "Drone Beacon Plating": "Dron Feneri Kaplaması",
+  "Efficient Logistics": "Verimli Lojistik",
+  "Vespid Stingwings": "Vespid İğnekanatlar",
+  "Earth Caste Overseer": "Toprak Kastı Gözetmeni",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Headquarters Sensor Array": "Karargâh Sensör Dizilimi",
+  "Song of the Fire Caste": "Ateş Kastının Şarkısı",
+  "Listening Post": "Dinleme Karakolu",
+  "Stealth Field": "Gizlilik Alanı",
+  "Listening Posts": "Dinleme Karakolları",
+  "Fire Warrior Strike Team": "Ateş Savaşçısı Vurucu Timi",
+  "Broadside Battlesuits": "Borda Savaş Zırhları",
+  "Piranha": "Pirana",
+  "Sky Ray": "Gök Vatozu",
+  "Orca Transport": "Orka Nakliyesi",
+  "Rapid Capture Protocols": "Hızlı Ele Geçirme Protokolleri",
+  "Krootox Riders": "Krootox Binicileri",
+  "Fire Caste Barracks": "Ateş Kastı Kışlası",
+  "Kroot Shaping Centre": "Kroot Şekillendirme Merkezi",
+  "Vehicle Beacon": "Araç Feneri",
+  "Mont'ka Shrine": "Mont'ka Mabedi",
+  "Large Shield Generator": "Büyük Kalkan Jeneratörü",
+  "Drone Turret": "Dron Tareti",
+  "Close Combat Training": "Göğüs Göğüse Çatışma Eğitimi",
+  "Drone Beacon Range": "Dron Feneri Menzili",
+  "Vehicle Weapon Calibration": "Araç Silahı Kalibrasyonu",
+  "Pathfinders": "Yolbulanlar",
+  "Builder Drone": "İnşaatçı Dron",
+  "Headquarters Shield Generator": "Karargâh Kalkan Jeneratörü",
+  "Drone Beacon Boost": "Dron Feneri Güçlendirmesi",
+  "Kroot Carnivores": "Kroot Etoburları",
+  "Crisis Battlesuits": "Kriz Savaş Zırhları",
+  "Hammerhead": "Çekiçbaş",
+  "Power Node": "Güç Nodu",
+  "Drone Beacon": "Dron Feneri",
+  "Cadre Headquarters": "Kadro Karargâhı",
+  "T'au": "T'au",
+  "Bork'an": "Bork'an",
+  "Dal'yth": "Dal'yth",
+  "D'yanoi": "D'yanoi",
+  "Fal'shia": "Fal'shia",
+  "Sa'cea": "Sa'cea",
+  "Tau'n": "Tau'n",
+  "Vior'la": "Vior'la",
+  "Fire Warrior": "Ateş Savaşçısı",
+  "Fire Warrior Carbine": "Karabinalı Ateş Savaşçısı",
+  "Shasui": "Shas'ui",
+  "Pathfinder": "Yolbulan",
+  "Pathfinder Rail": "Ray Tüfekli Yolbulan",
+  "Kroot": "Kroot",
+  "Kroot Shaper": "Kroot Şekillendirici",
+  "Vespid": "Vespid",
+  "Builder": "İnşaatçı",
+  "Crisis Suit": "Kriz Zırhı",
+  "Crisis Suit Flamer": "Alevsaçanlı Kriz Zırhı",
+  "Krootox": "Krootox",
+  "Broadside": "Borda",
+  "Piranha Fusion": "Füzyonlu Pirana",
+  "Hammerhead Ion": "İyonlu Çekiçbaş",
+  "Overseer": "Gözetmen",
+  "Headquarters": "Karargâh",
+  "Barracks": "Kışla",
+  "Kroot Nest": "Kroot Yuvası",
+  "Vehicle": "Araç",
+  "Battlesuit": "Savaş Zırhı",
+  "Beacon": "Fener",
+  "Shield": "Kalkan",
+  "Shield Large": "Büyük Kalkan",
+  "Delivery": "Teslimat",
+  "Listening Post 2": "Dinleme Karakolu 2",
+  "Listening Post 3": "Dinleme Karakolu 3",
+  "Generator": "Jeneratör",
+  "Turret": "Taret",
+  "Turret Missile": "Füze Tareti",
+  "Turret Plasma": "Plazma Tareti"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "Şu birimin bağlanmış olmasını gerektirir: Kriz Savaş Zırhları"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>Temel piyadeleri üretir</indent>\n• <indent=3%>Komutan üretir</indent>\n• <indent=3%>Dron Ağı yaratır</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "Kadro Karargâhı"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "Krootox Binicileri"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>İkiz İyon Topu kullanır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Ray Topu kullanır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>Ek Güç sağlar</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>Ateş Kastı birimlerini üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "Ateş Kastı Kışlası"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>Yardımcı birimleri üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "Kroot Şekillendirme Merkezi"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>Araçları üretir</indent>\n• <indent=3%>Araştırma sağlar</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "Araç Feneri"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>Anafor konuşlandırır</indent>\n• <indent=3%>Görüş alanındaki herhangi bir yere konuşlandırılabilir</indent>\n• <indent=3%>Konuşlandırılmadan önce alan hasarı verir</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "Mont'ka Mabedi"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>Dron Ağı'nı genişletir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>\n• <indent=3%>Düşük dayanıklılığa sahiptir</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "Dron Feneri"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "Dron Feneri"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>Alınan tüm menzilli saldırıları yadsır</indent>\n• <indent=3%>Menzilli saldırılar, Kalkan Gücünü azaltır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "Büyük Kalkan Jeneratörü"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>İçerideki birimlerin aldığı menzilli hasarı azaltır</indent>\n• <indent=3%>İçerideki birimlerin aldığı yakın dövüş hasarını soğurur</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "Kalkan Jeneratörü"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>Hafif zırhlara karşı son derece etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>Hafif zırhlara karşı son derece etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Hafif zırhlara karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>Hafif zırhlara karşı etkilidir</indent>\n• <indent=3%>Yüksek atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>Araçlara karşı son derece etkilidir</indent>\n• <indent=3%>Düşük atış hızına sahiptir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>İsabetliliği yüksektir</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "Dron Tareti"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "Dron Ağı Gücü"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "Ateş Kastı Kışlası İnşa Et"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "Ateş Kastı birimlerini üretmek için inşa et"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "Kroot Şekillendirme Merkezi İnşa Et"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "Yardımcı birimleri üretmek için inşa et"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "Araç Feneri İnşa Et"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "Mont'ka Mabedi Mevcut"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "Anafor üretmek için konuşlandır"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "Dron Ağı Kur"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "Kadro Karargâhı yakınına yapılar inşa et"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "Araştırma Mevcut: Kadro Karargâhı"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "Araştırma Mevcut: Ateş Kastı Kışlası"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "Araştırma Mevcut: Kroot Şekillendirme Merkezi"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "Araştırma Mevcut: Araç Feneri"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "Sahada 2 veya daha az İnşaatçı Dron varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "Sahada 4 veya daha az İnşaatçı Dron varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "Sahada 8 veya daha az İnşaatçı Dron varken bu birim hızla ve bedelsiz üretilebilir."
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "Şu yapıların üretim maliyetini azaltır:\n• <indent=3%>Dron Feneri</indent>\n• <indent=3%>Dron Tareti</indent>\n• <indent=3%>Kalkan Jeneratörü</indent>\n• <indent=3%>Büyük Kalkan Jeneratörü</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "Kroot Şekillendirme Merkezlerinde üretilen birimlerin verdiği tüm hasarı artırır."
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "Ateş Kastı Kışlalarında ve Araç Fenerlerinde üretilen birimlerin verdiği tüm hasarı artırır."
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "Vespid İğnekanatlar için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "Kriz Savaş Zırhları için </b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "Kriz Savaş Zırhları için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "Kroot Etoburları için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "Kroot Etoburları için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar."
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "Piranaların maksimum canını artırır."
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar:\n• <indent=3%>Yolbulanlar</indent>\n• <indent=3%>Ateş Savaşçısı Vurucu Timleri</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar:\n• <indent=3%>Yolbulanlar</indent>\n• <indent=3%>Ateş Savaşçısı Vurucu Timleri</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "Vespid İğnekanatların maksimum canını artırır ve <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar."
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu I</b> Savaş Giysisini açar:\n• <indent=3%>Krootox Binicileri</indent>\n• <indent=3%>Borda Savaş Zırhları</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "Şu birimler için <b>Kuvvet Ogmentasyonu II</b> Savaş Giysisini açar:\n• <indent=3%>Krootox Binicileri</indent>\n• <indent=3%>Borda Savaş Zırhları</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "Tüm yapıların can yenileme oranını artırır.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Dinleme Karakolu</indent>\n• <indent=3%>Plazma Jeneratörü</indent>\n• <indent=3%>Kalkan Jeneratörü</indent>\n• <indent=3%>Büyük Kalkan Jeneratörü</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "Şu birimlerin verdiği hasarı artırır:\n• <indent=3%>Gök Vatozları</indent>\n• <indent=3%>Çekiçbaşlar</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "İnşaatçı Dronlar üretildiğinde 3. seviye Kıdemle başlar.\n\nKroot Şekillendirme Merkezlerinde üretilen diğer tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "İnşaatçı Dronlar, etkinliklerini artırmak için Kriz Savaş Zırhlarına bağlanabilir."
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "Bağlı Kriz Savaş Zırhlarının çatışma protokolünü değiştirir."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "Bu birim hareketlidir ve <b>Hedef Kilidi</b> kabiliyetinden yararlanmaz."
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "Hedef Kilidi"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "<b>Komuta ve Kontrol</b> kabiliyetinin maksimum kullanım sayısını artırır."
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "Komuta ve Kontrol"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "Hedef konuma veya düşmana bir işaretçi dron yollar, Savaş Sisi'ni kaldırır ve bölgedeki görünmez birimleri açığa çıkarır."
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "Dron Ağı içindeki yapılara ve birimlere çeşitli avantajlar sağlanır.\n\nSağlanan avantajları artırmak için ağ içinde yapılar inşa et."
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "Dron Ağı"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "Bu yapı Dron Ağı'na bağlı değil ve avantajlarından yararlanmıyor."
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "Dron Ağı Gücü ne kadar yüksekse içindeki yapılara ve birimlere sağlanan avantajlar da o kadar büyük olur.\n\nAğ Gücünü artırmak için ağın menzili içinde yapılar inşa et."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Pirana</indent>\n• <indent=3%>Kriz Savaş Zırhları</indent>\n\nŞu yapıları açar:\n• <indent=3%>Kadro Karargâhı</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu birimleri açar:\n• <indent=3%>Çekiçbaş</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar."
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "Dron Ağı içindeki yapılara daha büyük avantajlar sağlar.\n\nŞu yapıları açar:\n• <indent=3%>Büyük Kalkan Jeneratörü</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "Dron Ağı Gücü"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "Hedef konuma bir Anafor konuşlandır ve inmeden önce alan hasarı ver."
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "Hedef konuma bir Dron Tareti ve bir Krootox Binicileri birimi konuşlandır."
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>Yapı inşa eder</indent>\n• <indent=3%>Onarım yapabilir</indent>\n• <indent=3%>Kriz Savaş Zırhlarına bağlanabilir</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "İnşaatçı Dron"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "Gök Vatozu"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "Gök Vatozu"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "Gök Vatozu"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "Vespid İğnekanatlar"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "Pirana"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "Pirana"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "Kriz Savaş Zırhları"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "Kriz Savaş Zırhları"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "Krootox Binicileri"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "Borda Savaş Zırhları"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "Anafor"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "Kroot Etoburları"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>Ön cephe lideridir</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>\n• <indent=3%>Yanında Ateş Savaşçısı eşlikçileri bulunur</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "Tau Komutanı"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "Yolbulanlar"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "Ateş Savaşçısı Vurucu Timleri"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "Çekiçbaş"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "Çekiçbaş"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "Eterik"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "Eterik"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "Eterik"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "Eterik"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "Toprak Kastı Gözetmeni"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "Bağlı Kriz Savaş Zırhlarının çatışma protokolünü değiştirir."
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "Ray Topu"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>Bu yapıya silah ekler</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>Yapının silahını geliştirir</indent>\n• <indent=3%>İkmal kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>Güç Nodu'nu geliştirir</indent>\n• <indent=3%>Güç kazancını artırır</indent>\n• <indent=3%>Dron Ağı'nı güçlendirir</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "<b>Komuta ve Kontrol</b> kabiliyetinin maksimum kullanım sayısını artırır."
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "Komuta ve Kontrol"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "Plazma Tüfeği"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%><b>Plazma Tüfeği</b>'ne kıyasla artırılmış hasar verir</indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "Hedef konuma veya düşmana bir işaretçi dron konuşlandırır, Savaş Sisi'ni kaldırır ve Gizlilik hâlindeki düşmanları açığa çıkarır."
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "Kavral İkiz İyon Topları"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "Bu türdeki her birime bir İnşaatçı Dron ekler ve maksimum canı artırır."
+  ]
+ }
+}

@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "钛帝国",
+  "Tau Commander": "钛族指挥官",
+  "Battlesuit commander of the cadre.": "身着战斗服的战队指挥官。",
+  "Ethereal": "以太",
+  "Caste leader who steadies the line.": "稳固战线的氏族领袖。",
+  "Unity": "团结",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "战队的网络：每座无人机信标与网络内的建筑都为上上善道添砖加瓦。",
+  "Devilfish": "魔鬼鱼运输艇",
+  "Transport": "运输单位",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>可搭载两个小队</indent>\n• <indent=3%>机动性高</indent>\n• <indent=3%>武装较轻</indent>",
+  "Burst Cannons": "爆发炮",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>对装甲单位效果不佳</indent>",
+  "Photon Grenades": "光子手雷",
+  "Enemies in range move slower and deal less damage for a duration.": "一段时间内降低范围内敌人的移动速度与造成的伤害。",
+  "Markerlights": "标记光",
+  "Mark enemies in range, increasing all damage they take for a duration.": "标记范围内的敌人，一段时间内提升其受到的所有伤害。",
+  "Diving Strike": "俯冲打击",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "俯冲至目标位置，无视障碍物，落地时造成伤害。",
+  "Jet Pack Jump": "喷气背包跳跃",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "跳跃至目标位置，无视障碍物，落地时造成伤害。\n\n附编的建造无人机会留在原地。",
+  "Trample": "践踏",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Braced Fire": "稳固射击",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "一段时间内提升攻击速度与穿甲，但降低移动速度。",
+  "Hit and Run": "打了就跑",
+  "Moves faster and takes less damage for a duration.": "一段时间内提升移动速度，并降低受到的伤害。",
+  "Missile Salvo": "导弹齐射",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Storm of Fire": "烈火风暴",
+  "Units in range deal more damage for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Calm of Tides": "潮汐之静",
+  "Units in range take less damage for a duration.": "一段时间内降低范围内单位受到的伤害。",
+  "Kroot Fieldcraft": "克鲁特野战技艺",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "此单位在攻击、占领或进入敌人的侦测范围之前，敌人无法看见。\n\n被检测到时降低受到的远程伤害。",
+  "Shield Generator": "护盾发生器",
+  "Reduces all damage taken by this unit.": "降低此单位受到的所有伤害。",
+  "Target Lock": "目标锁定",
+  "Increases all damage dealt by this unit.": "提升此单位造成的所有伤害。",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "使已附编的危机战斗服在<b>护盾发生器</b>与<b>目标锁定</b>之间切换。",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "获得能力：\n• <indent=3%><b>切换支援系统</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "朝目标敌人发射寻的导弹，造成大量伤害。",
+  "Increases the range of Drone Sensors.": "提升无人机传感器的范围。",
+  "Drone Beacon Production Costs": "无人机信标生产成本",
+  "Drone Sensor Range": "无人机传感器范围",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神领袖</indent>\n• <indent=3%>可加装额外武器</indent>\n• <indent=3%>可揭开战争迷雾</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神领袖</indent>\n• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>可揭开战争迷雾</indent>",
+  "Command and Control": "指挥与控制",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "为维斯皮德刺翼兵解锁<b>满编刺翼族系</b>战甲。",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "为危机战斗服解锁<b>扩编危机小组</b>战甲。",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "为危机战斗服解锁<b>满编危机小组</b>战甲。",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "为克鲁特食肉者解锁<b>扩编克鲁特部族</b>战甲。",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "为克鲁特食肉者解锁<b>庞大克鲁特部族</b>战甲。",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "增加维斯皮德刺翼兵的最大生命值，并解锁<b>扩编刺翼族系</b>战甲。",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "解锁此战甲：\n• <indent=3%><b>扩编探路者小组</b>，用于探路者</indent>\n• <indent=3%><b>扩编打击小队</b>，用于火战士打击小队</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "解锁此战甲：\n• <indent=3%><b>满编探路者小组</b>，用于探路者</indent>\n• <indent=3%><b>满编打击小队</b>，用于火战士打击小队</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "解锁此战甲：\n• <indent=3%><b>扩编克鲁托克斯兽群</b>，用于克鲁托克斯骑手</indent>\n• <indent=3%><b>扩编舷炮小组</b>，用于舷炮战斗服</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "解锁此战甲：\n• <indent=3%><b>满编克鲁托克斯兽群</b>，用于克鲁托克斯骑手</indent>\n• <indent=3%><b>满编舷炮小组</b>，用于舷炮战斗服</indent>",
+  "Utility Structure": "辅助建筑",
+  "Commander": "指挥官",
+  "Anti-Infantry Skimmer": "对步兵反重力艇",
+  "Anti-Armour Skimmer": "对装甲反重力艇",
+  "All-Purpose Skimmer": "多功能反重力艇",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "为无人机网络内的建筑提供更大增益。\n\n解锁研究：\n• <indent=3%>快速占领规程</indent>\n• <indent=3%>建造无人机分遣队 I</indent>\n• <indent=3%>扩编打击小队</indent>\n• <indent=3%>扩编重武器小组</indent>\n• <indent=3%>老兵辅助军</indent>\n• <indent=3%>预制防御设施</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "为无人机网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>维斯皮德刺翼兵</indent>\n\n解锁研究：\n• <indent=3%>高效后勤</indent>\n• <indent=3%>建造无人机分遣队 II</indent>\n• <indent=3%>加固阵地</indent>\n• <indent=3%>刺翼甲壳</indent>\n• <indent=3%>满编打击小队</indent>\n• <indent=3%>满编重武器小组</indent>\n• <indent=3%>满编刺翼族系</indent>\n• <indent=3%>扩编克鲁特部族</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "为无人机网络内的建筑提供更大增益。\n\n解锁建筑：\n• <indent=3%>载具信标</indent>\n\n解锁研究：\n• <indent=3%>建造无人机分遣队 III</indent>\n• <indent=3%>庞大克鲁特部族</indent>\n• <indent=3%>满编危机小组</indent>\n• <indent=3%>食人鱼快艇改装</indent>\n• <indent=3%>扩编危机小组</indent>\n• <indent=3%>建筑维修无人机</indent>",
+  "Nova Charge": "新星充能",
+  "Seeker Missile Strike": "寻的导弹打击",
+  "Gun Drone": "枪械无人机",
+  "Command and Control: Extra Charges": "指挥与控制：额外次数",
+  "Fusion Blaster": "聚变爆破枪",
+  "Equalizers": "均衡者",
+  "Missile Drone": "导弹无人机",
+  "Smart Missiles and Missile Pods": "智能导弹与导弹舱",
+  "Missile Pods and Smart Missiles": "导弹舱与智能导弹",
+  "Seeker Missile": "寻的导弹",
+  "Full Stingwing Strains": "满编刺翼族系",
+  "Hunter's Reflexes": "猎手反应",
+  "Expanded Crisis Team (Fusion Blasters)": "扩编危机小组(聚变爆破枪)",
+  "Onager Gauntlet": "奥纳格臂甲",
+  "Expanded Strike Teams": "扩编打击小队",
+  "Full Strike Teams": "满编打击小队",
+  "Expanded Heavy Teams": "扩编重武器小组",
+  "Full Heavy Teams": "满编重武器小组",
+  "Bodyguard": "贴身护卫",
+  "Burst Cannon": "爆发炮",
+  "Fusion Cutter": "聚变切割器",
+  "Stingwing Carapace": "刺翼甲壳",
+  "Shared Sight": "共享视野",
+  "Plasma Rifle": "等离子步枪",
+  "Drone Network Booster": "无人机网络增幅器",
+  "Prefabricated Defences": "预制防御设施",
+  "Barracks Mobilisation": "兵营动员",
+  "Markerlit Targets": "标记光目标",
+  "Battle Records": "战斗记录",
+  "Marker Drone": "标记无人机",
+  "Switch Support System": "切换支援系统",
+  "Honour Blade": "荣誉之刃",
+  "Pulse Pistol": "脉冲手枪",
+  "Burst Cannon Drone Turret": "爆发炮无人机炮台",
+  "Expanded Crisis Teams": "扩编危机小组",
+  "Full Crisis Teams": "满编危机小组",
+  "Larger Kroot Kindreds": "扩编克鲁特部族",
+  "Great Kroot Kindreds": "庞大克鲁特部族",
+  "Piranha Refit": "食人鱼快艇改装",
+  "Penetrator Rounds": "穿甲弹药",
+  "Added Bodyguards": "增派贴身护卫",
+  "Missile Drone Turret": "导弹无人机炮台",
+  "Piranha and Crisis Suit Deployment": "食人鱼快艇与危机战斗服部署",
+  "Fire Caste Conditioning": "火氏族训练",
+  "Heavy Team Mobilisation": "重武器小组动员",
+  "Structure Repair Drones": "建筑维修无人机",
+  "Plasma Drone Turret": "等离子无人机炮台",
+  "Improved Repair Drones": "强化维修无人机",
+  "Krootox and Broadside Refit": "克鲁托克斯与舷炮改装",
+  "Attach Builder Drone": "附编建造无人机",
+  "Shield Dome": "护盾穹顶",
+  "Flamer Drone": "喷火无人机",
+  "Drone Turret Drop": "无人机炮台空投",
+  "Full Stingwing Strain": "满编刺翼族系",
+  "EMP Grenade": "电磁脉冲手雷",
+  "Kroot Hunting Rites": "克鲁特狩猎仪式",
+  "Flamer Drone Turret": "喷火无人机炮台",
+  "Smart Missile System": "智能导弹系统",
+  "Seeker Missile Rack": "寻的导弹架",
+  "Larger Stingwing Strain": "扩编刺翼族系",
+  "Heavy Kroot Gun": "重型克鲁特枪",
+  "Smart Missiles": "智能导弹",
+  "Drone Network Uplink": "无人机网络上行链路",
+  "Railgun": "磁轨炮",
+  "Sense of Stone": "顽石之感",
+  "Vehicle Beacon Uplink": "载具信标上行链路",
+  "Bonding Ritual": "联结仪式",
+  "Sky Ray Reinforcements": "天鳐炮艇援军",
+  "Full Broadside Team": "满编舷炮小组",
+  "Listening Post Reinforcement": "加固监听哨",
+  "Full Strike Team": "满编打击小队",
+  "Pulse Carbines": "脉冲卡宾枪",
+  "Ion Cannon": "离子炮",
+  "Repair Drone": "维修无人机",
+  "Blade Mastery": "剑术精通",
+  "Piranha Burst Cannon": "食人鱼快艇爆发炮",
+  "Crisis Suit Fusion Blasters": "危机战斗服聚变爆破枪",
+  "Full Krootox Herd": "满编克鲁托克斯兽群",
+  "Expanded Broadside Team": "扩编舷炮小组",
+  "Listening Post Mk II": "监听哨改良型 II",
+  "Listening Post Mk III": "监听哨改良型 III",
+  "Expanded Strike Team": "扩编打击小队",
+  "Vehicle Repair Drones": "载具维修无人机",
+  "Piranha Fusion Blaster": "食人鱼快艇聚变爆破枪",
+  "Larger Krootox Herd": "扩编克鲁托克斯兽群",
+  "Full Pathfinder Team": "满编探路者小组",
+  "Expanded Cadre": "扩编战队",
+  "Veteran Auxiliaries": "老兵辅助军",
+  "Velocity Tracker Missiles": "测速追踪导弹",
+  "Full Crisis Team": "满编危机小组",
+  "High-Yield Missile Pods": "高当量导弹舱",
+  "Great Kroot Kindred": "庞大克鲁特部族",
+  "Expanded Pathfinder Team": "扩编探路者小组",
+  "Repair Drones": "维修无人机",
+  "Orbital Ion Strike": "轨道离子打击",
+  "Expanded Crisis Team": "扩编危机小组",
+  "Larger Kroot Kindred": "扩编克鲁特部族",
+  "Kauyon": "考杨",
+  "Riptide Deployment": "激流战斗服部署",
+  "Crisis Suit Flamers": "危机战斗服火焰喷射器",
+  "Rail Rifles": "磁轨步枪",
+  "Fire Caste Marksmanship": "火氏族枪法",
+  "Markerlight Accuracy": "标记光精准度",
+  "Earth Caste Efficiency": "土氏族效率",
+  "Fire Caste Combat Armour": "火氏族战斗护甲",
+  "Vehicle Armour Plating": "载具装甲板",
+  "Shield Recharge": "护盾充能",
+  "Riptide": "激流战斗服",
+  "Armour-Piercing Pulse Rounds": "穿甲脉冲弹",
+  "Builder Drone Detachment I": "建造无人机分遣队 I",
+  "Builder Drone Detachment II": "建造无人机分遣队 II",
+  "Builder Drone Detachment III": "建造无人机分遣队 III",
+  "Drone Network Bonus": "无人机网络加成",
+  "Field Repair": "战地维修",
+  "Plasma Generator I": "等离子发电机 I",
+  "Plasma Generator II": "等离子发电机 II",
+  "Plasma Generator III": "等离子发电机 III",
+  "Fortified Positions": "加固阵地",
+  "Rapid Mobilisation": "快速动员",
+  "Drone Beacon Plating": "无人机信标装甲",
+  "Efficient Logistics": "高效后勤",
+  "Vespid Stingwings": "维斯皮德刺翼兵",
+  "Earth Caste Overseer": "土氏族监工",
+  "Plasma Generator": "等离子发电机",
+  "Headquarters Sensor Array": "总部传感器阵列",
+  "Song of the Fire Caste": "火氏族之歌",
+  "Listening Post": "监听哨",
+  "Stealth Field": "隐匿力场",
+  "Listening Posts": "监听哨",
+  "Fire Warrior Strike Team": "火战士打击小队",
+  "Broadside Battlesuits": "舷炮战斗服",
+  "Piranha": "食人鱼快艇",
+  "Sky Ray": "天鳐炮艇",
+  "Orca Transport": "虎鲸运输机",
+  "Rapid Capture Protocols": "快速占领规程",
+  "Krootox Riders": "克鲁托克斯骑手",
+  "Fire Caste Barracks": "火氏族兵营",
+  "Kroot Shaping Centre": "克鲁特塑形中心",
+  "Vehicle Beacon": "载具信标",
+  "Mont'ka Shrine": "蒙卡圣祠",
+  "Large Shield Generator": "大型护盾发生器",
+  "Drone Turret": "无人机炮台",
+  "Close Combat Training": "近距离战斗训练",
+  "Drone Beacon Range": "无人机信标范围",
+  "Vehicle Weapon Calibration": "载具武器校准",
+  "Pathfinders": "探路者",
+  "Builder Drone": "建造无人机",
+  "Headquarters Shield Generator": "总部护盾发生器",
+  "Drone Beacon Boost": "无人机信标增幅",
+  "Kroot Carnivores": "克鲁特食肉者",
+  "Crisis Battlesuits": "危机战斗服",
+  "Hammerhead": "锤头鲨炮艇",
+  "Power Node": "电力节点",
+  "Drone Beacon": "无人机信标",
+  "Cadre Headquarters": "战队总部",
+  "T'au": "钛星",
+  "Bork'an": "博肯",
+  "Dal'yth": "达利斯",
+  "D'yanoi": "迪亚诺伊",
+  "Fal'shia": "法尔西亚",
+  "Sa'cea": "萨西亚",
+  "Tau'n": "陶恩",
+  "Vior'la": "维奥拉",
+  "Fire Warrior": "火战士",
+  "Fire Warrior Carbine": "火战士(卡宾枪)",
+  "Shasui": "沙苏伊",
+  "Pathfinder": "探路者",
+  "Pathfinder Rail": "探路者(磁轨步枪)",
+  "Kroot": "克鲁特人",
+  "Kroot Shaper": "克鲁特塑形者",
+  "Vespid": "维斯皮德刺翼兵",
+  "Builder": "建造无人机",
+  "Crisis Suit": "危机战斗服",
+  "Crisis Suit Flamer": "危机战斗服(火焰喷射器)",
+  "Krootox": "克鲁托克斯",
+  "Broadside": "舷炮战斗服",
+  "Piranha Fusion": "食人鱼快艇(聚变爆破枪)",
+  "Hammerhead Ion": "锤头鲨炮艇(离子炮)",
+  "Overseer": "土氏族监工",
+  "Headquarters": "总部",
+  "Barracks": "兵营",
+  "Kroot Nest": "克鲁特巢穴",
+  "Vehicle": "载具",
+  "Battlesuit": "战斗服",
+  "Beacon": "信标",
+  "Shield": "护盾发生器",
+  "Shield Large": "大型护盾发生器",
+  "Delivery": "运输机",
+  "Listening Post 2": "监听哨 2",
+  "Listening Post 3": "监听哨 3",
+  "Generator": "发电机",
+  "Turret": "炮台",
+  "Turret Missile": "导弹炮台",
+  "Turret Plasma": "等离子炮台"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "需要附编单位：危机战斗服"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>生产基本步兵</indent>\n• <indent=3%>生产指挥官</indent>\n• <indent=3%>创建无人机网络</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "战队总部"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "克鲁托克斯骑手"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>装备双联离子炮</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>装备磁轨炮</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>提供额外电力</indent>\n• <indent=3%>耐力低</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>生产火氏族单位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "火氏族兵营"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>生产辅助军单位</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "克鲁特塑形中心"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>生产载具</indent>\n• <indent=3%>提供研究</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "载具信标"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>部署激流战斗服</indent>\n• <indent=3%>可以在视野范围内的任意位置部署</indent>\n• <indent=3%>部署前造成范围伤害</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "蒙卡圣祠"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>延伸无人机网络</indent>\n• <indent=3%>强化无人机网络</indent>\n• <indent=3%>耐力低</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "无人机信标"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "无人机信标"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>抵销所有来袭的远程攻击</indent>\n• <indent=3%>远程攻击会减少护盾强度</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "大型护盾发生器"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>降低驻防者受到的远程伤害</indent>\n• <indent=3%>吸收驻防者受到的近战伤害</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "护盾发生器"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>对轻装甲单位效果极佳</indent>\n• <indent=3%>造成范围伤害</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>对轻装甲单位效果极佳</indent>\n• <indent=3%>造成范围伤害</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>对轻装甲单位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>对轻装甲单位效果佳</indent>\n• <indent=3%>射速高</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>对载具效果极佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>对载具效果极佳</indent>\n• <indent=3%>射速低</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>命中率高</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "无人机炮台"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "无人机网络强度"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "建造火氏族兵营"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "建造以生产火氏族单位"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "建造克鲁特塑形中心"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "建造以生产辅助军单位"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "建造载具信标"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "有蒙卡圣祠可用"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "部署以生产激流战斗服"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "建立无人机网络"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "在战队总部附近建造建筑"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "可进行研究：战队总部"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "可进行研究：火氏族兵营"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "可进行研究：克鲁特塑形中心"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "可进行研究：载具信标"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "只要场上的建造无人机不超过 2 架，即可免费快速生产。"
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "只要场上的建造无人机不超过 4 架，即可免费快速生产。"
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "只要场上的建造无人机不超过 8 架，即可免费快速生产。"
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "降低下列建筑的生产成本：\n• <indent=3%>无人机信标</indent>\n• <indent=3%>无人机炮台</indent>\n• <indent=3%>护盾发生器</indent>\n• <indent=3%>大型护盾发生器</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "提升克鲁特塑形中心单位造成的所有伤害。"
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "提升火氏族兵营与载具信标单位造成的所有伤害。"
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "为维斯皮德刺翼兵解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "为危机战斗服解锁</b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "为危机战斗服解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "为克鲁特食肉者解锁<b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "为克鲁特食肉者解锁<b>武力增强 II</b> 战甲。"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "增加食人鱼快艇的最大生命值。"
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "为下列单位解锁<b>武力增强 I</b> 战甲：\n• <indent=3%>探路者</indent>\n• <indent=3%>火战士打击小队</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "为下列单位解锁<b>武力增强 II</b> 战甲：\n• <indent=3%>探路者</indent>\n• <indent=3%>火战士打击小队</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "增加维斯皮德刺翼兵的最大生命值，并解锁<b>武力增强 I</b> 战甲。"
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "为下列单位解锁<b>武力增强 I</b> 战甲：\n• <indent=3%>克鲁托克斯骑手</indent>\n• <indent=3%>舷炮战斗服</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "为下列单位解锁<b>武力增强 II</b> 战甲：\n• <indent=3%>克鲁托克斯骑手</indent>\n• <indent=3%>舷炮战斗服</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "提升所有建筑的生命值补充速度。\n\n不适用于：\n• <indent=3%>监听哨</indent>\n• <indent=3%>等离子发电机</indent>\n• <indent=3%>护盾发生器</indent>\n• <indent=3%>大型护盾发生器</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "提升下列单位造成的伤害：\n• <indent=3%>天鳐炮艇</indent>\n• <indent=3%>锤头鲨炮艇</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "建造无人机生产时初始老兵等级为 3。\n\n克鲁特塑形中心生产的所有其他单位初始老兵等级为 1。"
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "建造无人机可附编至危机战斗服以提升其效能。"
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "切换已附编危机战斗服的战斗规程。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "此单位处于机动状态，无法受益于<b>目标锁定</b>。"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "目标锁定"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "提升<b>指挥与控制</b>能力的最大使用次数。"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "指挥与控制"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "派遣标记无人机至目标位置或敌人处，揭开该区域的战争迷雾并显露隐形单位。"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "无人机网络内的建筑与单位可获得多种增益。\n\n在网络内建造建筑可提升所获增益。"
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "无人机网络"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "此建筑未连接至无人机网络，无法获得其增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "无人机网络强度越高，网络内建筑与单位获得的增益就越大。\n\n在网络范围内建造建筑可提升网络强度。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "为无人机网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>食人鱼快艇</indent>\n• <indent=3%>危机战斗服</indent>\n\n解锁建筑：\n• <indent=3%>战队总部</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "为无人机网络内的建筑提供更大增益。\n\n解锁单位：\n• <indent=3%>锤头鲨炮艇</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "为无人机网络内的建筑提供更大增益。"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "为无人机网络内的建筑提供更大增益。\n\n解锁建筑：\n• <indent=3%>大型护盾发生器</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "无人机网络强度"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "将一台激流战斗服部署至目标位置，着陆前造成范围伤害。"
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "将一个无人机炮台和一个克鲁托克斯骑手单位部署至目标位置。"
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>建造建筑</indent>\n• <indent=3%>可执行维修</indent>\n• <indent=3%>可附编至危机战斗服</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "建造无人机"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "天鳐炮艇"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "天鳐炮艇"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "天鳐炮艇"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "维斯皮德刺翼兵"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "食人鱼快艇"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "食人鱼快艇"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "危机战斗服"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "危机战斗服"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "克鲁托克斯骑手"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "舷炮战斗服"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "激流战斗服"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "克鲁特食肉者"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>前线领袖</indent>\n• <indent=3%>增强友方单位</indent>\n• <indent=3%>由火战士随行</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "钛族指挥官"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "探路者"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "火战士打击小队"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "锤头鲨炮艇"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "锤头鲨炮艇"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "以太"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "以太"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "以太"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "以太"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "土氏族监工"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "切换已附编危机战斗服的战斗规程。"
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "磁轨炮"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>防止敌人占领</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>为此建筑增加武器</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>升级此建筑的武器</indent>\n• <indent=3%>提升军备获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>升级电力节点</indent>\n• <indent=3%>提升电力获得量</indent>\n• <indent=3%>强化无人机网络</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "提升<b>指挥与控制</b>能力的最大使用次数。"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "指挥与控制"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "等离子步枪"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>造成的伤害大于<b>等离子步枪</b></indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "部署标记无人机至目标位置或敌人处，揭开战争迷雾并显露隐匿的敌人。"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "感知双生离子炮"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "为每个此类单位增加一架建造无人机，提升最大生命值。"
+  ]
+ }
+}

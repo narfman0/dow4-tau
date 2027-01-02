@@ -1,0 +1,862 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Tau Empire": "タウ・エンパイア",
+  "Tau Commander": "タウ・コマンダー",
+  "Battlesuit commander of the cadre.": "カードルを率いるバトルスーツの司令官",
+  "Ethereal": "エセリアル",
+  "Caste leader who steadies the line.": "戦線を支えるカーストの指導者",
+  "Unity": "結束",
+  "The cadre's network: every Drone Beacon and building in it adds to the Greater Good.": "カードルを結ぶネットワーク。ドローンビーコンと範囲内の建造物の一つひとつが、大善大同に寄与する",
+  "Devilfish": "デヴィルフィッシュ",
+  "Transport": "輸送車両",
+  "• <indent=3%>Carries two squads</indent>\n• <indent=3%>High mobility</indent>\n• <indent=3%>Lightly armed</indent>": "• <indent=3%>二個分隊を輸送できる</indent>\n• <indent=3%>機動力が高い</indent>\n• <indent=3%>武装が貧弱</indent>",
+  "Burst Cannons": "バーストキャノン",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>High fire rate</indent>\n• <indent=3%>Ineffective versus armour</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>アーマーにほとんど攻撃が効かない</indent>",
+  "Photon Grenades": "フォトン・グレネード",
+  "Enemies in range move slower and deal less damage for a duration.": "一定時間、範囲内の敵の移動速度が下がり、与ダメージが減少する",
+  "Markerlights": "マーカーライト",
+  "Mark enemies in range, increasing all damage they take for a duration.": "一定時間、範囲内の敵を標的に定め、すべての被ダメージを増加させる",
+  "Diving Strike": "急降下攻撃",
+  "Dive onto target location, ignoring obstacles and dealing damage on landing.": "障害物を無視して指定位置に急降下し、着地時にダメージを与える",
+  "Jet Pack Jump": "ジェットパック・ジャンプ",
+  "Jump to target location, ignoring obstacles and dealing damage on landing.\n\nAn attached Builder Drone is left behind.": "障害物を無視して指定位置にジャンプし、着地時にダメージを与える\n\n合流中のビルダードローンはその場に残る",
+  "Trample": "踏みつけ",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Braced Fire": "据え撃ち",
+  "Increases attack speed and Armour Penetration for a duration, but reduces movement speed.": "一定時間、攻撃速度とアーマー貫通が増加するが、移動速度が下がる",
+  "Hit and Run": "一撃離脱",
+  "Moves faster and takes less damage for a duration.": "一定時間、移動速度が上がり、被ダメージが減少する",
+  "Missile Salvo": "ミサイル一斉発射",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Storm of Fire": "炎の嵐",
+  "Units in range deal more damage for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Calm of Tides": "凪の潮",
+  "Units in range take less damage for a duration.": "一定時間、範囲内のユニットの被ダメージが減少する",
+  "Kroot Fieldcraft": "クルートの野戦術",
+  "This unit is invisible to enemies until it attacks, captures, or moves within detection range of an enemy.\n\nTakes reduced ranged damage when detected.": "このユニットは、攻撃や制圧を行うか、敵の探知範囲に入るまで、敵から見えない\n\n探知されると、遠隔攻撃の被ダメージが減少する",
+  "Shield Generator": "シールド発生装置",
+  "Reduces all damage taken by this unit.": "このユニットのすべての被ダメージが減少する",
+  "Target Lock": "ターゲットロック",
+  "Increases all damage dealt by this unit.": "このユニットのすべての与ダメージが増加する",
+  "Switches the attached Crisis Battlesuits between <b>Shield Generator</b> and <b>Target Lock</b>.": "合流中のクライシス・バトルスーツの「<b>シールド発生装置</b>」と「<b>ターゲットロック</b>」を切り替える",
+  "Grants ability:\n• <indent=3%><b>Switch Support System</b></indent>": "アビリティを付与：\n• <indent=3%><b>支援システム切り替え</b></indent>",
+  "Fire seeker missiles at target enemy, dealing heavy damage.": "対象の敵にシーカーミサイルを発射し、大ダメージを与える",
+  "Increases the range of Drone Sensors.": "ドローンセンサーの範囲が拡大する",
+  "Drone Beacon Production Costs": "ドローンビーコンの生産コスト",
+  "Drone Sensor Range": "ドローンセンサー範囲",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Can fit additional weaponry</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>追加の武器を装備可能</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "• <indent=3%>Spiritual leader</indent>\n• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Can reveal Fog of War</indent>": "• <indent=3%>精神的指導者</indent>\n• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>戦場の霧を晴らせる</indent>",
+  "Command and Control": "指揮統制",
+  "Unlocks the <b>Full Stingwing Strain</b> Wargear for Vespid Stingwings.": "ヴェスピッド・スティングウィングのウォーギア「<b>最大スティングウィング群</b>」が解除される",
+  "Unlocks the <b>Expanded Crisis Team</b> Wargear for Crisis Battlesuits.": "クライシス・バトルスーツのウォーギア「<b>拡張クライシスチーム</b>」が解除される",
+  "Unlocks the <b>Full Crisis Team</b> Wargear for Crisis Battlesuits.": "クライシス・バトルスーツのウォーギア「<b>完全編成クライシスチーム</b>」が解除される",
+  "Unlocks the <b>Larger Kroot Kindred</b> Wargear for Kroot Carnivores.": "クルート・カーニヴォアのウォーギア「<b>拡大クルート氏族</b>」が解除される",
+  "Unlocks the <b>Great Kroot Kindred</b> Wargear for Kroot Carnivores.": "クルート・カーニヴォアのウォーギア「<b>最大クルート氏族</b>」が解除される",
+  "Increases maximum HP and unlocks the <b>Larger Stingwing Strain</b> Wargear for Vespid Stingwings.": "ヴェスピッド・スティングウィングの最大HPが増加し、ウォーギア「<b>拡大スティングウィング群</b>」が解除される",
+  "Unlocks this Wargear:\n• <indent=3%><b>Expanded Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Expanded Strike Team</b> for Fire Warrior Strike Teams</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>拡張パスファインダーチーム</b>（パスファインダー）</indent>\n• <indent=3%><b>拡張ストライクチーム</b>（ファイアウォリアー・ストライクチーム）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Pathfinder Team</b> for Pathfinders</indent>\n• <indent=3%><b>Full Strike Team</b> for Fire Warrior Strike Teams</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>完全編成パスファインダーチーム</b>（パスファインダー）</indent>\n• <indent=3%><b>完全編成ストライクチーム</b>（ファイアウォリアー・ストライクチーム）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Larger Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Expanded Broadside Team</b> for Broadside Battlesuits</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>拡大クルートックス群</b>（クルートックス・ライダー）</indent>\n• <indent=3%><b>拡張ブロードサイドチーム</b>（ブロードサイド・バトルスーツ）</indent>",
+  "Unlocks this Wargear:\n• <indent=3%><b>Full Krootox Herd</b> for Krootox Riders</indent>\n• <indent=3%><b>Full Broadside Team</b> for Broadside Battlesuits</indent>": "以下のウォーギアが解除される\n• <indent=3%><b>最大クルートックス群</b>（クルートックス・ライダー）</indent>\n• <indent=3%><b>完全編成ブロードサイドチーム</b>（ブロードサイド・バトルスーツ）</indent>",
+  "Utility Structure": "支援建造物",
+  "Commander": "司令官",
+  "Anti-Infantry Skimmer": "対歩兵スキマー",
+  "Anti-Armour Skimmer": "対アーマースキマー",
+  "All-Purpose Skimmer": "万能スキマー",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks research:\n• <indent=3%>Rapid Capture Protocols</indent>\n• <indent=3%>Builder Drone Detachment I</indent>\n• <indent=3%>Expanded Strike Teams</indent>\n• <indent=3%>Expanded Heavy Teams</indent>\n• <indent=3%>Veteran Auxiliaries</indent>\n• <indent=3%>Prefabricated Defences</indent>": "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の研究が解除される\n• <indent=3%>迅速制圧プロトコル</indent>\n• <indent=3%>ビルダードローン分遣隊 I</indent>\n• <indent=3%>拡張ストライクチーム</indent>\n• <indent=3%>拡張ヘヴィチーム</indent>\n• <indent=3%>ベテラン補助部隊</indent>\n• <indent=3%>組み立て式防御施設</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks units:\n• <indent=3%>Vespid Stingwings</indent>\n\nUnlocks research:\n• <indent=3%>Efficient Logistics</indent>\n• <indent=3%>Builder Drone Detachment II</indent>\n• <indent=3%>Fortified Positions</indent>\n• <indent=3%>Stingwing Carapace</indent>\n• <indent=3%>Full Strike Teams</indent>\n• <indent=3%>Full Heavy Teams</indent>\n• <indent=3%>Full Stingwing Strains</indent>\n• <indent=3%>Larger Kroot Kindreds</indent>": "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>ヴェスピッド・スティングウィング</indent>\n\n以下の研究が解除される\n• <indent=3%>兵站の効率化</indent>\n• <indent=3%>ビルダードローン分遣隊 II</indent>\n• <indent=3%>陣地の要塞化</indent>\n• <indent=3%>スティングウィングの甲殻</indent>\n• <indent=3%>完全編成ストライクチーム</indent>\n• <indent=3%>完全編成ヘヴィチーム</indent>\n• <indent=3%>最大スティングウィング群</indent>\n• <indent=3%>拡大クルート氏族</indent>",
+  "Provides greater benefits to structures within the Drone Network.\n\nUnlocks structures:\n• <indent=3%>Vehicle Beacon</indent>\n\nUnlocks research:\n• <indent=3%>Builder Drone Detachment III</indent>\n• <indent=3%>Great Kroot Kindreds</indent>\n• <indent=3%>Full Crisis Teams</indent>\n• <indent=3%>Piranha Refit</indent>\n• <indent=3%>Expanded Crisis Teams</indent>\n• <indent=3%>Structure Repair Drones</indent>": "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の建造物が解除される\n• <indent=3%>ビークルビーコン</indent>\n\n以下の研究が解除される\n• <indent=3%>ビルダードローン分遣隊 III</indent>\n• <indent=3%>最大クルート氏族</indent>\n• <indent=3%>完全編成クライシスチーム</indent>\n• <indent=3%>ピラーニャ改修</indent>\n• <indent=3%>拡張クライシスチーム</indent>\n• <indent=3%>建造物修理ドローン</indent>",
+  "Nova Charge": "ノヴァチャージ",
+  "Seeker Missile Strike": "シーカーミサイル攻撃",
+  "Gun Drone": "ガンドローン",
+  "Command and Control: Extra Charges": "指揮統制：使用回数追加",
+  "Fusion Blaster": "フュージョンブラスター",
+  "Equalizers": "イコライザー",
+  "Missile Drone": "ミサイルドローン",
+  "Smart Missiles and Missile Pods": "スマートミサイル/ミサイルポッド",
+  "Missile Pods and Smart Missiles": "ミサイルポッド/スマートミサイル",
+  "Seeker Missile": "シーカーミサイル",
+  "Full Stingwing Strains": "最大スティングウィング群",
+  "Hunter's Reflexes": "狩人の反射神経",
+  "Expanded Crisis Team (Fusion Blasters)": "拡張クライシスチーム（フュージョンブラスター）",
+  "Onager Gauntlet": "オナガー・ガントレット",
+  "Expanded Strike Teams": "拡張ストライクチーム",
+  "Full Strike Teams": "完全編成ストライクチーム",
+  "Expanded Heavy Teams": "拡張ヘヴィチーム",
+  "Full Heavy Teams": "完全編成ヘヴィチーム",
+  "Bodyguard": "護衛",
+  "Burst Cannon": "バーストキャノン",
+  "Fusion Cutter": "フュージョンカッター",
+  "Stingwing Carapace": "スティングウィングの甲殻",
+  "Shared Sight": "視界共有",
+  "Plasma Rifle": "プラズマライフル",
+  "Drone Network Booster": "ドローン・ネットワーク増幅器",
+  "Prefabricated Defences": "組み立て式防御施設",
+  "Barracks Mobilisation": "兵舎動員",
+  "Markerlit Targets": "マーカーライトの標的",
+  "Battle Records": "戦闘記録",
+  "Marker Drone": "マーカードローン",
+  "Switch Support System": "支援システム切り替え",
+  "Honour Blade": "オナーブレイド",
+  "Pulse Pistol": "パルスピストル",
+  "Burst Cannon Drone Turret": "バーストキャノン・ドローンタレット",
+  "Expanded Crisis Teams": "拡張クライシスチーム",
+  "Full Crisis Teams": "完全編成クライシスチーム",
+  "Larger Kroot Kindreds": "拡大クルート氏族",
+  "Great Kroot Kindreds": "最大クルート氏族",
+  "Piranha Refit": "ピラーニャ改修",
+  "Penetrator Rounds": "貫通弾",
+  "Added Bodyguards": "護衛の増員",
+  "Missile Drone Turret": "ミサイル・ドローンタレット",
+  "Piranha and Crisis Suit Deployment": "ピラーニャとクライシススーツの配備",
+  "Fire Caste Conditioning": "火のカーストの鍛錬",
+  "Heavy Team Mobilisation": "ヘヴィチーム動員",
+  "Structure Repair Drones": "建造物修理ドローン",
+  "Plasma Drone Turret": "プラズマ・ドローンタレット",
+  "Improved Repair Drones": "修理ドローンの改良",
+  "Krootox and Broadside Refit": "クルートックスとブロードサイドの改修",
+  "Attach Builder Drone": "ビルダードローンの合流",
+  "Shield Dome": "シールドドーム",
+  "Flamer Drone": "フレイマードローン",
+  "Drone Turret Drop": "ドローンタレット投下",
+  "Full Stingwing Strain": "最大スティングウィング群",
+  "EMP Grenade": "EMPグレネード",
+  "Kroot Hunting Rites": "クルートの狩猟儀礼",
+  "Flamer Drone Turret": "フレイマー・ドローンタレット",
+  "Smart Missile System": "スマートミサイル・システム",
+  "Seeker Missile Rack": "シーカーミサイル・ラック",
+  "Larger Stingwing Strain": "拡大スティングウィング群",
+  "Heavy Kroot Gun": "ヘヴィ・クルートガン",
+  "Smart Missiles": "スマートミサイル",
+  "Drone Network Uplink": "ドローン・ネットワーク・アップリンク",
+  "Railgun": "レールガン",
+  "Sense of Stone": "石の感覚",
+  "Vehicle Beacon Uplink": "ビークルビーコン・アップリンク",
+  "Bonding Ritual": "絆の儀式",
+  "Sky Ray Reinforcements": "スカイレイ増援部隊",
+  "Full Broadside Team": "完全編成ブロードサイドチーム",
+  "Listening Post Reinforcement": "監視哨の増強",
+  "Full Strike Team": "完全編成ストライクチーム",
+  "Pulse Carbines": "パルスカービン",
+  "Ion Cannon": "イオンキャノン",
+  "Repair Drone": "修理ドローン",
+  "Blade Mastery": "剣技の極致",
+  "Piranha Burst Cannon": "ピラーニャ・バーストキャノン",
+  "Crisis Suit Fusion Blasters": "クライシススーツ・フュージョンブラスター",
+  "Full Krootox Herd": "最大クルートックス群",
+  "Expanded Broadside Team": "拡張ブロードサイドチーム",
+  "Listening Post Mk II": "監視哨Mk II",
+  "Listening Post Mk III": "監視哨Mk III",
+  "Expanded Strike Team": "拡張ストライクチーム",
+  "Vehicle Repair Drones": "ビークル修理ドローン",
+  "Piranha Fusion Blaster": "ピラーニャ・フュージョンブラスター",
+  "Larger Krootox Herd": "拡大クルートックス群",
+  "Full Pathfinder Team": "完全編成パスファインダーチーム",
+  "Expanded Cadre": "カードルの拡張",
+  "Veteran Auxiliaries": "ベテラン補助部隊",
+  "Velocity Tracker Missiles": "ヴェロシティトラッカー・ミサイル",
+  "Full Crisis Team": "完全編成クライシスチーム",
+  "High-Yield Missile Pods": "高出力ミサイルポッド",
+  "Great Kroot Kindred": "最大クルート氏族",
+  "Expanded Pathfinder Team": "拡張パスファインダーチーム",
+  "Repair Drones": "修理ドローン",
+  "Orbital Ion Strike": "軌道イオン攻撃",
+  "Expanded Crisis Team": "拡張クライシスチーム",
+  "Larger Kroot Kindred": "拡大クルート氏族",
+  "Kauyon": "カウヨン",
+  "Riptide Deployment": "リップタイド配備",
+  "Crisis Suit Flamers": "クライシススーツ・フレイマー",
+  "Rail Rifles": "レールライフル",
+  "Fire Caste Marksmanship": "火のカーストの射撃術",
+  "Markerlight Accuracy": "マーカーライトの精度",
+  "Earth Caste Efficiency": "地のカーストの効率",
+  "Fire Caste Combat Armour": "火のカーストの戦闘装甲",
+  "Vehicle Armour Plating": "ビークル装甲板",
+  "Shield Recharge": "シールドの再充填",
+  "Riptide": "リップタイド",
+  "Armour-Piercing Pulse Rounds": "徹甲パルス弾",
+  "Builder Drone Detachment I": "ビルダードローン分遣隊 I",
+  "Builder Drone Detachment II": "ビルダードローン分遣隊 II",
+  "Builder Drone Detachment III": "ビルダードローン分遣隊 III",
+  "Drone Network Bonus": "ドローン・ネットワークの恩恵",
+  "Field Repair": "野戦修理",
+  "Plasma Generator I": "プラズマ発電機 I",
+  "Plasma Generator II": "プラズマ発電機 II",
+  "Plasma Generator III": "プラズマ発電機 III",
+  "Fortified Positions": "陣地の要塞化",
+  "Rapid Mobilisation": "急速動員",
+  "Drone Beacon Plating": "ドローンビーコンの装甲",
+  "Efficient Logistics": "兵站の効率化",
+  "Vespid Stingwings": "ヴェスピッド・スティングウィング",
+  "Earth Caste Overseer": "地のカーストの監督官",
+  "Plasma Generator": "プラズマ発電機",
+  "Headquarters Sensor Array": "本拠地センサーアレイ",
+  "Song of the Fire Caste": "火のカーストの歌",
+  "Listening Post": "監視哨",
+  "Stealth Field": "ステルスフィールド",
+  "Listening Posts": "監視哨",
+  "Fire Warrior Strike Team": "ファイアウォリアー・ストライクチーム",
+  "Broadside Battlesuits": "ブロードサイド・バトルスーツ",
+  "Piranha": "ピラーニャ",
+  "Sky Ray": "スカイレイ",
+  "Orca Transport": "オルカ輸送機",
+  "Rapid Capture Protocols": "迅速制圧プロトコル",
+  "Krootox Riders": "クルートックス・ライダー",
+  "Fire Caste Barracks": "火のカースト兵舎",
+  "Kroot Shaping Centre": "クルート育成所",
+  "Vehicle Beacon": "ビークルビーコン",
+  "Mont'ka Shrine": "モント＝カの祭殿",
+  "Large Shield Generator": "大型シールド発生装置",
+  "Drone Turret": "ドローンタレット",
+  "Close Combat Training": "近接戦闘訓練",
+  "Drone Beacon Range": "ドローンビーコンの範囲",
+  "Vehicle Weapon Calibration": "ビークル武装の調整",
+  "Pathfinders": "パスファインダー",
+  "Builder Drone": "ビルダードローン",
+  "Headquarters Shield Generator": "本拠地シールド発生装置",
+  "Drone Beacon Boost": "ドローンビーコンの増幅",
+  "Kroot Carnivores": "クルート・カーニヴォア",
+  "Crisis Battlesuits": "クライシス・バトルスーツ",
+  "Hammerhead": "ハンマーヘッド",
+  "Power Node": "電力ノード",
+  "Drone Beacon": "ドローンビーコン",
+  "Cadre Headquarters": "カードル司令部",
+  "T'au": "タウ",
+  "Bork'an": "ボルク＝アン",
+  "Dal'yth": "ダル＝イス",
+  "D'yanoi": "ドゥ＝ヤノイ",
+  "Fal'shia": "ファル＝シア",
+  "Sa'cea": "サ＝シア",
+  "Tau'n": "タウ＝ン",
+  "Vior'la": "ヴィオル＝ラ",
+  "Fire Warrior": "ファイアウォリアー",
+  "Fire Warrior Carbine": "ファイアウォリアー（カービン）",
+  "Shasui": "シャスウイ",
+  "Pathfinder": "パスファインダー",
+  "Pathfinder Rail": "パスファインダー（レール）",
+  "Kroot": "クルート",
+  "Kroot Shaper": "クルート・シェイパー",
+  "Vespid": "ヴェスピッド",
+  "Builder": "ビルダー",
+  "Crisis Suit": "クライシススーツ",
+  "Crisis Suit Flamer": "クライシススーツ（フレイマー）",
+  "Krootox": "クルートックス",
+  "Broadside": "ブロードサイド",
+  "Piranha Fusion": "ピラーニャ（フュージョン）",
+  "Hammerhead Ion": "ハンマーヘッド（イオン）",
+  "Overseer": "監督官",
+  "Headquarters": "本拠地",
+  "Barracks": "兵舎",
+  "Kroot Nest": "クルートの巣",
+  "Vehicle": "ビークル",
+  "Battlesuit": "バトルスーツ",
+  "Beacon": "ビーコン",
+  "Shield": "シールド",
+  "Shield Large": "シールド（大）",
+  "Delivery": "輸送機",
+  "Listening Post 2": "監視哨2",
+  "Listening Post 3": "監視哨3",
+  "Generator": "発電機",
+  "Turret": "タレット",
+  "Turret Missile": "タレット（ミサイル）",
+  "Turret Plasma": "タレット（プラズマ）"
+ },
+ "borrowed": {
+  "abi_adm_datasmith_protocol_switch_attached_condition_failed": [
+   "74a539e1",
+   "以下の合流ユニットが必要：クライシス・バトルスーツ"
+  ],
+  "bdg_adm_hq_s1_description": [
+   "752758c0",
+   "• <indent=3%>基本歩兵を生産する</indent>\n• <indent=3%>司令官を生産する</indent>\n• <indent=3%>ドローン・ネットワークを構築する</indent>"
+  ],
+  "bdg_adm_hq_s1_name": [
+   "6afcf6f3",
+   "カードル司令部"
+  ],
+  "bdg_adm_katadelivery_s1_name": [
+   "ac86625c",
+   "クルートックス・ライダー"
+  ],
+  "bdg_adm_listeningpost_s1_description": [
+   "53d854e8",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_adm_listeningpost_s2_description": [
+   "cfc44b20",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>ツイン・イオンキャノン装備</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_adm_listeningpost_s3_description": [
+   "5e3a490e",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>レールガン装備</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_adm_powergenerator_s1_description": [
+   "3361f43d",
+   "• <indent=3%>追加の電力を獲得できる</indent>\n• <indent=3%>耐久力が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_adm_production1_s1_description": [
+   "bdfcd70c",
+   "• <indent=3%>火のカーストのユニットを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production1_s1_name": [
+   "3eb16e17",
+   "火のカースト兵舎"
+  ],
+  "bdg_adm_production2_s1_description": [
+   "983c5573",
+   "• <indent=3%>補助部隊のユニットを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production2_s1_name": [
+   "321d96e8",
+   "クルート育成所"
+  ],
+  "bdg_adm_production3_s1_description": [
+   "fc7db02b",
+   "• <indent=3%>ビークルを生産する</indent>\n• <indent=3%>研究が可能になる</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_production3_s1_name": [
+   "86ad023e",
+   "ビークルビーコン"
+  ],
+  "bdg_adm_production4_s1_description": [
+   "de1adaed",
+   "• <indent=3%>リップタイドを配置する</indent>\n• <indent=3%>視界内のどこにでも配置できる</indent>\n• <indent=3%>配置される前に範囲ダメージを与える</indent>"
+  ],
+  "bdg_adm_production4_s1_name": [
+   "af79ca79",
+   "モント＝カの祭殿"
+  ],
+  "bdg_adm_pylon_s1_description": [
+   "2646536f",
+   "• <indent=3%>ドローン・ネットワークを拡張する</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>\n• <indent=3%>耐久力が低い</indent>"
+  ],
+  "bdg_adm_pylon_s1_name": [
+   "cbfb3fe8",
+   "ドローンビーコン"
+  ],
+  "bdg_adm_pylon_s1_networked_name": [
+   "cbfb3fe8",
+   "ドローンビーコン"
+  ],
+  "bdg_adm_shieldlarge_s1_description": [
+   "78b463d7",
+   "• <indent=3%>遠隔攻撃がすべて無効化される</indent>\n• <indent=3%>遠隔攻撃を受けるとシールド強度が低下</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_shieldlarge_s1_name": [
+   "0ba76481",
+   "大型シールド発生装置"
+  ],
+  "bdg_adm_shieldsmall_s1_description": [
+   "e0b0ef17",
+   "• <indent=3%>中にいる者が受ける遠隔ダメージが減少</indent>\n• <indent=3%>中にいるものが受ける近接ダメージを吸収する</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_shieldsmall_s1_name": [
+   "7278a03c",
+   "シールド発生装置"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_description": [
+   "ee717715",
+   "• <indent=3%>ライトアーマーにきわめて有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_description": [
+   "ee717715",
+   "• <indent=3%>ライトアーマーにきわめて有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognisflamer_strat_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>ライトアーマーに有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_description": [
+   "c78ae3e6",
+   "• <indent=3%>ライトアーマーに有効</indent>\n• <indent=3%>連射速度が高い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognishvystubber_strat_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_description": [
+   "98e0bb63",
+   "• <indent=3%>ビークルにきわめて有効</indent>\n• <indent=3%>連射速度が低い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_cognislascannon_strat_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>命中精度が高い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_description": [
+   "252fbfbb",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>命中精度が高い</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "bdg_adm_turretsmall_plasmaculverin_strat_s1_name": [
+   "7e8c43b8",
+   "ドローンタレット"
+  ],
+  "noosphere_network_menu_title": [
+   "4c17bbea",
+   "ドローン・ネットワーク強度"
+  ],
+  "rec_adm_build_production1": [
+   "d4a28eb1",
+   "火のカースト兵舎を建設する"
+  ],
+  "rec_adm_build_production1_plain": [
+   "8d5cf4c4",
+   "建設して火のカーストのユニットを生産可能にする"
+  ],
+  "rec_adm_build_production2": [
+   "7a841ba3",
+   "クルート育成所を建設する"
+  ],
+  "rec_adm_build_production2_plain": [
+   "151a2779",
+   "建設して補助部隊のユニットを生産可能にする"
+  ],
+  "rec_adm_build_production3": [
+   "6cc4f1c6",
+   "ビークルビーコンを建設する"
+  ],
+  "rec_adm_build_production4": [
+   "c5dc56ae",
+   "モント＝カの祭殿が利用可能"
+  ],
+  "rec_adm_build_production4_plain": [
+   "6165717f",
+   "配置してリップタイドを生産する"
+  ],
+  "rec_adm_noosphere_network": [
+   "e9dbd747",
+   "ドローン・ネットワークを確立する"
+  ],
+  "rec_adm_noosphere_network_plain": [
+   "f2ce85f1",
+   "カードル司令部の近くに建造物を建設する"
+  ],
+  "rec_adm_research_hq": [
+   "8a7ed73a",
+   "研究が利用可能：カードル司令部"
+  ],
+  "rec_adm_research_production1": [
+   "e958262d",
+   "研究が利用可能：火のカースト兵舎"
+  ],
+  "rec_adm_research_production2": [
+   "7069ed44",
+   "研究が利用可能：クルート育成所"
+  ],
+  "rec_adm_research_production3": [
+   "970711ca",
+   "研究が利用可能：ビークルビーコン"
+  ],
+  "res_adm_datasmith_free_1_description": [
+   "01e973ce",
+   "戦場にいるビルダードローンが2体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_datasmith_free_2_description": [
+   "294f4350",
+   "戦場にいるビルダードローンが4体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_datasmith_free_3_description": [
+   "e9ead890",
+   "戦場にいるビルダードローンが8体以下の間、無償で素早く生産できる"
+  ],
+  "res_adm_fortification_price_reduction_description": [
+   "58a634ae",
+   "以下の建造物の生産コストが減少する\n• <indent=3%>ドローンビーコン</indent>\n• <indent=3%>ドローンタレット</indent>\n• <indent=3%>シールド発生装置</indent>\n• <indent=3%>大型シールド発生装置</indent>"
+  ],
+  "res_adm_hq_damage_cult_description": [
+   "790ec207",
+   "クルート育成所が生産したユニットのすべての与ダメージが増加する"
+  ],
+  "res_adm_hq_damage_skitarii_description": [
+   "2f3862d9",
+   "火のカースト兵舎とビークルビーコンが生産したユニットのすべての与ダメージが増加する"
+  ],
+  "res_adm_moremodels_electropriest_upgrade2_description": [
+   "7ff88b88",
+   "ヴェスピッド・スティングウィングのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_moremodels_kastelan_upgrade1_description": [
+   "c4aaf67d",
+   "クライシス・バトルスーツのウォーギア「</b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_moremodels_kastelan_upgrade2_description": [
+   "dd9040df",
+   "クライシス・バトルスーツのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_moremodels_sicarian_upgrade1_description": [
+   "b62c47a7",
+   "クルート・カーニヴォアのウォーギア「<b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_moremodels_sicarian_upgrade2_description": [
+   "a7fc836b",
+   "クルート・カーニヴォアのウォーギア「<b>戦力増強II</b>」が解除される"
+  ],
+  "res_adm_production1_ironstrider_buff_description": [
+   "9f10cd85",
+   "ピラーニャの最大HPが増加する"
+  ],
+  "res_adm_production1_moremodels_upgrade1_description": [
+   "4fa9e222",
+   "以下のユニットのウォーギア「<b>戦力増強I</b>」が解除される\n• <indent=3%>パスファインダー</indent>\n• <indent=3%>ファイアウォリアー・ストライクチーム</indent>"
+  ],
+  "res_adm_production1_moremodels_upgrade2_description": [
+   "75ae8a6f",
+   "以下のユニットのウォーギア「<b>戦力増強II</b>」が解除される\n• <indent=3%>パスファインダー</indent>\n• <indent=3%>ファイアウォリアー・ストライクチーム</indent>"
+  ],
+  "res_adm_production2_electropriest_buff_description": [
+   "50b262f0",
+   "ヴェスピッド・スティングウィングの最大HPが増加し、ウォーギア「<b>戦力増強I</b>」が解除される"
+  ],
+  "res_adm_production2_moremodels_upgrade1_description": [
+   "ef7b146b",
+   "以下のユニットのウォーギア「<b>戦力増強I</b>」が解除される\n• <indent=3%>クルートックス・ライダー</indent>\n• <indent=3%>ブロードサイド・バトルスーツ</indent>"
+  ],
+  "res_adm_production2_moremodels_upgrade2_description": [
+   "b5ba569f",
+   "以下のユニットのウォーギア「<b>戦力増強II</b>」が解除される\n• <indent=3%>クルートックス・ライダー</indent>\n• <indent=3%>ブロードサイド・バトルスーツ</indent>"
+  ],
+  "res_adm_selfrepair_basebuilding_description": [
+   "87365db4",
+   "全建造物のHP回復速度が上がる\n\n以下には適用されない\n• <indent=3%>監視哨</indent>\n• <indent=3%>プラズマ発電機</indent>\n• <indent=3%>シールド発生装置</indent>\n• <indent=3%>大型シールド発生装置</indent>"
+  ],
+  "res_adm_tank_damage_description": [
+   "5aad2e51",
+   "以下のユニットの与ダメージが増加する\n• <indent=3%>スカイレイ</indent>\n• <indent=3%>ハンマーヘッド</indent>"
+  ],
+  "res_adm_veterancy_production2_description": [
+   "ea5a3d70",
+   "ビルダードローンがベテラン度3で登場する\n\nクルート育成所が生産するその他の全ユニットが、ベテラン度1で登場する"
+  ],
+  "tooltip_abi_adm_datasmith_attach_character_content": [
+   "899b9679",
+   "ビルダードローンはクライシス・バトルスーツに合流し、その性能を高められる"
+  ],
+  "tooltip_abi_adm_datasmith_protocol_switch_content": [
+   "aa463893",
+   "合流中のクライシス・バトルスーツの戦闘プロトコルを切り替える"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_aegis_content": [
+   "53dcab67",
+   "このユニットは移動できるため、「<b>ターゲットロック</b>」の恩恵を受けない"
+  ],
+  "tooltip_abi_adm_kastelan_protocol_protector_title": [
+   "43aaf83a",
+   "ターゲットロック"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_addcharges_content": [
+   "6e407a59",
+   "アビリティ「<b>指揮統制</b>」の最大使用回数が増加する"
+  ],
+  "tooltip_abi_adm_skimarshaluniq_statboost_title": [
+   "6b4265ca",
+   "指揮統制"
+  ],
+  "tooltip_abi_adm_tchnoarchuniq_infoslaveskull_content": [
+   "de4f3ef2",
+   "指定位置または対象の敵にマーカードローンを送り、戦場の霧を晴らして周辺の見えないユニットを暴く"
+  ],
+  "tooltip_noosphere_network_buff_content": [
+   "87c955c1",
+   "ドローン・ネットワーク内の建造物とユニットは、さまざまな恩恵を受ける\n\nネットワーク内に建造物を建設すると、得られる恩恵が向上する"
+  ],
+  "tooltip_noosphere_network_buff_title": [
+   "7e4a7e45",
+   "ドローン・ネットワーク"
+  ],
+  "tooltip_noosphere_network_status_effect_level_0_content": [
+   "b74681b3",
+   "この建造物はドローン・ネットワークに接続されておらず、恩恵を受けられない"
+  ],
+  "tooltip_overview_noosphere_network_buff_content": [
+   "a26e3658",
+   "ドローン・ネットワーク強度が高いほど、範囲内の建造物とユニットが受ける恩恵が大きくなる\n\nネットワークの範囲内に建造物を建設すると、ネットワーク強度が上がる"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_10_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_11_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_12_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_13_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_14_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_15_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_1_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_3_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_5_content": [
+   "a2cc63bd",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>ピラーニャ</indent>\n• <indent=3%>クライシス・バトルスーツ</indent>\n\n以下の建造物が解除される\n• <indent=3%>カードル司令部</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_7_content": [
+   "09886917",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下のユニットが解除される\n• <indent=3%>ハンマーヘッド</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_8_content": [
+   "3f246904",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える"
+  ],
+  "tooltip_overview_noosphere_network_buff_level_9_content": [
+   "79b17594",
+   "ドローン・ネットワーク内の建造物により大きな恩恵を与える\n\n以下の建造物が解除される\n• <indent=3%>大型シールド発生装置</indent>"
+  ],
+  "tooltip_overview_noosphere_network_buff_title": [
+   "4c17bbea",
+   "ドローン・ネットワーク強度"
+  ],
+  "tooltip_strat_adm_knight_castellan_content": [
+   "6fb9b700",
+   "指定位置にリップタイドを配置し、着地前に範囲ダメージを与える"
+  ],
+  "tooltip_strat_adm_reinforce_fortification_content": [
+   "413f7873",
+   "指定位置にドローンタレットとクルートックス・ライダーのユニットを配置する"
+  ],
+  "unit_adm_datasmith_standard_default_description": [
+   "61c70106",
+   "• <indent=3%>建造物を建設する</indent>\n• <indent=3%>修理を行える</indent>\n• <indent=3%>クライシス・バトルスーツに合流できる</indent>"
+  ],
+  "unit_adm_datasmith_standard_default_name": [
+   "db473cfe",
+   "ビルダードローン"
+  ],
+  "unit_adm_dunecrawler_daedalus_name": [
+   "cfe76996",
+   "スカイレイ"
+  ],
+  "unit_adm_dunecrawler_eradicbeamer_default_name": [
+   "cfe76996",
+   "スカイレイ"
+  ],
+  "unit_adm_dunecrawler_neutronlaser_name": [
+   "cfe76996",
+   "スカイレイ"
+  ],
+  "unit_adm_electropriest_gauntlets_default_name": [
+   "4f903948",
+   "ヴェスピッド・スティングウィング"
+  ],
+  "unit_adm_ironstrider_cognisauto_default_name": [
+   "ff8ad180",
+   "ピラーニャ"
+  ],
+  "unit_adm_ironstrider_cognislas_name": [
+   "ff8ad180",
+   "ピラーニャ"
+  ],
+  "unit_adm_kastelan_hvyphosphor_name": [
+   "10885f6b",
+   "クライシス・バトルスーツ"
+  ],
+  "unit_adm_kastelan_incencomb_default_name": [
+   "10885f6b",
+   "クライシス・バトルスーツ"
+  ],
+  "unit_adm_katabreach_hvyarcrifle_default_name": [
+   "ac86625c",
+   "クルートックス・ライダー"
+  ],
+  "unit_adm_katadestroy_gravcannon_default_name": [
+   "f661f397",
+   "ブロードサイド・バトルスーツ"
+  ],
+  "unit_adm_knightcastellan_standard_default_name": [
+   "2bfd4000",
+   "リップタイド"
+  ],
+  "unit_adm_sicarian_blades_default_name": [
+   "24178ae1",
+   "クルート・カーニヴォア"
+  ],
+  "unit_adm_skimarshaluniq_default_description": [
+   "a4cad8e8",
+   "• <indent=3%>前線のリーダー</indent>\n• <indent=3%>味方ユニットを強化する</indent>\n• <indent=3%>ファイアウォリアーが同行する</indent>"
+  ],
+  "unit_adm_skimarshaluniq_default_name": [
+   "7747349b",
+   "タウ・コマンダー"
+  ],
+  "unit_adm_skiranger_galvrifle_default_name": [
+   "2e7a2b97",
+   "パスファインダー"
+  ],
+  "unit_adm_skivanguard_radium_default_name": [
+   "b54e117d",
+   "ファイアウォリアー・ストライクチーム"
+  ],
+  "unit_adm_skorpius_belleroscannon_default_name": [
+   "d064f056",
+   "ハンマーヘッド"
+  ],
+  "unit_adm_skorpius_ferrumitecannon_name": [
+   "d064f056",
+   "ハンマーヘッド"
+  ],
+  "unit_adm_tchnoarchuniq_default_name": [
+   "a39ceaff",
+   "エセリアル"
+  ],
+  "unit_adm_tchnoarchuniq_mechadendrites_name": [
+   "a39ceaff",
+   "エセリアル"
+  ],
+  "unit_adm_tchnoarchuniq_phosphorblaster_name": [
+   "a39ceaff",
+   "エセリアル"
+  ],
+  "unit_adm_tchnoarchuniq_plasmacaliv_name": [
+   "a39ceaff",
+   "エセリアル"
+  ],
+  "unit_adm_tchpriestuniq_default_name": [
+   "e96bf785",
+   "地のカーストの監督官"
+  ],
+  "upg_adm_datasmith_protocol_switch_description": [
+   "aa463893",
+   "合流中のクライシス・バトルスーツの戦闘プロトコルを切り替える"
+  ],
+  "upg_adm_kastelan_hyvphosphor_3_name": [
+   "b6292747",
+   "レールガン"
+  ],
+  "upg_adm_listeningpost_description": [
+   "b4cfd2b2",
+   "• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_adm_listeningpost_upgrade1_description": [
+   "39ce2dae",
+   "• <indent=3%>この建造物に武器が追加される</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_adm_listeningpost_upgrade2_description": [
+   "89ef46c7",
+   "• <indent=3%>この建造物の武器がアップグレードされる</indent>\n• <indent=3%>物資獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_adm_powergenerator1_description": [
+   "9d08dbd1",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_powergenerator2_description": [
+   "9d08dbd1",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_powergenerator3_description": [
+   "9d08dbd1",
+   "• <indent=3%>電力ノードがアップグレードされる</indent>\n• <indent=3%>電力獲得量が増加</indent>\n• <indent=3%>ドローン・ネットワークを強化する</indent>"
+  ],
+  "upg_adm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_adm_skimarshaluniq_statboost_addcharges_description": [
+   "6e407a59",
+   "アビリティ「<b>指揮統制</b>」の最大使用回数が増加する"
+  ],
+  "upg_adm_skimarshaluniq_statboost_name": [
+   "6b4265ca",
+   "指揮統制"
+  ],
+  "upg_adm_skimarshaluniq_weapon_default_name": [
+   "ee3ebc47",
+   "プラズマライフル"
+  ],
+  "upg_adm_skimarshaluniq_weapon_tasergoad_description": [
+   "be97de77",
+   "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>「<b>プラズマライフル</b>」より与ダメージが大きい</indent>"
+  ],
+  "upg_adm_tchnoarchuniq_infoslaveskull_description": [
+   "4833543b",
+   "指定位置または対象の敵にマーカードローンを配置し、戦場の霧を晴らしてステルス中の敵を暴く"
+  ],
+  "upg_adm_turretsmall_cognishvystubber_name": [
+   "69111113",
+   "コグニス・ツイン・イオンキャノン"
+  ],
+  "upg_adm_unit_adddatasmith_description": [
+   "90be440e",
+   "このタイプのユニット一体につきビルダードローンが一体加わり、最大HPが増加する"
+  ]
+ }
+}

@@ -4,7 +4,7 @@ from stagekit import *
 
 
 class Kit(StageKit):
-    LIT = frozenset(("blue", "cyan", "red", "e0", "e1", "e2", "e3"))
+    LIT = frozenset(("blue", "cyan", "red", "e0", "e1", "e2", "e3", "e4", "e5", "navy", "sky"))
     STYLE = "panels"
 
     def prepare(self):

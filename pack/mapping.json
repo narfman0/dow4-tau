@@ -671,11 +671,13 @@
       "height": 3.0
     },
     "bld_hq": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_hq",
       "height": 18,
-      "idle": []
+      "idle": ["idle_1"]
     },
     "bld_barracks": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_barracks",
       "idle": [
         "idle_1"
@@ -683,18 +685,21 @@
       "height": 9
     },
     "bld_kroot_nest": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_kroot_nest",
       "idle": [
         "idle"
       ],
-      "height": 11
+      "height": 14
     },
     "bld_vehicle": {
+      "stages": {"build": "build", "door": "door", "make": "make", "study": "study", "pace": [2, 1]},
       "source": "bld_vehicle",
-      "idle": [],
+      "idle": ["idle_1"],
       "height": 11
     },
     "bld_battlesuit": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_battlesuit",
       "idle": [
         "shrine_default_idle"
@@ -702,6 +707,7 @@
       "height": 10
     },
     "bld_beacon": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_beacon",
       "idle": [
         "idle_not_activated"
@@ -709,6 +715,7 @@
       "height": 12
     },
     "bld_shield": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_shield",
       "idle": [
         "idle_1"
@@ -716,6 +723,7 @@
       "height": 6
     },
     "bld_shield_large": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_shield_large",
       "idle": [
         "idle_1"
@@ -723,6 +731,7 @@
       "height": 9
     },
     "bld_delivery": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_delivery",
       "idle": [
         "idle"
@@ -730,11 +739,13 @@
       "height": 4.5
     },
     "bld_listening_post": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post",
-      "idle": [],
+      "idle": ["idle_1"],
       "height": 6.5
     },
     "bld_listening_post_2": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post_2",
       "idle": [
         "turret_idle_1"
@@ -753,6 +764,7 @@
       ]
     },
     "bld_listening_post_3": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_listening_post_3",
       "idle": [
         "turret_idle_1"
@@ -772,11 +784,13 @@
       ]
     },
     "bld_generator": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_generator",
       "height": 6,
-      "idle": []
+      "idle": ["idle_1"]
     },
     "bld_power_node": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_power_node",
       "idle": [
         "idle_1"
@@ -784,6 +798,7 @@
       "height": 5
     },
     "bld_turret": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_turret",
       "idle": [
         "idle_01"
@@ -802,6 +817,7 @@
       ]
     },
     "bld_turret_missile": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_turret_missile",
       "idle": [
         "idle_01"
@@ -820,6 +836,7 @@
       ]
     },
     "bld_turret_plasma": {
+      "stages": {"build": "build", "study": "study", "pace": [1, 1]},
       "source": "bld_turret_plasma",
       "idle": [
         "idle_01"

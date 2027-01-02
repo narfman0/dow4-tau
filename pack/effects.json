@@ -35,5 +35,18 @@
     { "for": ["hammerhead*", "sky_ray"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.6", "size": 1.3, "at": [[0, 0.05, 1], [0, 0.05, -1.5]] },
     { "for": ["hammerhead*", "sky_ray"], "effect": "ac7a7940d2ca22a4d9b431f22d308306" },
     { "for": ["piranha*"], "effect": "14d7a398d78eb304bb74406bdbeed4d4", "colour": "#58b0ff light=0.6", "size": 0.7, "at": [[0, 0.05, -0.6]] }
+  ],
+  "work": [
+    {"note": "light where a piece sets down: large buildings, small ones", "for": ["bdg_tau_hq*", "bdg_tau_production*", "bdg_tau_pylon*", "bdg_tau_shield*", "bdg_tau_katadelivery*"], "when": "build", "at": "set", "count": 3, "effect": "1590c8aaef1cd134dbca0e3c184d8d79", "colour": "#58b0ff", "form": "light=0", "size": 1.5},
+    {"for": ["bdg_tau_listeningpost*", "bdg_tau_power*", "bdg_tau_turret*"], "when": "build", "at": "set", "count": 2, "effect": "1590c8aaef1cd134dbca0e3c184d8d79", "colour": "#58b0ff", "form": "light=0", "size": 1},
+    {"for": ["bdg_tau_production1*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#58b0ff", "size": 1.1, "at": [[-5.4, 0.8, 5.4]]},
+    {"for": ["bdg_tau_production3*"], "when": "make", "effect": "4d2f00a6a60954548870237054c90f07", "colour": "#58b0ff", "size": 1.3, "at": [[0, 0.9, -5.2]]},
+    {"note": "the panels sink, blue light", "for": ["bdg_tau_hq*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "colour": "#58b0ff", "form": "light=0", "size": 1.3, "at": [[2.2, 0.03, 6.3], [-2.2, 0.03, 6.3]]},
+    {"for": ["bdg_tau_hq*"], "when": "door", "seconds": 60, "lamp": {"colour": "#58b0ff", "power": 45000, "range": 16}, "at": [[0, 0.15, 8.2]]},
+    {"note": "", "for": ["bdg_tau_production1*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "colour": "#58b0ff", "form": "light=0", "size": 1.3, "at": [[4.6, 0.03, 7.6], [-4.6, 0.03, 7.6]]},
+    {"for": ["bdg_tau_production1*"], "when": "door", "seconds": 60, "lamp": {"colour": "#58b0ff", "power": 60000, "range": 22}, "at": [[0, 0.2, 10]]},
+    {"for": ["bdg_tau_production2*"], "when": "door", "seconds": 60, "lamp": {"colour": "#58b0ff", "power": 40000, "range": 16}, "at": [[-3.1, 0.1, 5.4]]},
+    {"note": "the ship lifts off", "for": ["bdg_tau_production3*"], "when": "door", "seconds": 1.5, "effect": "4aef9b025c3882f49b5894ef8dc2ba56", "colour": "#58b0ff", "form": "light=0", "size": 1.3, "at": [[4, 0.05, 2], [-5, 0.05, 2], [3, 0.05, 7], [-4, 0.05, 7]]},
+    {"for": ["bdg_tau_production3*"], "when": "door", "seconds": 60, "lamp": {"colour": "#58b0ff", "power": 70000, "range": 22}, "at": [[0, 0.2, 4]]}
   ]
 }
